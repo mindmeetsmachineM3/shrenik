@@ -11,9 +11,10 @@
   "Doorstep Mobile Screen Guard",
   "Custom Gift Hamper Business",
   "Pani Puri Cart",
-  "Doorstep RO Purifier Service"
+  "Doorstep RO Purifier Service",
+  "Fresh Juice Counter"
  ],
- "count": 12,
+ "count": 13,
  "date": "2026-11-28",
  "slots": [
   {
@@ -29,7 +30,7 @@
   {
    "t": "17:27",
    "fmt": "reel",
-   "done": false
+   "done": true
   },
   {
    "t": "20:22",
@@ -38,129 +39,103 @@
   }
  ],
  "today_idea": {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "raw": {
-   "name": "Doorstep RO Purifier Service",
-   "unit": "service",
-   "icon": "gear",
-   "price": 650,
-   "hook": "50k me Doorstep RO Service business ka hisaab",
+   "name": "Fresh Juice Counter",
+   "unit": "glass",
+   "icon": "cup",
+   "price": 30,
+   "hook": "Rs 1 lakh ka juice counter: asli hisaab",
    "capital_items": [
     {
-     "n": "RO Repair Toolkit",
-     "amt": 1499,
-     "d": "Spanner and basic plumbing tools",
-     "tag": "anumaan"
+     "n": "Counter",
+     "amt": 25000,
+     "d": "Table, shelves, shade"
     },
     {
-     "n": "Digital TDS Meter",
-     "amt": 299,
-     "d": "Water quality testing meter",
-     "tag": "anumaan"
+     "n": "Juicer machine",
+     "amt": 12000,
+     "d": "Heavy duty juicer"
     },
     {
-     "n": "High Pressure Pump",
-     "amt": 3499,
-     "d": "Portable cleaning pressure washer",
-     "tag": "anumaan"
+     "n": "Fridge",
+     "amt": 14000,
+     "d": "Small commercial fridge"
     },
     {
-     "n": "Bulk Spare Parts",
-     "amt": 18500,
-     "d": "Filters connectors and pipe stock",
-     "tag": "anumaan"
+     "n": "Glasses + tools",
+     "amt": 5000,
+     "d": "Glasses, jugs, knives"
     },
     {
-     "n": "Branding & Flyers",
-     "amt": 2500,
-     "d": "Visiting cards and society flyers",
-     "tag": "anumaan"
+     "n": "FSSAI + board",
+     "amt": 3500,
+     "d": "Licence and sign"
     }
    ],
    "unit_costs": [
     {
-     "n": "Sediment Filter 1pc",
-     "amt": 75.0,
-     "tag": "anumaan"
+     "n": "Fruit 250 g",
+     "amt": 11.0
     },
     {
-     "n": "Pre Carbon Filter 1pc",
-     "amt": 90.0,
-     "tag": "anumaan"
+     "n": "Ice + sugar",
+     "amt": 2.0
     },
     {
-     "n": "Connectors and Elbows",
-     "amt": 25.0,
-     "tag": "anumaan"
+     "n": "Glass + straw",
+     "amt": 2.5
     },
     {
-     "n": "Bike Petrol per Visit",
-     "amt": 40.0,
-     "tag": "anumaan"
-    },
-    {
-     "n": "Cleaning Solvent Cloth",
-     "amt": 15.0,
-     "tag": "anumaan"
+     "n": "Water + electricity",
+     "amt": 1.5
     }
    ],
    "scenarios": [
     {
      "label": "Kamzor jagah",
-     "per_day": 2,
-     "fixed": 2000,
-     "note": "Low awareness and slow bookings"
+     "per_day": 45,
+     "fixed": 3500,
+     "note": "Kam foot-fall"
     },
     {
      "label": "Theek-thaak",
-     "per_day": 5,
-     "fixed": 4000,
-     "note": "Steady local apartment orders"
+     "per_day": 100,
+     "fixed": 5500,
+     "note": "Bus stop ke paas"
     },
     {
      "label": "Viral jagah",
-     "per_day": 9,
-     "fixed": 12000,
-     "note": "Society tie-ups and helper hired"
+     "per_day": 190,
+     "fixed": 13500,
+     "note": "Hospital ya college"
     }
    ],
    "truths": [
-    "Low quality duplicate spare parts destroy customer trust very fast.",
-    "Travel time between locations limits maximum daily services you can do.",
-    "Monsoon season brings sudden heavy demand due to dirty water."
+    "Garmi mein bikri doguni, sardi mein aadhi",
+    "Fruit ka rate roz badalta hai",
+    "Kharab fruit ka waste seedha nuksaan hai"
    ],
    "tasks": [
     {
-     "t": "Buy Repair Toolkit",
-     "d": "Get standard RO toolkit and TDS meter from online listings."
+     "t": "Rate list banao",
+     "d": "Mandi ke 3 dukandaron se bhav pucho"
     },
     {
-     "t": "Tie Up Wholesalers",
-     "d": "Find local RO spare parts distributors for bulk discounts."
+     "t": "Season dekho",
+     "d": "Garmi se 1 mahina pehle shuru karo"
     },
     {
-     "t": "Distribute Pamphlets",
-     "d": "Target residential apartments with free water test offers."
+     "t": "Safai pe dhyan",
+     "d": "Saaf glass aur dhakke hue fruit"
     },
     {
-     "t": "Set Rate Card",
-     "d": "Fix transparent pricing for regular servicing and part replacements."
+     "t": "Combo offer",
+     "d": "Do glass pe chhoot"
     }
    ],
-   "question": "Kya aap ghar par local RO service karwana chahoge?",
-   "sources": [],
-   "hashtags": [
-    "#roservice",
-    "#doorstepservice",
-    "#smallbusinessindia",
-    "#startupindia",
-    "#tier2cities",
-    "#homeappliance",
-    "#businessideas",
-    "#aslihisaab",
-    "#entrepreneurship"
-   ],
-   "budget": 50000
+   "question": "Aapke sheher mein juice ka best spot kaunsa?",
+   "budget": 100000
   }
  }
 }
