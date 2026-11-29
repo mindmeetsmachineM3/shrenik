@@ -12,9 +12,10 @@
   "Custom Gift Hamper Business",
   "Pani Puri Cart",
   "Doorstep RO Purifier Service",
-  "Fresh Juice Counter"
+  "Fresh Juice Counter",
+  "Saree Kurti Reselling"
  ],
- "count": 13,
+ "count": 14,
  "date": "2026-11-29",
  "slots": [
   {
@@ -30,7 +31,7 @@
   {
    "t": "17:26",
    "fmt": "poster",
-   "done": false
+   "done": true
   },
   {
    "t": "22:51",
@@ -39,103 +40,128 @@
   }
  ],
  "today_idea": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "raw": {
-   "name": "Fresh Juice Counter",
-   "unit": "glass",
-   "icon": "cup",
-   "price": 30,
-   "hook": "Rs 1 lakh ka juice counter: asli hisaab",
+   "name": "Saree Kurti Reselling",
+   "unit": "piece",
+   "icon": "bag",
+   "price": 850,
+   "hook": "1.5 Lakh se boutique reselling: kitna bacha?",
    "capital_items": [
     {
-     "n": "Counter",
-     "amt": 25000,
-     "d": "Table, shelves, shade"
+     "n": "Initial clothing inventory",
+     "amt": 52500,
+     "d": "150 pieces mixed stock @350",
+     "tag": "anumaan"
     },
     {
-     "n": "Juicer machine",
-     "amt": 12000,
-     "d": "Heavy duty juicer"
+     "n": "Display clothing racks",
+     "amt": 6800,
+     "d": "2 portable heavy metal racks",
+     "tag": "anumaan"
     },
     {
-     "n": "Fridge",
-     "amt": 14000,
-     "d": "Small commercial fridge"
+     "n": "Full body mannequins",
+     "amt": 4500,
+     "d": "2 plastic display mannequins",
+     "tag": "anumaan"
     },
     {
-     "n": "Glasses + tools",
-     "amt": 5000,
-     "d": "Glasses, jugs, knives"
+     "n": "Reel shooting light setup",
+     "amt": 3200,
+     "d": "18 inch ring light tripod",
+     "tag": "anumaan"
     },
     {
-     "n": "FSSAI + board",
-     "amt": 3500,
-     "d": "Licence and sign"
+     "n": "Pop-up canopy tent",
+     "amt": 7500,
+     "d": "10x10 foldable stall tent",
+     "tag": "anumaan"
     }
    ],
    "unit_costs": [
     {
-     "n": "Fruit 250 g",
-     "amt": 11.0
+     "n": "Wholesale piece price 1pc",
+     "amt": 350.0,
+     "tag": "anumaan"
     },
     {
-     "n": "Ice + sugar",
-     "amt": 2.0
+     "n": "Poly mailer packaging 1pc",
+     "amt": 12.5,
+     "tag": "anumaan"
     },
     {
-     "n": "Glass + straw",
-     "amt": 2.5
+     "n": "Brand tag sticker card 1pc",
+     "amt": 4.0,
+     "tag": "anumaan"
     },
     {
-     "n": "Water + electricity",
-     "amt": 1.5
+     "n": "Average courier fee 1pc",
+     "amt": 65.0,
+     "tag": "anumaan"
+    },
+    {
+     "n": "Return damage cushion 1pc",
+     "amt": 25.0,
+     "tag": "anumaan"
     }
    ],
    "scenarios": [
     {
      "label": "Kamzor jagah",
-     "per_day": 45,
-     "fixed": 3500,
-     "note": "Kam foot-fall"
+     "per_day": 3,
+     "fixed": 5000,
+     "note": "Low social reach and views"
     },
     {
      "label": "Theek-thaak",
-     "per_day": 100,
-     "fixed": 5500,
-     "note": "Bus stop ke paas"
+     "per_day": 8,
+     "fixed": 12000,
+     "note": "Regular weekend stalls and reels"
     },
     {
      "label": "Viral jagah",
-     "per_day": 190,
-     "fixed": 13500,
-     "note": "Hospital ya college"
+     "per_day": 18,
+     "fixed": 25000,
+     "note": "Strong Instagram growth and popups"
     }
    ],
    "truths": [
-    "Garmi mein bikri doguni, sardi mein aadhi",
-    "Fruit ka rate roz badalta hai",
-    "Kharab fruit ka waste seedha nuksaan hai"
+    "Unsold dead stock will quickly lock up your working capital.",
+    "Online customer returns and RTO can wipe out weekly margins.",
+    "Offline popup stalls require intense sales pitching and bargaining skills."
    ],
    "tasks": [
     {
-     "t": "Rate list banao",
-     "d": "Mandi ke 3 dukandaron se bhav pucho"
+     "t": "Find Surat wholesale suppliers",
+     "d": "Connect directly with verified textile manufacturers on IndiaMART"
     },
     {
-     "t": "Season dekho",
-     "d": "Garmi se 1 mahina pehle shuru karo"
+     "t": "Set Instagram business page",
+     "d": "Post clear reel videos of outfit trial and fabric details"
     },
     {
-     "t": "Safai pe dhyan",
-     "d": "Saaf glass aur dhakke hue fruit"
+     "t": "Buy courier outer packaging",
+     "d": "Order tamper proof courier bags and custom logo stickers"
     },
     {
-     "t": "Combo offer",
-     "d": "Do glass pe chhoot"
+     "t": "Book weekend flea stall",
+     "d": "Reserve space in high footfall local weekend markets"
     }
    ],
-   "question": "Aapke sheher mein juice ka best spot kaunsa?",
-   "budget": 100000
+   "question": "Kapde online bechna pasand karoge ya offline stall par?",
+   "sources": [],
+   "hashtags": [
+    "resellerbusiness",
+    "kurtireseller",
+    "smallbusinessindia",
+    "onlineboutique",
+    "suratwholesalemarket",
+    "fashionreseller",
+    "popupmarket",
+    "tier2business"
+   ],
+   "budget": 150000
   }
  }
 }
