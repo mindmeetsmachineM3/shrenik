@@ -13,25 +13,26 @@
   "Pani Puri Cart",
   "Doorstep RO Purifier Service",
   "Fresh Juice Counter",
-  "Saree Kurti Reselling"
+  "Saree Kurti Reselling",
+  "Handbag Reselling Business"
  ],
- "count": 14,
+ "count": 15,
  "date": "2026-11-30",
  "slots": [
   {
    "t": "08:54",
    "fmt": "reel",
-   "done": false
+   "done": true
   },
   {
    "t": "12:16",
    "fmt": "poster",
-   "done": false
+   "done": true
   },
   {
    "t": "17:07",
    "fmt": "poster",
-   "done": false
+   "done": true
   },
   {
    "t": "22:03",
@@ -40,69 +41,58 @@
   }
  ],
  "today_idea": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "raw": {
-   "name": "Saree Kurti Reselling",
-   "unit": "piece",
+   "name": "Handbag Reselling Business",
+   "unit": "bag",
    "icon": "bag",
-   "price": 850,
-   "hook": "1.5 Lakh se boutique reselling: kitna bacha?",
+   "price": 650,
+   "hook": "Rs 1 Lakh se Handbag Reselling: Kitna bachega?",
    "capital_items": [
     {
-     "n": "Initial clothing inventory",
-     "amt": 52500,
-     "d": "150 pieces mixed stock @350",
+     "n": "Foldable Display Rack",
+     "amt": 2499,
+     "d": "Portable rack for weekend pop-ups",
      "tag": "anumaan"
     },
     {
-     "n": "Display clothing racks",
-     "amt": 6800,
-     "d": "2 portable heavy metal racks",
+     "n": "Ring Light Tripod",
+     "amt": 999,
+     "d": "For Instagram reel photoshoots",
      "tag": "anumaan"
     },
     {
-     "n": "Full body mannequins",
-     "amt": 4500,
-     "d": "2 plastic display mannequins",
+     "n": "Branding Stamp Kit",
+     "amt": 850,
+     "d": "Custom logo stamp for packaging",
      "tag": "anumaan"
     },
     {
-     "n": "Reel shooting light setup",
-     "amt": 3200,
-     "d": "18 inch ring light tripod",
-     "tag": "anumaan"
-    },
-    {
-     "n": "Pop-up canopy tent",
-     "amt": 7500,
-     "d": "10x10 foldable stall tent",
+     "n": "Initial Bulk Stock",
+     "amt": 35000,
+     "d": "First lot of 130 bags",
      "tag": "anumaan"
     }
    ],
    "unit_costs": [
     {
-     "n": "Wholesale piece price 1pc",
-     "amt": 350.0,
+     "n": "Wholesale Bag Purchase",
+     "amt": 270.0,
      "tag": "anumaan"
     },
     {
-     "n": "Poly mailer packaging 1pc",
+     "n": "Courier & Shipping Box",
+     "amt": 45.0,
+     "tag": "anumaan"
+    },
+    {
+     "n": "Bubble Wrap & Card",
      "amt": 12.5,
      "tag": "anumaan"
     },
     {
-     "n": "Brand tag sticker card 1pc",
-     "amt": 4.0,
-     "tag": "anumaan"
-    },
-    {
-     "n": "Average courier fee 1pc",
-     "amt": 65.0,
-     "tag": "anumaan"
-    },
-    {
-     "n": "Return damage cushion 1pc",
-     "amt": 25.0,
+     "n": "Ad Spend Per Sale",
+     "amt": 50.0,
      "tag": "anumaan"
     }
    ],
@@ -110,58 +100,59 @@
     {
      "label": "Kamzor jagah",
      "per_day": 3,
-     "fixed": 5000,
-     "note": "Low social reach and views"
+     "fixed": 3000,
+     "note": "Only Instagram sales, low ads"
     },
     {
      "label": "Theek-thaak",
-     "per_day": 8,
-     "fixed": 12000,
-     "note": "Regular weekend stalls and reels"
+     "per_day": 7,
+     "fixed": 7500,
+     "note": "Pop-up stalls + Instagram sales"
     },
     {
      "label": "Viral jagah",
-     "per_day": 18,
-     "fixed": 25000,
-     "note": "Strong Instagram growth and popups"
+     "per_day": 15,
+     "fixed": 16000,
+     "note": "High footfall market + viral reels"
     }
    ],
    "truths": [
-    "Unsold dead stock will quickly lock up your working capital.",
-    "Online customer returns and RTO can wipe out weekly margins.",
-    "Offline popup stalls require intense sales pitching and bargaining skills."
+    "Dead stock of unsold trendy bags will eat your profits.",
+    "Customer returns and RTO courier charges double your delivery expenses.",
+    "Bags look different in photos, leading to frequent customer complaints."
    ],
    "tasks": [
     {
-     "t": "Find Surat wholesale suppliers",
-     "d": "Connect directly with verified textile manufacturers on IndiaMART"
+     "t": "Find Wholesale Suppliers",
+     "d": "Connect with Mumbai and Delhi wholesale handbag manufacturers."
     },
     {
-     "t": "Set Instagram business page",
-     "d": "Post clear reel videos of outfit trial and fabric details"
+     "t": "Set Up Instagram",
+     "d": "Create page and upload high-quality product video reels."
     },
     {
-     "t": "Buy courier outer packaging",
-     "d": "Order tamper proof courier bags and custom logo stickers"
+     "t": "Book Pop-up Stall",
+     "d": "Reserve space in local tier-2 city weekend flea market."
     },
     {
-     "t": "Book weekend flea stall",
-     "d": "Reserve space in high footfall local weekend markets"
+     "t": "Order Sample Stock",
+     "d": "Buy 20 trending designs to test quality and demand."
     }
    ],
-   "question": "Kapde online bechna pasand karoge ya offline stall par?",
+   "question": "Kya aap online reselling try karna chahte hain?",
    "sources": [],
    "hashtags": [
-    "resellerbusiness",
-    "kurtireseller",
+    "handbagreseller",
+    "resellingbusiness",
     "smallbusinessindia",
-    "onlineboutique",
-    "suratwholesalemarket",
+    "tier2business",
+    "instabusiness",
+    "resellercommunity",
     "fashionreseller",
-    "popupmarket",
-    "tier2business"
+    "aslihisaab",
+    "startupindia"
    ],
-   "budget": 150000
+   "budget": 100000
   }
  }
 }
