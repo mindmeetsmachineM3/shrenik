@@ -14,15 +14,16 @@
   "Doorstep RO Purifier Service",
   "Fresh Juice Counter",
   "Saree Kurti Reselling",
-  "Handbag Reselling Business"
+  "Handbag Reselling Business",
+  "Home Tiffin Delivery Business"
  ],
- "count": 15,
+ "count": 16,
  "date": "2026-12-01",
  "slots": [
   {
    "t": "09:08",
    "fmt": "reel",
-   "done": false
+   "done": true
   },
   {
    "t": "12:06",
@@ -41,118 +42,128 @@
   }
  ],
  "today_idea": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "raw": {
-   "name": "Handbag Reselling Business",
-   "unit": "bag",
-   "icon": "bag",
-   "price": 650,
-   "hook": "Rs 1 Lakh se Handbag Reselling: Kitna bachega?",
+   "name": "Home Tiffin Delivery Business",
+   "unit": "tiffin",
+   "icon": "food",
+   "price": 80,
+   "hook": "50k budget se Tiffin business: Kitna bachega?",
    "capital_items": [
     {
-     "n": "Foldable Display Rack",
-     "amt": 2499,
-     "d": "Portable rack for weekend pop-ups",
+     "n": "Stainless Tiffin Sets",
+     "amt": 10000,
+     "d": "40 three tier steel tiffin boxes",
      "tag": "anumaan"
     },
     {
-     "n": "Ring Light Tripod",
-     "amt": 999,
-     "d": "For Instagram reel photoshoots",
+     "n": "Commercial Gas Stove",
+     "amt": 4500,
+     "d": "High pressure double burner stove",
      "tag": "anumaan"
     },
     {
-     "n": "Branding Stamp Kit",
-     "amt": 850,
-     "d": "Custom logo stamp for packaging",
+     "n": "Large Cooking Utensils",
+     "amt": 12000,
+     "d": "Big kadai handi and serving utensils",
      "tag": "anumaan"
     },
     {
-     "n": "Initial Bulk Stock",
-     "amt": 35000,
-     "d": "First lot of 130 bags",
+     "n": "Insulated Delivery Bags",
+     "amt": 2400,
+     "d": "Hot retention thermal delivery bags",
+     "tag": "anumaan"
+    },
+    {
+     "n": "FSSAI Basic Licence",
+     "amt": 100,
+     "d": "Govt registration fee one year",
      "tag": "anumaan"
     }
    ],
    "unit_costs": [
     {
-     "n": "Wholesale Bag Purchase",
-     "amt": 270.0,
-     "tag": "anumaan"
-    },
-    {
-     "n": "Courier & Shipping Box",
-     "amt": 45.0,
-     "tag": "anumaan"
-    },
-    {
-     "n": "Bubble Wrap & Card",
+     "n": "Atta and Rice per meal",
      "amt": 12.5,
      "tag": "anumaan"
     },
     {
-     "n": "Ad Spend Per Sale",
-     "amt": 50.0,
+     "n": "Dal and Vegetables",
+     "amt": 18,
+     "tag": "anumaan"
+    },
+    {
+     "n": "Cooking Oil Spices LPG",
+     "amt": 9.5,
+     "tag": "anumaan"
+    },
+    {
+     "n": "Packaging and foil wrap",
+     "amt": 4,
+     "tag": "anumaan"
+    },
+    {
+     "n": "Salad pickle delivery fuel",
+     "amt": 6,
      "tag": "anumaan"
     }
    ],
    "scenarios": [
     {
      "label": "Kamzor jagah",
-     "per_day": 3,
-     "fixed": 3000,
-     "note": "Only Instagram sales, low ads"
+     "per_day": 20,
+     "fixed": 5000,
+     "note": "Low initial student orders"
     },
     {
      "label": "Theek-thaak",
-     "per_day": 7,
-     "fixed": 7500,
-     "note": "Pop-up stalls + Instagram sales"
+     "per_day": 50,
+     "fixed": 12000,
+     "note": "Steady PG and office monthly clients"
     },
     {
      "label": "Viral jagah",
-     "per_day": 15,
-     "fixed": 16000,
-     "note": "High footfall market + viral reels"
+     "per_day": 100,
+     "fixed": 25000,
+     "note": "High volume with hired helpers"
     }
    ],
    "truths": [
-    "Dead stock of unsold trendy bags will eat your profits.",
-    "Customer returns and RTO courier charges double your delivery expenses.",
-    "Bags look different in photos, leading to frequent customer complaints."
+    "Waking up at 4 AM daily is compulsory for morning deliveries.",
+    "Customers cancel monthly subscriptions frequently without prior notice.",
+    "Food quality and taste must stay consistent every single day."
    ],
    "tasks": [
     {
-     "t": "Find Wholesale Suppliers",
-     "d": "Connect with Mumbai and Delhi wholesale handbag manufacturers."
+     "t": "Get FSSAI Licence",
+     "d": "Apply online for basic registration on FSSAI portal"
     },
     {
-     "t": "Set Up Instagram",
-     "d": "Create page and upload high-quality product video reels."
+     "t": "Buy Steel Tiffins",
+     "d": "Purchase 40 heavy duty steel tiffins wholesale"
     },
     {
-     "t": "Book Pop-up Stall",
-     "d": "Reserve space in local tier-2 city weekend flea market."
+     "t": "Create Weekly Menu",
+     "d": "Fix daily rotating menu for lunch and dinner"
     },
     {
-     "t": "Order Sample Stock",
-     "d": "Buy 20 trending designs to test quality and demand."
+     "t": "Distribute PG Pamphlets",
+     "d": "Target student hostels and corporate offices nearby"
     }
    ],
-   "question": "Kya aap online reselling try karna chahte hain?",
+   "question": "Aap daily home tiffin ke kitne rupaye denge?",
    "sources": [],
    "hashtags": [
-    "handbagreseller",
-    "resellingbusiness",
+    "tiffinbusiness",
+    "homecookedfood",
+    "tiffinservice",
     "smallbusinessindia",
     "tier2business",
-    "instabusiness",
-    "resellercommunity",
-    "fashionreseller",
+    "foodstartup",
     "aslihisaab",
-    "startupindia"
+    "businessideas"
    ],
-   "budget": 100000
+   "budget": 50000
   }
  }
 }
