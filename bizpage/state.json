@@ -15,15 +15,16 @@
   "Fresh Juice Counter",
   "Saree Kurti Reselling",
   "Handbag Reselling Business",
-  "Home Tiffin Delivery Business"
+  "Home Tiffin Delivery Business",
+  "Mixer Fan Repair Kiosk"
  ],
- "count": 16,
+ "count": 17,
  "date": "2026-12-02",
  "slots": [
   {
    "t": "09:15",
    "fmt": "carousel",
-   "done": false
+   "done": true
   },
   {
    "t": "12:09",
@@ -42,126 +43,121 @@
   }
  ],
  "today_idea": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "raw": {
-   "name": "Home Tiffin Delivery Business",
-   "unit": "tiffin",
-   "icon": "food",
-   "price": 80,
-   "hook": "50k budget se Tiffin business: Kitna bachega?",
+   "name": "Mixer Fan Repair Kiosk",
+   "unit": "service",
+   "icon": "gear",
+   "price": 220,
+   "hook": "Rs 50k me Appliance Repair Shop: kitna bachega?",
    "capital_items": [
     {
-     "n": "Stainless Tiffin Sets",
-     "amt": 10000,
-     "d": "40 three tier steel tiffin boxes",
+     "n": "Taparia Hand Toolset",
+     "amt": 2200,
+     "d": "Screwdrivers pliers spanners set",
      "tag": "anumaan"
     },
     {
-     "n": "Commercial Gas Stove",
-     "amt": 4500,
-     "d": "High pressure double burner stove",
+     "n": "Digital Multimeter Kit",
+     "amt": 650,
+     "d": "Voltage current continuity tester",
      "tag": "anumaan"
     },
     {
-     "n": "Large Cooking Utensils",
-     "amt": 12000,
-     "d": "Big kadai handi and serving utensils",
+     "n": "Wooden Repair Table",
+     "amt": 6500,
+     "d": "Custom counter with electrical board",
      "tag": "anumaan"
     },
     {
-     "n": "Insulated Delivery Bags",
-     "amt": 2400,
-     "d": "Hot retention thermal delivery bags",
+     "n": "Initial Spare Stock",
+     "amt": 15000,
+     "d": "Couplers bushes capacitors shafts wires",
      "tag": "anumaan"
     },
     {
-     "n": "FSSAI Basic Licence",
-     "amt": 100,
-     "d": "Govt registration fee one year",
+     "n": "Flex Board Signage",
+     "amt": 1800,
+     "d": "Front shop branding banner",
      "tag": "anumaan"
     }
    ],
    "unit_costs": [
     {
-     "n": "Atta and Rice per meal",
-     "amt": 12.5,
+     "n": "Spare Part Coupler/Capacitor",
+     "amt": 45,
      "tag": "anumaan"
     },
     {
-     "n": "Dal and Vegetables",
-     "amt": 18,
+     "n": "Wires Solder Sleeve Tape",
+     "amt": 8.5,
      "tag": "anumaan"
     },
     {
-     "n": "Cooking Oil Spices LPG",
-     "amt": 9.5,
+     "n": "Lubricant Oil Cleaner",
+     "amt": 5,
      "tag": "anumaan"
     },
     {
-     "n": "Packaging and foil wrap",
-     "amt": 4,
-     "tag": "anumaan"
-    },
-    {
-     "n": "Salad pickle delivery fuel",
-     "amt": 6,
+     "n": "Testing Paper Pouch",
+     "amt": 2.5,
      "tag": "anumaan"
     }
    ],
    "scenarios": [
     {
      "label": "Kamzor jagah",
-     "per_day": 20,
-     "fixed": 5000,
-     "note": "Low initial student orders"
+     "per_day": 4,
+     "fixed": 3500,
+     "note": "Slow footfall in off season"
     },
     {
      "label": "Theek-thaak",
-     "per_day": 50,
-     "fixed": 12000,
-     "note": "Steady PG and office monthly clients"
+     "per_day": 10,
+     "fixed": 4500,
+     "note": "Steady local neighborhood repairs"
     },
     {
      "label": "Viral jagah",
-     "per_day": 100,
-     "fixed": 25000,
-     "note": "High volume with hired helpers"
+     "per_day": 22,
+     "fixed": 9000,
+     "note": "Busy main market location"
     }
    ],
    "truths": [
-    "Waking up at 4 AM daily is compulsory for morning deliveries.",
-    "Customers cancel monthly subscriptions frequently without prior notice.",
-    "Food quality and taste must stay consistent every single day."
+    "Winter months see low demand for fan repairs.",
+    "Customers bargain heavily on spare part costs.",
+    "Quality spare parts sourcing needs solid local suppliers."
    ],
    "tasks": [
     {
-     "t": "Get FSSAI Licence",
-     "d": "Apply online for basic registration on FSSAI portal"
+     "t": "Find Wholesale Supplier",
+     "d": "Locate local electrical market spare vendor."
     },
     {
-     "t": "Buy Steel Tiffins",
-     "d": "Purchase 40 heavy duty steel tiffins wholesale"
+     "t": "Rent Small Kiosk",
+     "d": "Finalize 40 sq ft booth in market."
     },
     {
-     "t": "Create Weekly Menu",
-     "d": "Fix daily rotating menu for lunch and dinner"
+     "t": "Buy Tool Kit",
+     "d": "Purchase Taparia tools and testing board."
     },
     {
-     "t": "Distribute PG Pamphlets",
-     "d": "Target student hostels and corporate offices nearby"
+     "t": "Distribute Leaflets",
+     "d": "Promote repair service in nearby apartments."
     }
    ],
-   "question": "Aap daily home tiffin ke kitne rupaye denge?",
+   "question": "Aapke ghar ka mixer kitna purana hai?",
    "sources": [],
    "hashtags": [
-    "tiffinbusiness",
-    "homecookedfood",
-    "tiffinservice",
-    "smallbusinessindia",
-    "tier2business",
-    "foodstartup",
-    "aslihisaab",
-    "businessideas"
+    "#smallbusinessindia",
+    "#repairshop",
+    "#applianceservice",
+    "#tier2cities",
+    "#businessideas",
+    "#hisaab",
+    "#minibusiness",
+    "#entrepreneurship"
    ],
    "budget": 50000
   }
