@@ -16,15 +16,16 @@
   "Saree Kurti Reselling",
   "Handbag Reselling Business",
   "Home Tiffin Delivery Business",
-  "Mixer Fan Repair Kiosk"
+  "Mixer Fan Repair Kiosk",
+  "Home Tiffin Service"
  ],
- "count": 17,
+ "count": 18,
  "date": "2026-12-03",
  "slots": [
   {
    "t": "09:56",
    "fmt": "reel",
-   "done": false
+   "done": true
   },
   {
    "t": "11:50",
@@ -43,123 +44,107 @@
   }
  ],
  "today_idea": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "raw": {
-   "name": "Mixer Fan Repair Kiosk",
-   "unit": "service",
-   "icon": "gear",
-   "price": 220,
-   "hook": "Rs 50k me Appliance Repair Shop: kitna bachega?",
+   "name": "Home Tiffin Service",
+   "unit": "tiffin",
+   "icon": "home",
+   "price": 90,
+   "hook": "Rs 1 lakh se tiffin service: asli hisaab",
    "capital_items": [
     {
-     "n": "Taparia Hand Toolset",
-     "amt": 2200,
-     "d": "Screwdrivers pliers spanners set",
-     "tag": "anumaan"
+     "n": "Gas + cooker",
+     "amt": 9000,
+     "d": "Gas set, cookers, kadhai"
     },
     {
-     "n": "Digital Multimeter Kit",
-     "amt": 650,
-     "d": "Voltage current continuity tester",
-     "tag": "anumaan"
+     "n": "Utensils",
+     "amt": 8000,
+     "d": "Large pots, ladles"
     },
     {
-     "n": "Wooden Repair Table",
-     "amt": 6500,
-     "d": "Custom counter with electrical board",
-     "tag": "anumaan"
+     "n": "Tiffin boxes",
+     "amt": 9000,
+     "d": "60 steel boxes"
     },
     {
-     "n": "Initial Spare Stock",
-     "amt": 15000,
-     "d": "Couplers bushes capacitors shafts wires",
-     "tag": "anumaan"
+     "n": "Bike for delivery",
+     "amt": 0,
+     "d": "Use your own"
     },
     {
-     "n": "Flex Board Signage",
-     "amt": 1800,
-     "d": "Front shop branding banner",
-     "tag": "anumaan"
+     "n": "FSSAI + packaging",
+     "amt": 4000,
+     "d": "Licence, labels"
     }
    ],
    "unit_costs": [
     {
-     "n": "Spare Part Coupler/Capacitor",
-     "amt": 45,
-     "tag": "anumaan"
+     "n": "Roti + sabzi",
+     "amt": 24.0
     },
     {
-     "n": "Wires Solder Sleeve Tape",
-     "amt": 8.5,
-     "tag": "anumaan"
+     "n": "Dal + rice",
+     "amt": 16.0
     },
     {
-     "n": "Lubricant Oil Cleaner",
-     "amt": 5,
-     "tag": "anumaan"
+     "n": "Oil, masala, gas",
+     "amt": 9.0
     },
     {
-     "n": "Testing Paper Pouch",
-     "amt": 2.5,
-     "tag": "anumaan"
+     "n": "Packing",
+     "amt": 3.0
+    },
+    {
+     "n": "Delivery petrol",
+     "amt": 4.0
     }
    ],
    "scenarios": [
     {
-     "label": "Kamzor jagah",
-     "per_day": 4,
-     "fixed": 3500,
-     "note": "Slow footfall in off season"
+     "label": "Kamzor start",
+     "per_day": 15,
+     "fixed": 2000,
+     "note": "15 tiffin roz"
     },
     {
      "label": "Theek-thaak",
-     "per_day": 10,
-     "fixed": 4500,
-     "note": "Steady local neighborhood repairs"
+     "per_day": 40,
+     "fixed": 5000,
+     "note": "Offices + PG"
     },
     {
      "label": "Viral jagah",
-     "per_day": 22,
-     "fixed": 9000,
-     "note": "Busy main market location"
+     "per_day": 90,
+     "fixed": 16000,
+     "note": "2 helpers"
     }
    ],
    "truths": [
-    "Winter months see low demand for fan repairs.",
-    "Customers bargain heavily on spare part costs.",
-    "Quality spare parts sourcing needs solid local suppliers."
+    "Customer bharosa banane mein 2-3 mahine lagte hain",
+    "Roz subah jaldi uthna padta hai",
+    "Ek din khana kharab, to sab customer jaate hain"
    ],
    "tasks": [
     {
-     "t": "Find Wholesale Supplier",
-     "d": "Locate local electrical market spare vendor."
+     "t": "Menu fix karo",
+     "d": "2 sabzi, dal, rice, roti"
     },
     {
-     "t": "Rent Small Kiosk",
-     "d": "Finalize 40 sq ft booth in market."
+     "t": "Free trial do",
+     "d": "10 logon ko ek-ek tiffin"
     },
     {
-     "t": "Buy Tool Kit",
-     "d": "Purchase Taparia tools and testing board."
+     "t": "Monthly plan",
+     "d": "Advance leke shuru karo"
     },
     {
-     "t": "Distribute Leaflets",
-     "d": "Promote repair service in nearby apartments."
+     "t": "Time pakka rakho",
+     "d": "Roz ek hi time pe delivery"
     }
    ],
-   "question": "Aapke ghar ka mixer kitna purana hai?",
-   "sources": [],
-   "hashtags": [
-    "#smallbusinessindia",
-    "#repairshop",
-    "#applianceservice",
-    "#tier2cities",
-    "#businessideas",
-    "#hisaab",
-    "#minibusiness",
-    "#entrepreneurship"
-   ],
-   "budget": 50000
+   "question": "Aapke area mein tiffin ka kitna rate hai?",
+   "budget": 100000
   }
  }
 }
