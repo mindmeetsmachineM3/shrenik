@@ -1,6 +1,0 @@
-Pillow
-numpy
-scipy
-requests
-edge-tts
-imageio-ffmpeg
