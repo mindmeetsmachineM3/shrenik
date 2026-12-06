@@ -1,87 +1,76 @@
-name: Biz auto-post
-# Runs every 20 min between 07:30 and 23:30 IST. Each day it picks 4 random times and posts when one is due.
+name: Thriller auto-post
+# One story a day, 3 Reels (Part 1/3 ~12-14h, Part 2/3 ~16:30-19h, Part 3/3 ~20:30-22:30 IST). The job runs every 20 minutes and posts the next part when its time has come.
 on:
   schedule:
-    - cron: "53 2 * * *"    # 08:23 IST
-    - cron: "47 4 * * *"    # 10:17 IST
-    - cron: "41 5 * * *"    # 11:11 IST
-    - cron: "23 6 * * *"    # 11:53 IST
-    - cron: "9 7 * * *"    # 12:39 IST
-    - cron: "11 8 * * *"    # 13:41 IST
-    - cron: "37 9 * * *"    # 15:07 IST
-    - cron: "37 10 * * *"    # 16:07 IST
-    - cron: "29 11 * * *"    # 16:59 IST
-    - cron: "29 13 * * *"    # 18:59 IST
-    - cron: "17 14 * * *"    # 19:47 IST
-    - cron: "41 15 * * *"    # 21:11 IST
+    - cron: "7,27,47 5-17 * * *"
   workflow_dispatch:
     inputs:
-      force:
-        description: "Post this format NOW (empty = follow today's plan)"
-        type: choice
-        default: ""
-        options: ["", reel, carousel, poster]
       dry_run:
-        description: "Make it but do NOT post (use for the first test)"
+        description: "Build the due part but do NOT post (first test)"
         type: boolean
         default: true
+      force:
+        description: "Post this part now (1, 2 or 3). Empty = normal"
+        type: choice
+        default: ""
+        options: ["", "1", "2", "3"]
       diagnose:
-        description: "Only check the Instagram token and quota"
+        description: "Only check Instagram token, quota, Cloudinary and Gemini key"
         type: boolean
         default: false
 concurrency:
-  group: biz-post
+  group: thriller-post
   cancel-in-progress: false
 permissions:
   contents: write
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
       CLOUDINARY_UPLOAD_PRESET: ${{ secrets.CLOUDINARY_UPLOAD_PRESET }}
-      SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
-      ELEVEN_API_KEY: ${{ secrets.ELEVEN_API_KEY }}
-      ELEVEN_VOICE: ${{ secrets.ELEVEN_VOICE }}
-      VOICE_RATE: ${{ vars.VOICE_RATE }}
+      GEMINI_TTS_VOICE: ${{ vars.GEMINI_TTS_VOICE }}
+      GEMINI_TTS_STYLE: ${{ vars.GEMINI_TTS_STYLE }}
       VOICE_PITCH: ${{ vars.VOICE_PITCH }}
+      THRILL_SPEED: ${{ vars.THRILL_SPEED }}
+      THRILL_TTS: ${{ vars.THRILL_TTS }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - name: Find project folder
+      - name: Is anything due?
+        id: due
+        run: python3 due.py >> "$GITHUB_OUTPUT"
+      - name: Install
+        if: ${{ github.event_name == 'workflow_dispatch' || steps.due.outputs.run == 'true' }}
         run: |
-          D=$(dirname "$(find . -name autopost.py -not -path './.git/*' | head -1)")
-          echo "PROJ=$D" >> $GITHUB_ENV; ls -la "$D"
-      - run: pip install Pillow numpy scipy requests edge-tts imageio-ffmpeg
+          pip install -r requirements.txt
+          (sudo apt-get update -y && sudo apt-get install -y ffmpeg) || echo "apt failed, using the pip ffmpeg"
       - name: Diagnose
         if: ${{ inputs.diagnose }}
-        working-directory: ${{ env.PROJ }}
-        run: python autopost.py --diagnose
+        run: python post.py --diagnose
       - name: Make and post
-        if: ${{ !inputs.diagnose }}
-        working-directory: ${{ env.PROJ }}
+        if: ${{ !inputs.diagnose && (github.event_name == 'workflow_dispatch' || steps.due.outputs.run == 'true') }}
         run: |
           ARGS=""
           if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
           if [ -n "${{ inputs.force }}" ]; then ARGS="$ARGS --force ${{ inputs.force }}"; fi
-          python autopost.py $ARGS
+          python post.py $ARGS
       - name: Save state
-        if: ${{ success() && !inputs.diagnose && inputs.dry_run != true }}
-        working-directory: ${{ env.PROJ }}
+        if: ${{ always() && !inputs.diagnose && inputs.dry_run != true && (github.event_name == 'workflow_dispatch' || steps.due.outputs.run == 'true') }}
         run: |
-          git config user.name "biz-bot"; git config user.email "biz-bot@users.noreply.github.com"
-          git add state.json
+          git config user.name "thriller-bot"; git config user.email "thriller-bot@users.noreply.github.com"
+          git add state.json || true
           if git diff --cached --quiet; then echo "no change"; else
-            git commit -m "state"; git pull --rebase origin "${{ github.ref_name }}" || true; git push; fi
+            git commit -m "state [skip ci]"; git pull --rebase origin "${{ github.ref_name }}" || true; git push; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: output
-          path: ${{ env.PROJ }}/output/
+          path: output/
           retention-days: 7
           if-no-files-found: ignore
