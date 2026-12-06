@@ -1,0 +1,128 @@
+"""Daily auto-poster: ONE story per day, posted as 3 Reels (Part 1/3, 2/3, 3/3) at random times.
+Run by GitHub Actions every ~20 minutes; it posts the next part when its time has come.
+  python post.py                    normal run
+  python post.py --dry-run          build today's due part, do not post, do not save state
+  python post.py --force N          post part N now (uses today's story)
+  python post.py --plan             show today's story and times
+  python post.py --diagnose         check tokens, quota, Cloudinary, Gemini key
+  python post.py --reset            forget everything (new story next run)
+  --fake                            silent preview (no TTS), fast"""
+import argparse
+import json
+import os
+import random
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import ig
+import reel
+import story as S
+
+ROOT = Path(__file__).parent
+STATE = ROOT / "state.json"
+OUT = ROOT / "output"
+IST = timezone(timedelta(hours=5, minutes=30))
+WINDOWS = [(11.5, 14.0), (16.5, 19.0), (20.5, 22.5)]      # IST hours for part 1, 2, 3
+MAX_LATE = 5 * 3600
+
+
+def load():
+    try:
+        return json.loads(STATE.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def save(st):
+    st.pop("_dirty", None)
+    STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def new_day(st, today, use_ai):
+    rng = random.Random(today)
+    story, how = S.make_story(st, rng, use_ai)
+    story.setdefault("id", today + "_story")
+    slots = []
+    for p, (a0, a1) in enumerate(WINDOWS, 1):
+        m = int(rng.uniform(a0, a1) * 60)
+        slots.append({"part": p, "t": f"{m // 60:02d}:{m % 60:02d}", "done": False, "missed": False})
+    st["day"], st["story"], st["slots"], st["how"] = today, story, slots, how
+    st["count"] = st.get("count", 0) + 1
+    st.setdefault("used", []).append(story.get("source_title") or story.get("title"))
+    st["used"].append(story["id"])
+    print(f"NEW DAY {today}: {story['title']} ({how})")
+    print("Times:", [(s["part"], s["t"]) for s in slots])
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--force", type=int, choices=[1, 2, 3])
+    ap.add_argument("--plan", action="store_true")
+    ap.add_argument("--diagnose", action="store_true")
+    ap.add_argument("--reset", action="store_true")
+    ap.add_argument("--fake", action="store_true")
+    ap.add_argument("--no-ai", action="store_true")
+    a = ap.parse_args()
+    if a.diagnose:
+        ig.diagnose()
+        return
+    if a.reset:
+        STATE.write_text("{}")
+        print("state reset")
+        return
+    st = load()
+    now = datetime.now(IST)
+    today, hm = now.strftime("%Y-%m-%d"), now.strftime("%H:%M")
+    if st.get("day") != today or not st.get("story"):
+        new_day(st, today, not a.no_ai)
+        if not a.dry_run:
+            save(st)                                   # keep the story even if posting fails, so the 3 parts stay one story
+    story = st["story"]
+    if a.plan:
+        print(json.dumps({"story": story["title"], "how": st.get("how"), "slots": st["slots"]}, ensure_ascii=False, indent=1))
+        return
+    slot = None
+    if a.force:
+        slot = next(s for s in st["slots"] if s["part"] == a.force)
+    else:
+        for s in st["slots"]:
+            if s["done"] or s["missed"]:
+                continue
+            if s["t"] > hm:
+                break                                    # not yet; parts go in order
+            late = (datetime.strptime(hm, "%H:%M") - datetime.strptime(s["t"], "%H:%M")).seconds
+            if late > MAX_LATE:
+                s["missed"] = True
+                print("part", s["part"], "missed (too late), skipping")
+                continue
+            slot = s
+            break
+    if not slot:
+        print("Nothing due now.", hm, [(s["part"], s["t"], "done" if s["done"] else ("missed" if s["missed"] else "wait")) for s in st["slots"]])
+        if not a.dry_run:
+            save(st)
+        return
+    part = slot["part"]
+    print(f"Part {part}/3 of '{story['title']}'")
+    mp4, vname, total = reel.render(story, part, OUT / f"{story['id']}_part{part}.mp4", a.fake)
+    cap = S.caption(story, part)
+    (OUT / f"{story['id']}_part{part}.txt").write_text(cap + "\n\nFIRST COMMENT:\n" + S.first_comment(story, part), encoding="utf-8")
+    print(f"rendered {total:.1f}s, voice={vname}")
+    if a.dry_run:
+        print("DRY RUN: not posted.\n" + cap)
+        return
+    mid = ig.reel(mp4, cap)
+    print("POSTED", mid)
+    ig.comment(mid, S.first_comment(story, part))
+    slot["done"] = True
+    save(st)
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except ig.TokenError as ex:
+        print("TOKEN PROBLEM:", ex, file=sys.stderr)
+        sys.exit(1)
