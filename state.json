@@ -1,0 +1,213 @@
+{
+ "used": [
+  "The Signal-Man",
+  "signalman"
+ ],
+ "day": "2026-12-07",
+ "story": {
+  "id": "signalman",
+  "title": "The Signal-Man",
+  "kind": "classic",
+  "tag": "CLASSIC · DICKENS · 1866",
+  "palette": "ice",
+  "credit": "Retold in our own words from 'The Signal-Man' by Charles Dickens (1866, public domain).",
+  "hook": "Ek aawaaz jo har baar maut se pehle sunai deti thi.",
+  "hashtags": [
+   "#psychologicalthriller",
+   "#classicstory",
+   "#darkstories",
+   "#mysterystory",
+   "#storytimehindi",
+   "#thrillerreels",
+   "#dickens",
+   "#shortstory"
+  ],
+  "parts": [
+   {
+    "comment_q": "Ek parchhaai jo bhavishya batati hai... aap sunte toh?",
+    "scenes": [
+     {
+      "say": "Railway line ke kinare ek akela signal-man. Raat ka sannata.",
+      "motif": "tracks",
+      "text": "1866",
+      "sfx": "rain",
+      "intensity": 0.4
+     },
+     {
+      "say": "Ek musafir upar se pukaarta hai... aur wo darr ke peeche hat jaata hai.",
+      "motif": "window",
+      "text": "",
+      "sfx": "whisper",
+      "intensity": 0.5
+     },
+     {
+      "say": "Wo kehta hai: aapki aawaaz bilkul uss jaisi thi, jo mujhe saalon se sataati hai.",
+      "motif": "corridor",
+      "text": "",
+      "sfx": "none",
+      "intensity": 0.5
+     },
+     {
+      "say": "Tunnel ke muh par ek parchhaai. Ek haath chehre par, doosra zor se hilta hua.",
+      "motif": "street",
+      "text": "EK HAATH CHEHRE PAR",
+      "sfx": "sting",
+      "intensity": 0.7
+     },
+     {
+      "say": "Aur jab bhi wo dikhti hai... kuch bura ho jaata hai.",
+      "motif": "clock",
+      "text": "",
+      "sfx": "tick",
+      "intensity": 0.6
+     },
+     {
+      "say": "Pehli baar dikhi, aur ghanton mein tunnel mein train ki bhayanak takkar.",
+      "motif": "tracks",
+      "text": "",
+      "sfx": "hit",
+      "intensity": 0.8
+     },
+     {
+      "say": "Aur aaj raat... wo phir wahin khadi hai.",
+      "motif": "street",
+      "text": "PHIR WAHIN",
+      "sfx": "whisper",
+      "intensity": 1.0
+     }
+    ]
+   },
+   {
+    "comment_q": "Aapke hisaab se wo parchhaai kiske liye aayi thi?",
+    "scenes": [
+     {
+      "say": "Signal-man ko wo parchhaai dobara dikhi thi.",
+      "motif": "tracks",
+      "text": "PART 2",
+      "sfx": "none",
+      "intensity": 0.5
+     },
+     {
+      "say": "Doosri baar dikhi, aur ek train mein ek yuvti ki achanak maut ho gayi.",
+      "motif": "window",
+      "text": "",
+      "sfx": "hit",
+      "intensity": 0.7
+     },
+     {
+      "say": "Musafir ne samjhaya: ye sirf aapka dimaag hai, aankhon ka dhokha.",
+      "motif": "maze",
+      "text": "",
+      "sfx": "none",
+      "intensity": 0.5
+     },
+     {
+      "say": "Par signal-man ka dukh ye tha ki wo kabhi saaf nahi bolti.",
+      "motif": "clock",
+      "text": "",
+      "sfx": "tick",
+      "intensity": 0.6
+     },
+     {
+      "say": "Wo bas chillaati hai: raasta saaf karo! Par kiske liye? Aur kab?",
+      "motif": "corridor",
+      "text": "KISKE LIYE?",
+      "sfx": "whisper",
+      "intensity": 0.7
+     },
+     {
+      "say": "Isliye har ghanti par uske kaan khade rehte the.",
+      "motif": "clock",
+      "text": "",
+      "sfx": "tick",
+      "intensity": 0.8
+     },
+     {
+      "say": "Agli shaam main pahuncha... tunnel ke paas ek aadmi khada tha. Ek haath chehre par.",
+      "motif": "street",
+      "text": "EK HAATH CHEHRE PAR",
+      "sfx": "sting",
+      "intensity": 1.0
+     }
+    ]
+   },
+   {
+    "comment_q": "Kya wo bhavishya dekh raha tha ya sirf dimaag ka khel? Likho!",
+    "scenes": [
+     {
+      "say": "Wo signal-man tha... ya wahi parchhaai? Main ruk gaya.",
+      "motif": "street",
+      "text": "",
+      "sfx": "breath",
+      "intensity": 0.8
+     },
+     {
+      "say": "Tabhi neeche se kuch log daude aaye. Ek ghabraya hua driver chilla raha tha.",
+      "motif": "tracks",
+      "text": "",
+      "sfx": "whisper",
+      "intensity": 0.7
+     },
+     {
+      "say": "Signal-man ko engine ne takkar maar di thi.",
+      "motif": "tracks",
+      "text": "",
+      "sfx": "hit",
+      "intensity": 1.0
+     },
+     {
+      "say": "Driver ne bataya: maine chillaakar kaha tha, neeche waale, raasta saaf karo!",
+      "motif": "card",
+      "text": "WAHI SHABD",
+      "sfx": "sting",
+      "intensity": 0.7
+     },
+     {
+      "say": "Aur bachne ke liye maine apna haath chehre par rakh liya tha.",
+      "motif": "static",
+      "text": "",
+      "sfx": "static",
+      "intensity": 0.8
+     },
+     {
+      "say": "Wahi shabd. Wahi ishaara. Wo sandesh signal-man ke liye hi tha.",
+      "motif": "corridor",
+      "text": "",
+      "sfx": "sting",
+      "intensity": 0.9
+     },
+     {
+      "say": "Aapko kya lagta hai: bhavishya ya dimaag ka khel?",
+      "motif": "card",
+      "text": "AAPKA KYA KEHNA HAI?",
+      "sfx": "none",
+      "intensity": 0.4
+     }
+    ]
+   }
+  ],
+  "source_title": "The Signal-Man"
+ },
+ "slots": [
+  {
+   "part": 1,
+   "t": "13:31",
+   "done": false,
+   "missed": false
+  },
+  {
+   "part": 2,
+   "t": "18:23",
+   "done": false,
+   "missed": false
+  },
+  {
+   "part": 3,
+   "t": "21:50",
+   "done": false,
+   "missed": false
+  }
+ ],
+ "how": "built-in library (script not usable: gemini-3.7-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeo)",
+ "count": 1
+}
