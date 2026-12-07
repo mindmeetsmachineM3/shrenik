@@ -2,6 +2,7 @@
 Run by GitHub Actions every ~20 minutes; it posts the next part when its time has come.
   python post.py                    normal run
   python post.py --dry-run          build today's due part, do not post, do not save state
+  python post.py --now              post the NEXT unposted part right now, whatever the time (manual use)
   python post.py --force N          post part N now (uses today's story)
   python post.py --plan             show today's story and times
   python post.py --diagnose         check tokens, quota, Cloudinary, Gemini key
@@ -59,6 +60,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--force", type=int, choices=[1, 2, 3])
+    ap.add_argument("--now", action="store_true")
     ap.add_argument("--plan", action="store_true")
     ap.add_argument("--diagnose", action="store_true")
     ap.add_argument("--reset", action="store_true")
@@ -86,6 +88,12 @@ def main():
     slot = None
     if a.force:
         slot = next(s for s in st["slots"] if s["part"] == a.force)
+    elif a.now:
+        slot = next((s for s in st["slots"] if not s["done"]), None)
+        if not slot:
+            print("All 3 parts of today's story are already posted. A new story starts tomorrow.")
+            return
+        slot["missed"] = False
     else:
         for s in st["slots"]:
             if s["done"] or s["missed"]:
