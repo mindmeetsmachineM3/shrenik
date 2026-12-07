@@ -36,23 +36,23 @@ def _pad(x, n):
 
 
 # ------------------------------------------------------------------ beds
-def drone(total, seed, root=55.0):
+def drone(total, seed, root=73.42):
+    """dark pad, not a rumble: partials between 150 and 1200 Hz, slow swells, nothing below ~80 Hz"""
     rg = _rng(seed)
     n = int(total * SR)
     t = np.arange(n) / SR
-    lift = 1 + .12 * np.clip((t - total * .55) / (total * .45), 0, 1) ** 2        # the tension slowly climbs
+    lift = 1 + .06 * np.clip((t - total * .55) / (total * .45), 0, 1) ** 2        # the tension climbs a little near the end
     out = np.zeros(n)
-    for mult, amp, det in ((1, 1.0, 0.0), (1.5, .55, .004), (2.0, .4, -.003), (.5, .9, 0.0), (3.0, .16, .006), (2.52, .12, -.008)):
+    for mult, amp, det in ((1, .25, 0.0), (2.0, 1.0, 0.0), (3.0, .6, 0.0), (4.0, .35, 0.0)):
         ph = rg.uniform(0, 6.28)
-        lfo = .6 + .4 * np.sin(2 * np.pi * (.05 + .03 * rg.random()) * t + rg.uniform(0, 6.28))
-        out += amp * lfo * np.sin(2 * np.pi * root * mult * (1 + det) * np.cumsum(lift) / SR + ph)
-    air = _f(rg.standard_normal(n), "bandpass", [180, 900], 2) * .05
-    air *= .5 + .5 * np.sin(2 * np.pi * .07 * t + 1.3)
-    out = _f(out + air, "lowpass", 900)
+        swell = .25 + .75 * (.5 + .5 * np.sin(2 * np.pi * (.045 + .03 * rg.random()) * t + rg.uniform(0, 6.28)))
+        out += amp * swell * np.sin(2 * np.pi * root * mult * (1 + det) * np.cumsum(lift) / SR + ph)
+    air = _f(rg.standard_normal(n), "bandpass", [300, 1500], 2) * .035 * (.4 + .6 * np.sin(2 * np.pi * .06 * t + 1.3) ** 2)
+    out = _f(out + air, "bandpass", [110, 1500], 2)
     return _norm(out, .5)
 
 
-def heartbeat(total, seed, start=.45, bpm0=56, bpm1=92):
+def heartbeat(total, seed, start=.6, bpm0=54, bpm1=84):
     n = int(total * SR)
     out = np.zeros(n)
     t0 = total * start
@@ -66,7 +66,7 @@ def heartbeat(total, seed, start=.45, bpm0=56, bpm1=92):
             if i + m >= n:
                 break
             tt = np.arange(m) / SR
-            thump = np.sin(2 * np.pi * (62 - 22 * tt / .22) * tt) * np.exp(-tt * 20) * amp * (.45 + .55 * k)
+            thump = np.sin(2 * np.pi * (96 - 40 * tt / .22) * tt) * np.exp(-tt * 24) * amp * (.35 + .5 * k)
             out[i:i + m] += thump
         pos += 60.0 / bpm
     return out
@@ -80,8 +80,8 @@ def sfx(name, seed=0, length=2.0):
     if name == "hit":
         m = int(1.3 * SR); tt = np.arange(m) / SR
         a = _f(rg.standard_normal(m), "lowpass", 380) * np.exp(-tt * 5)
-        b = np.sin(2 * np.pi * (75 * np.exp(-tt * 2.2) + 28) * tt) * np.exp(-tt * 3.2)
-        return _norm(a * .9 + b * 1.3, .95)
+        b = np.sin(2 * np.pi * (120 * np.exp(-tt * 2.6) + 52) * tt) * np.exp(-tt * 3.6)
+        return _norm(_f(a * .7 + b * 1.2, "highpass", 55), .8)
     if name == "tick":
         m = int(.18 * SR); tt = np.arange(m) / SR
         c = _f(rg.standard_normal(m), "bandpass", [1800, 5200], 2) * np.exp(-tt * 140) + np.sin(2 * np.pi * 900 * tt) * np.exp(-tt * 90) * .4
@@ -97,17 +97,17 @@ def sfx(name, seed=0, length=2.0):
         c *= np.sin(np.pi * np.clip(tt / 1.6, 0, 1)) ** 1.4 * (.6 + .4 * np.sin(2 * np.pi * 13 * tt))
         return _norm(c, .7)
     if name == "rain":
-        c = _f(rg.standard_normal(n), "bandpass", [1500, 9000], 2)
+        c = _f(rg.standard_normal(n), "bandpass", [1500, 6500], 2)
         c *= .7 + .3 * np.sin(2 * np.pi * .3 * t)
         k = np.minimum(1, np.minimum(t / .4, (length - t) / .6).clip(0))
-        return _norm(c * k, .45)
+        return _norm(c * k, .22)
     if name == "whisper":
         m = int(2.0 * SR); tt = np.arange(m) / SR
         fc = 1800 + 900 * np.sin(2 * np.pi * 1.7 * tt)
         c = _f(rg.standard_normal(m), "bandpass", [1200, 4200], 2)
         gate = (np.sin(2 * np.pi * 3.3 * tt + rg.uniform(0, 6)) > -.1).astype(float)
         gate = _f(gate, "lowpass", 30, 1)
-        return _norm(c * gate * np.sin(np.pi * tt / 2.0) ** 2, .55)
+        return _norm(c * gate * np.sin(np.pi * tt / 2.0) ** 2, .35)
     if name == "knock":
         m = int(1.3 * SR); out = np.zeros(m)
         for off in (0, .34, .62):
@@ -117,17 +117,17 @@ def sfx(name, seed=0, length=2.0):
     if name == "static":
         m = int(.7 * SR); tt = np.arange(m) / SR
         c = rg.standard_normal(m) * np.exp(-tt * 3) * (rg.random(m) > .3)
-        return _norm(_f(c, "highpass", 1200), .5)
+        return _norm(_f(c, "bandpass", [1200, 6000], 2), .3)
     if name == "riser":
         tt = t
-        sweep = np.sin(2 * np.pi * np.cumsum(180 + 1500 * (tt / max(length, 1)) ** 2) / SR)
-        nz = _f(rg.standard_normal(n), "highpass", 800)
-        e = (tt / length) ** 2.2
-        return _norm((sweep * .5 + nz * .7) * e, .7)
+        sweep = np.sin(2 * np.pi * np.cumsum(160 + 700 * (tt / max(length, 1)) ** 2) / SR)
+        nz = _f(rg.standard_normal(n), "bandpass", [500, 4500], 2)
+        e = (tt / length) ** 2.6
+        return _norm((sweep * .35 + nz * .5) * e, .45)
     if name == "sting":
         m = int(1.8 * SR); tt = np.arange(m) / SR
-        c = sum(np.sin(2 * np.pi * f * tt * (1 + .004 * np.sin(2 * np.pi * 6 * tt))) for f in (1760, 1864, 2349)) * np.exp(-tt * 2.4)
-        return _norm(c, .6)
+        c = sum(np.sin(2 * np.pi * f * tt * (1 + .003 * np.sin(2 * np.pi * 5 * tt))) for f in (698, 740, 932)) * np.exp(-tt * 3.0)
+        return _norm(_f(c, "lowpass", 2500), .4)
     if name == "breath":
         m = int(1.5 * SR); tt = np.arange(m) / SR
         c = _f(rg.standard_normal(m), "bandpass", [300, 2200], 2) * np.sin(np.pi * tt / 1.5) ** 2
@@ -145,7 +145,7 @@ def sfx(name, seed=0, length=2.0):
         for k in range(14):
             i = int(rg.uniform(0, .5) * SR); L = int(.05 * SR); tt = np.arange(L) / SR
             out[i:i + L] += _f(rg.standard_normal(L), "bandpass", [2500, 9500], 2) * np.exp(-tt * 70) * rg.uniform(.3, 1)
-        return _norm(out, .7)
+        return _norm(out, .5)
     if name == "whoosh":
         m = int(1.0 * SR); tt = np.arange(m) / SR
         c = _f(rg.standard_normal(m), "bandpass", [400, 5000], 2) * np.sin(np.pi * tt) ** 2
@@ -170,8 +170,8 @@ def compose(durs, sfx_names, total, seed, ending="cliff", out_dir="."):
     """durs: per-scene seconds; sfx_names: per-scene sfx name or 'none'. ending: 'cliff' (riser, sudden silence, sting) | 'resolve' (long fade + deep hit)"""
     out_dir = Path(out_dir)
     n = int((total + .6) * SR)
-    music = _pad(drone(total + .6, seed, root=float(np.random.default_rng(int(seed)).choice([49.0, 55.0, 58.27, 61.74]))), n)
-    music = music + .55 * _pad(heartbeat(total + .6, seed + 1), n)
+    music = _pad(drone(total + .6, seed, root=float(np.random.default_rng(int(seed)).choice([73.42, 82.41, 87.31, 92.5]))), n)
+    music = music + .3 * _pad(heartbeat(total + .6, seed + 1), n)
     fx = np.zeros(n)
     pos = 0.0
     for d, name in zip(durs, sfx_names):
@@ -187,9 +187,9 @@ def compose(durs, sfx_names, total, seed, ending="cliff", out_dir="."):
             fx[i:i + len(seg)] += seg * .8
         pos += d
     if ending == "cliff":
-        r = sfx("riser", seed + 9, 3.0)
-        i = int((total - 3.2) * SR)
-        fx[i:i + len(r)] += r[: max(0, n - i)] * .9
+        r = sfx("riser", seed + 9, 2.2)
+        i = int((total - 2.4) * SR)
+        fx[i:i + len(r)] += r[: max(0, n - i)] * .8
         cut = int((total - .35) * SR)
         music[cut:] *= np.linspace(1, 0, n - cut) ** 2
         s = sfx("sting", seed + 10)
@@ -207,7 +207,12 @@ def compose(durs, sfx_names, total, seed, ending="cliff", out_dir="."):
 
 
 def mix(voice, music, sfxw, out):
-    """voice on top; music ducks under the voice; sfx cut through"""
-    fc = ("[0:a]asplit=2[v][sc];[1:a]volume=0.55[m0];[m0][sc]sidechaincompress=threshold=0.02:ratio=9:attack=15:release=500[m];"
-          "[2:a]volume=0.55[s];[v][m][s]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95[o]")
+    """voice on top; music is low and ducks under the voice; effects are accents. Final loudness about -16 LUFS.
+    THRILL_MUSIC (default 0.18) and THRILL_SFX (default 0.40) scale the music and the effects; 0 turns them off."""
+    import os
+    mg = float(os.getenv("THRILL_MUSIC") or .18)
+    sg = float(os.getenv("THRILL_SFX") or .40)
+    fc = (f"[0:a]asplit=2[v][sc];[1:a]highpass=f=70,volume={mg}[m0];[m0][sc]sidechaincompress=threshold=0.015:ratio=10:attack=15:release=600[m];"
+          f"[2:a]highpass=f=90,volume={sg}[s];[v][m][s]amix=inputs=3:duration=first:normalize=0,"
+          "loudnorm=I=-16:TP=-1.5:LRA=9,alimiter=limit=0.95[o]")
     subprocess.run([FFMPEG, "-v", "error", "-y", "-i", str(voice), "-i", str(music), "-i", str(sfxw), "-filter_complex", fc, "-map", "[o]", "-ar", "44100", str(out)], check=True)
