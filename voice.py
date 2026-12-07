@@ -1,6 +1,7 @@
-"""Narration for the thriller page: a low, slow, hushed storyteller.
-Gemini TTS (one request per Reel, cut at the pauses) with edge-tts fallback. Then the voice is deepened a little, given a dark room tone and compressed.
-Env: GEMINI_TTS_VOICE (default Algenib), GEMINI_TTS_STYLE, EDGE_VOICE, THRILL_TTS=edge, VOICE_PITCH (1.0 = natural, 0.94 default), THRILL_SPEED."""
+"""Narration for the thriller page: a calm, natural storyteller with quiet tension (no whispering, no theatrical tricks).
+Gemini TTS (one request per Reel, cut at the pauses) with edge-tts fallback, then a light clean-up: low-cut, a little less mud, a little more clarity.
+Env: GEMINI_TTS_VOICE (default Orus; try Charon, Algenib, Fenrir), GEMINI_TTS_STYLE, EDGE_VOICE, THRILL_TTS=edge,
+VOICE_PITCH (1.0 = untouched; below 1.0 = deeper, 0.97 at most), THRILL_SPEED (0.98 default)."""
 import asyncio
 import base64
 import os
@@ -14,15 +15,15 @@ from pathlib import Path
 from ff import FFMPEG, dur
 
 API = "https://generativelanguage.googleapis.com/v1beta"
-VOICE = os.getenv("GEMINI_TTS_VOICE") or "Algenib"
+VOICE = os.getenv("GEMINI_TTS_VOICE") or "Orus"
 MODELS = [m for m in dict.fromkeys([os.getenv("GEMINI_TTS_MODEL") or "", "gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]) if m]
 LEGACY = ["gemini-2.5-flash-preview-tts"]
 STYLE = os.getenv("GEMINI_TTS_STYLE") or (
-    "a low, calm, intimate thriller storyteller speaking natural Hinglish (Hindi with English words), as if telling a dark secret at midnight; "
-    "slow and hushed, deliberate pauses before the scary words, voice dropping to a whisper on the twist, a little breath, never shouting, never robotic")
+    "a calm, natural, slightly low-pitched storyteller speaking everyday Hinglish (Hindi with English words) at an easy conversational pace; "
+    "quiet tension, small natural pauses, clear and warm, no whispering, no exaggerated drama, no robotic or announcer tone")
 EDGE_VOICE = os.getenv("EDGE_VOICE") or "en-IN-PrabhatNeural"
-PITCH = float(os.getenv("VOICE_PITCH") or 0.94)
-SPEED = float(os.getenv("THRILL_SPEED") or 0.97)
+PITCH = float(os.getenv("VOICE_PITCH") or 1.0)
+SPEED = float(os.getenv("THRILL_SPEED") or 0.98)
 
 
 def run(cmd):
@@ -135,7 +136,7 @@ def cuts_for(path, says, total):
 def edge_clip(text, out):
     import edge_tts
     async def go():
-        await edge_tts.Communicate(text, EDGE_VOICE, rate="-10%", pitch="-6Hz").save(str(out))
+        await edge_tts.Communicate(text, EDGE_VOICE, rate="-6%", pitch="-2Hz").save(str(out))
     asyncio.run(go())
 
 
@@ -173,14 +174,14 @@ def build(says, tmp, fake=False):
                 edge_clip(s, p)
                 raws.append(p)
     trim = "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.04,areverse,silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.04,areverse"
-    deep = f"asetrate=44100*{PITCH:.3f},aresample=44100,atempo={SPEED / PITCH:.4f}"       # a little lower, tempo kept
-    flt = (("anull" if fake else trim + "," + deep)
-           + ",equalizer=f=110:t=q:w=1.0:g=3.5,equalizer=f=3200:t=q:w=1.2:g=-2,acompressor=threshold=-20dB:ratio=3:attack=8:release=140,aecho=0.8:0.5:70:0.18")
+    shift = f"asetrate=44100*{PITCH:.3f},aresample=44100,atempo={SPEED / PITCH:.4f}" if abs(PITCH - 1) > .005 else f"atempo={SPEED:.4f}"
+    flt = (("anull" if fake else trim + "," + shift)
+           + ",highpass=f=85,equalizer=f=240:t=q:w=1.0:g=-2.5,equalizer=f=2800:t=q:w=1.0:g=2.0,acompressor=threshold=-22dB:ratio=2.5:attack=10:release=160")
     durs, wavs = [], []
     for i, p in enumerate(raws):
         a, b = tmp / f"t{i}.wav", tmp / f"s{i}.wav"
         run([FFMPEG, "-v", "error", "-y", "-i", str(p), "-af", flt, "-ar", "44100", "-ac", "1", str(a)])
-        d = max(2.4, dur(a) + .75)                       # a heavier pause after each line: suspense lives in the gaps
+        d = max(2.4, dur(a) + .7)                        # a pause after each line: the suspense lives in the gaps
         run([FFMPEG, "-v", "error", "-y", "-i", str(a), "-af", "adelay=120|120,apad", "-t", f"{d:.3f}", "-ar", "44100", "-ac", "1", str(b)])
         durs.append(d); wavs.append(b)
     lst = tmp / "l.txt"
