@@ -38,6 +38,8 @@ jobs:
       VOICE_PITCH: ${{ vars.VOICE_PITCH }}
       THRILL_SPEED: ${{ vars.THRILL_SPEED }}
       THRILL_TTS: ${{ vars.THRILL_TTS }}
+      THRILL_MUSIC: ${{ vars.THRILL_MUSIC }}
+      THRILL_SFX: ${{ vars.THRILL_SFX }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
