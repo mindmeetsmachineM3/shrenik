@@ -1,0 +1,65 @@
+name: Thriller MANUAL post
+# Press "Run workflow" to post by hand. It always does the work (no waiting for the schedule).
+# part = next  -> posts the next part of today's story that is not posted yet (Part 1, then 2, then 3)
+on:
+  workflow_dispatch:
+    inputs:
+      part:
+        description: "Which part to post"
+        type: choice
+        default: "next"
+        options: ["next", "1", "2", "3"]
+      dry_run:
+        description: "Tick = only build the video, do NOT post"
+        type: boolean
+        default: false
+concurrency:
+  group: thriller-post
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
+      CLOUDINARY_UPLOAD_PRESET: ${{ secrets.CLOUDINARY_UPLOAD_PRESET }}
+      GEMINI_TTS_VOICE: ${{ vars.GEMINI_TTS_VOICE }}
+      GEMINI_TTS_STYLE: ${{ vars.GEMINI_TTS_STYLE }}
+      VOICE_PITCH: ${{ vars.VOICE_PITCH }}
+      THRILL_SPEED: ${{ vars.THRILL_SPEED }}
+      THRILL_TTS: ${{ vars.THRILL_TTS }}
+      THRILL_MUSIC: ${{ vars.THRILL_MUSIC }}
+      THRILL_SFX: ${{ vars.THRILL_SFX }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          (sudo apt-get update -y && sudo apt-get install -y ffmpeg) || echo "apt failed, using the pip ffmpeg"
+      - name: Make and post
+        run: |
+          ARGS="--now"
+          if [ "${{ inputs.part }}" != "next" ]; then ARGS="--force ${{ inputs.part }}"; fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          python post.py $ARGS
+      - name: Save state
+        if: ${{ always() && inputs.dry_run != true }}
+        run: |
+          git config user.name "thriller-bot"; git config user.email "thriller-bot@users.noreply.github.com"
+          git add state.json || true
+          if git diff --cached --quiet; then echo "no change"; else
+            git commit -m "state [skip ci]"; git pull --rebase origin "${{ github.ref_name }}" || true; git push; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: output
+          path: output/
+          retention-days: 7
+          if-no-files-found: ignore
