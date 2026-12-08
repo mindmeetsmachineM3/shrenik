@@ -195,18 +195,18 @@
    "part": 1,
    "t": "12:58",
    "done": false,
-   "missed": false
+   "missed": true
   },
   {
    "part": 2,
    "t": "17:12",
    "done": false,
-   "missed": false
+   "missed": true
   },
   {
    "part": 3,
    "t": "20:34",
-   "done": false,
+   "done": true,
    "missed": false
   }
  ],
