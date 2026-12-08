@@ -1,213 +1,215 @@
 {
  "used": [
   "The Signal-Man",
-  "signalman"
+  "signalman",
+  "The Dancing Plague",
+  "dancing1518"
  ],
- "day": "2026-12-07",
+ "day": "2026-12-08",
  "story": {
-  "id": "signalman",
-  "title": "The Signal-Man",
-  "kind": "classic",
-  "tag": "CLASSIC · DICKENS · 1866",
-  "palette": "ice",
-  "credit": "Retold in our own words from 'The Signal-Man' by Charles Dickens (1866, public domain).",
-  "hook": "Ek aawaaz jo har baar maut se pehle sunai deti thi.",
+  "id": "dancing1518",
+  "title": "The Dancing Plague",
+  "kind": "case",
+  "tag": "TRUE CASE · STRASBOURG · 1518",
+  "palette": "blood",
+  "credit": "Based on documented history of the 1518 dancing plague in Strasbourg (historical records, encyclopedias). Retold in our own words; some details are disputed.",
+  "hook": "1518: ek aurat naachti rahi... aur poora shehar uske peeche.",
   "hashtags": [
+   "#truestory",
+   "#historymystery",
    "#psychologicalthriller",
-   "#classicstory",
-   "#darkstories",
-   "#mysterystory",
+   "#darkhistory",
+   "#mysteryfacts",
    "#storytimehindi",
    "#thrillerreels",
-   "#dickens",
-   "#shortstory"
+   "#1518"
   ],
   "parts": [
    {
-    "comment_q": "Ek parchhaai jo bhavishya batati hai... aap sunte toh?",
+    "comment_q": "Kya sach mein dimaag aisa kar sakta hai? Likho!",
     "scenes": [
      {
-      "say": "Railway line ke kinare ek akela signal-man. Raat ka sannata.",
-      "motif": "tracks",
-      "text": "1866",
-      "sfx": "rain",
-      "intensity": 0.4
-     },
-     {
-      "say": "Ek musafir upar se pukaarta hai... aur wo darr ke peeche hat jaata hai.",
-      "motif": "window",
-      "text": "",
-      "sfx": "whisper",
-      "intensity": 0.5
-     },
-     {
-      "say": "Wo kehta hai: aapki aawaaz bilkul uss jaisi thi, jo mujhe saalon se sataati hai.",
-      "motif": "corridor",
-      "text": "",
+      "say": "Julai 1518. Strasbourg. Ek aurat gali mein naachne lagi.",
+      "motif": "street",
+      "text": "1518",
       "sfx": "none",
       "intensity": 0.5
      },
      {
-      "say": "Tunnel ke muh par ek parchhaai. Ek haath chehre par, doosra zor se hilta hua.",
-      "motif": "street",
-      "text": "EK HAATH CHEHRE PAR",
-      "sfx": "sting",
-      "intensity": 0.7
-     },
-     {
-      "say": "Aur jab bhi wo dikhti hai... kuch bura ho jaata hai.",
+      "say": "Na koi dhun, na koi sangeet. Wo bas naachti rahi... din bhar.",
       "motif": "clock",
       "text": "",
       "sfx": "tick",
       "intensity": 0.6
      },
      {
-      "say": "Pehli baar dikhi, aur ghanton mein tunnel mein train ki bhayanak takkar.",
-      "motif": "tracks",
+      "say": "Raat aayi, wo rukti nahi. Agli subah bhi wahi.",
+      "motif": "window",
       "text": "",
-      "sfx": "hit",
+      "sfx": "rain",
+      "intensity": 0.5
+     },
+     {
+      "say": "Ek hafte mein darjano log uske saath naachne lage.",
+      "motif": "street",
+      "text": "",
+      "sfx": "whisper",
       "intensity": 0.8
      },
      {
-      "say": "Aur aaj raat... wo phir wahin khadi hai.",
-      "motif": "street",
-      "text": "PHIR WAHIN",
-      "sfx": "whisper",
+      "say": "Wo muskura nahi rahe the. Unki aankhon mein dar tha.",
+      "motif": "mirror",
+      "text": "",
+      "sfx": "sting",
+      "intensity": 0.7
+     },
+     {
+      "say": "Aur shehar ke bade afsar ek ajeeb faisla lene wale the.",
+      "motif": "door",
+      "text": "",
+      "sfx": "creak",
+      "intensity": 0.7
+     },
+     {
+      "say": "Unhone socha: inhe rokne ke bajaye... naachne diya jaaye.",
+      "motif": "card",
+      "text": "NAACHNE DO",
+      "sfx": "hit",
       "intensity": 1.0
      }
     ]
    },
    {
-    "comment_q": "Aapke hisaab se wo parchhaai kiske liye aayi thi?",
+    "comment_q": "Aapke hisaab se afsaron ka faisla sahi tha ya galat?",
     "scenes": [
      {
-      "say": "Signal-man ko wo parchhaai dobara dikhi thi.",
-      "motif": "tracks",
+      "say": "Ek aurat ka naach poore shehar ki bimaari ban gaya tha.",
+      "motif": "street",
       "text": "PART 2",
       "sfx": "none",
-      "intensity": 0.5
-     },
-     {
-      "say": "Doosri baar dikhi, aur ek train mein ek yuvti ki achanak maut ho gayi.",
-      "motif": "window",
-      "text": "",
-      "sfx": "hit",
-      "intensity": 0.7
-     },
-     {
-      "say": "Musafir ne samjhaya: ye sirf aapka dimaag hai, aankhon ka dhokha.",
-      "motif": "maze",
-      "text": "",
-      "sfx": "none",
-      "intensity": 0.5
-     },
-     {
-      "say": "Par signal-man ka dukh ye tha ki wo kabhi saaf nahi bolti.",
-      "motif": "clock",
-      "text": "",
-      "sfx": "tick",
       "intensity": 0.6
      },
      {
-      "say": "Wo bas chillaati hai: raasta saaf karo! Par kiske liye? Aur kab?",
-      "motif": "corridor",
-      "text": "KISKE LIYE?",
+      "say": "Afsar maante the ki ye garam khoon ka rog hai. Ilaaj: naachte raho.",
+      "motif": "file",
+      "text": "RECORDED",
+      "sfx": "stamp",
+      "intensity": 0.6
+     },
+     {
+      "say": "Unhone manch banwaya, sangeetkaar bulaye, aur naachne ki jagah di.",
+      "motif": "street",
+      "text": "",
       "sfx": "whisper",
       "intensity": 0.7
      },
      {
-      "say": "Isliye har ghanti par uske kaan khade rehte the.",
-      "motif": "clock",
+      "say": "Par naach rukne ke bajaye... badhta gaya. Kuch records mein sainkadon logon ka zikr hai.",
+      "motif": "street",
       "text": "",
-      "sfx": "tick",
-      "intensity": 0.8
+      "sfx": "none",
+      "intensity": 1.0
      },
      {
-      "say": "Agli shaam main pahuncha... tunnel ke paas ek aadmi khada tha. Ek haath chehre par.",
-      "motif": "street",
-      "text": "EK HAATH CHEHRE PAR",
-      "sfx": "sting",
-      "intensity": 1.0
-     }
-    ]
-   },
-   {
-    "comment_q": "Kya wo bhavishya dekh raha tha ya sirf dimaag ka khel? Likho!",
-    "scenes": [
-     {
-      "say": "Wo signal-man tha... ya wahi parchhaai? Main ruk gaya.",
-      "motif": "street",
+      "say": "Thakaan se log gir rahe the. Kuch ki jaan jaane ki bhi khabrein hain.",
+      "motif": "stairs",
       "text": "",
       "sfx": "breath",
       "intensity": 0.8
      },
      {
-      "say": "Tabhi neeche se kuch log daude aaye. Ek ghabraya hua driver chilla raha tha.",
-      "motif": "tracks",
-      "text": "",
-      "sfx": "whisper",
-      "intensity": 0.7
-     },
-     {
-      "say": "Signal-man ko engine ne takkar maar di thi.",
-      "motif": "tracks",
-      "text": "",
-      "sfx": "hit",
-      "intensity": 1.0
-     },
-     {
-      "say": "Driver ne bataya: maine chillaakar kaha tha, neeche waale, raasta saaf karo!",
-      "motif": "card",
-      "text": "WAHI SHABD",
+      "say": "Phir sabko ek pahaadi mandir le jaya gaya. Kaha jaata hai, laal joote pehna kar.",
+      "motif": "house",
+      "text": "LAAL JOOTE",
       "sfx": "sting",
-      "intensity": 0.7
-     },
-     {
-      "say": "Aur bachne ke liye maine apna haath chehre par rakh liya tha.",
-      "motif": "static",
-      "text": "",
-      "sfx": "static",
       "intensity": 0.8
      },
      {
-      "say": "Wahi shabd. Wahi ishaara. Wo sandesh signal-man ke liye hi tha.",
-      "motif": "corridor",
+      "say": "Aur wahan... ek ajeeb sannata chha gaya.",
+      "motif": "forest",
       "text": "",
-      "sfx": "sting",
-      "intensity": 0.9
+      "sfx": "whisper",
+      "intensity": 1.0
+     }
+    ]
+   },
+   {
+    "comment_q": "Aap kis theory ko maante ho: zeher ya dimaag? Likho!",
+    "scenes": [
+     {
+      "say": "Pahaadi mandir, laal joote, aur ek rok-tok. Dheere dheere naach thama.",
+      "motif": "house",
+      "text": "",
+      "sfx": "none",
+      "intensity": 0.7
      },
      {
-      "say": "Aapko kya lagta hai: bhavishya ya dimaag ka khel?",
+      "say": "September aate-aate wo mahamari khatam ho gayi.",
+      "motif": "clock",
+      "text": "SEPTEMBER 1518",
+      "sfx": "tick",
+      "intensity": 0.5
+     },
+     {
+      "say": "Par wajah? Aaj bhi koi pakka nahi jaanta.",
+      "motif": "maze",
+      "text": "",
+      "sfx": "none",
+      "intensity": 0.6
+     },
+     {
+      "say": "Ek theory: ergot. Anaaj ki fafund, jo bhram paida kar sakti hai. Par ye vivaadit hai.",
+      "motif": "file",
+      "text": "THEORY 1: ERGOT?",
+      "sfx": "stamp",
+      "intensity": 0.6
+     },
+     {
+      "say": "Doosri: mass psychogenic illness. Jab dar aur tanaav dimaag par kabza kar lete hain.",
+      "motif": "maze",
+      "text": "THEORY 2",
+      "sfx": "none",
+      "intensity": 0.7
+     },
+     {
+      "say": "Us saal shehar mein bhookh aur beemari ka dar tha. Shayad shareer ne dimaag ki baat maan li.",
+      "motif": "window",
+      "text": "",
+      "sfx": "rain",
+      "intensity": 0.6
+     },
+     {
+      "say": "Aapko kya lagta hai: dimaag itna taaqatwar ho sakta hai?",
       "motif": "card",
-      "text": "AAPKA KYA KEHNA HAI?",
+      "text": "DIMAAG KA KHEL?",
       "sfx": "none",
       "intensity": 0.4
      }
     ]
    }
   ],
-  "source_title": "The Signal-Man"
+  "source_title": "The Dancing Plague"
  },
  "slots": [
   {
    "part": 1,
-   "t": "13:31",
-   "done": true,
+   "t": "12:58",
+   "done": false,
    "missed": false
   },
   {
    "part": 2,
-   "t": "18:23",
-   "done": true,
+   "t": "17:12",
+   "done": false,
    "missed": false
   },
   {
    "part": 3,
-   "t": "21:50",
+   "t": "20:34",
    "done": false,
    "missed": false
   }
  ],
- "how": "built-in library (script not usable: gemini-3.7-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeo)",
- "count": 1
+ "how": "built-in library (script not usable: gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your p)",
+ "count": 2
 }
