@@ -5,213 +5,208 @@
   "The Dancing Plague",
   "dancing1518",
   "Capgras delusion",
-  "20261209_capgrasdelusion"
+  "20261209_capgrasdelusion",
+  "The Black Monk",
+  "20261209_theblackmonk"
  ],
- "day": "2026-12-09",
+ "day": "2026-12-10",
  "story": {
-  "title": "The Impostor Delusion",
-  "tag": "ORIGINAL STORY · PSYCHOLOGY 1923",
-  "hook": "Kya aapka sabse pyaara insan ek nakli impostor ho sakta hai?",
+  "title": "The Black Monk's Illusion",
+  "tag": "CLASSIC · CHEKHOV · 1894",
+  "hook": "Kya aapko lagta hai ki aapka dimaag aapka sabse bada dushman hai?",
   "palette": "sick",
   "hashtags": [
-   "#capgrasdelusion",
-   "#psychologicalmind",
-   "#darkpsychology",
-   "#thrillerstories",
+   "#theblackmonk",
+   "#antonchekhov",
    "#hinglishstories",
-   "#horrorthriller",
-   "#mindfacts",
-   "#creepyfacts"
+   "#psychologicalthriller",
+   "#darktales",
+   "#thrillerreels",
+   "#narrativescript",
+   "#suspensestory"
   ],
   "parts": [
    {
     "scenes": [
      {
-      "say": "Kya aapka sabse pyaara insan ek nakli impostor ho sakta hai?",
-      "text": "CAPGRAS DELUSION",
-      "motif": "mirror",
+      "say": "Kya aapko lagta hai ki aapka dimaag aapka sabse bada dushman hai?",
+      "text": "THE DELUSION",
+      "motif": "forest",
       "sfx": "whisper",
-      "intensity": 0.5
-     },
-     {
-      "say": "Main Rohan hoon, aur meri patni Neha har roz mere saath hoti hai.",
-      "text": "THE IMPOSTOR",
-      "motif": "house",
-      "sfx": "none",
       "intensity": 0.4
      },
      {
-      "say": "Uski aawaaz aur chehra bilkul Neha jaisa hi dikhta hai.",
-      "text": "IDENTICAL FACE",
-      "motif": "window",
-      "sfx": "tick",
-      "intensity": 0.5
+      "say": "Kovrin ek thaka hua scholar tha, jo sukoon ki talash mein gaon aaya.",
+      "text": "ESTATE",
+      "motif": "house",
+      "sfx": "none",
+      "intensity": 0.3
      },
      {
-      "say": "Lekin mera dimaag kehta hai ki yeh koi behrupiya impostor hai.",
-      "text": "NO EMOTION",
-      "motif": "clock",
-      "sfx": "breath",
-      "intensity": 0.6
-     },
-     {
-      "say": "Psychology mein 1923 se ise Capgras delusion kaha jaata hai.",
-      "text": "PARIS 1923",
-      "motif": "file",
-      "sfx": "static",
-      "intensity": 0.5
-     },
-     {
-      "say": "Brain ka visual pathway aur emotional recognition disconnection ho jaata hai.",
-      "text": "BRAIN FAULT",
-      "motif": "maze",
+      "say": "Wahan ke khoobsurat bageeche mein usne ek purani ajeeb kahani suni.",
+      "text": "OLD LEGEND",
+      "motif": "forest",
       "sfx": "whoosh",
-      "intensity": 0.7
+      "intensity": 0.4
      },
      {
-      "say": "Aaj raat woh nakli Neha mere paas aakar muskura rahi hai.",
-      "text": "TOO CLOSE",
-      "motif": "door",
-      "sfx": "sting",
-      "intensity": 0.8
-     }
-    ],
-    "comment_q": "Kya aapko lagta hai dimaag aisi chalaki kar sakta hai?"
-   },
-   {
-    "scenes": [
-     {
-      "say": "Woh aurat meri asli patni Neha nahi hai.",
-      "text": "NOT HER",
-      "motif": "door",
+      "say": "Ek kaala saaya, jo hawa mein terta hua aasman se guzarta tha.",
+      "text": "THE MONK",
+      "motif": "window",
       "sfx": "whisper",
       "intensity": 0.6
      },
      {
-      "say": "Maine usse hamare purane dinon ke baare mein sawaal poocha.",
-      "text": "THE TEST",
-      "motif": "house",
+      "say": "Ek raat, wahi kaala saaya sach mein Kovrin ke samne aa khada hua.",
+      "text": "REALITY OR NOT",
+      "motif": "door",
+      "sfx": "breath",
+      "intensity": 0.8
+     },
+     {
+      "say": "Us saaye ne muskura kar kaha ki Kovrin koi aam insaan nahi hai.",
+      "text": "THE CHOSEN ONE",
+      "motif": "mirror",
+      "sfx": "sting",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Kya aapko lagta hai saaya sach mein tha?"
+   },
+   {
+    "scenes": [
+     {
+      "say": "Kovrin ek ajeeb saaya dekhne laga tha.",
+      "text": "RECAP",
+      "motif": "static",
+      "sfx": "static",
+      "intensity": 0.5
+     },
+     {
+      "say": "Wo saaya usse roz kehta ki wo ek khaas genius hai.",
+      "text": "GENIUS",
+      "motif": "mirror",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Saaye ki baaton se Kovrin ko ek alag hi khushi milti thi.",
+      "text": "ECSTASY",
+      "motif": "maze",
       "sfx": "none",
       "intensity": 0.5
      },
      {
-      "say": "Usne har ek jawab bilkul sahi aur accurate diya.",
-      "text": "PERFECT MEMORY",
+      "say": "Lekin ek din uski patni ne usey hawa se baatein karte dekh liya.",
+      "text": "EMPTY SPACE",
+      "motif": "window",
+      "sfx": "breath",
+      "intensity": 0.7
+     },
+     {
+      "say": "Uski patni ghabra gayi aur usne zabardasti uska ilaj shuru karwaya.",
+      "text": "TREATMENT",
+      "motif": "file",
+      "sfx": "stamp",
+      "intensity": 0.6
+     },
+     {
+      "say": "Dawayon ke baad saaya toh chala gaya, par Kovrin ki khushi chin gayi.",
+      "text": "CURED",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.7
+     },
+     {
+      "say": "Wo har waqt chidhne laga aur apni zindagi se nafrat karne laga.",
+      "text": "ORDINARY LIFE",
+      "motif": "corridor",
+      "sfx": "creak",
+      "intensity": 0.8
+     }
+    ],
+    "comment_q": "Kya patni ko ilaj karwana chahiye tha?"
+   },
+   {
+    "scenes": [
+     {
+      "say": "Ilaj ne uski mahan hone ki galatfehmi ko hamesha ke liye tod diya.",
+      "text": "BROKEN ILLUSION",
+      "motif": "mirror",
+      "sfx": "glass",
+      "intensity": 0.6
+     },
+     {
+      "say": "Ab wo ek aam aur dukhi insaan ban kar reh gaya tha.",
+      "text": "SOULLESS",
+      "motif": "stairs",
+      "sfx": "none",
+      "intensity": 0.5
+     },
+     {
+      "say": "Saal beete, Kovrin bimar pada aur ek din purani baatein yaad karne laga.",
+      "text": "YEARS LATER",
       "motif": "clock",
       "sfx": "tick",
       "intensity": 0.6
      },
      {
-      "say": "Magar uski aankhon mein woh purana emotional attachment gayab tha.",
-      "text": "COLD EYES",
-      "motif": "mirror",
-      "sfx": "breath",
-      "intensity": 0.7
-     },
-     {
-      "say": "Capgras disorder mein patient apno ko hi duplicate samajhne lagta hai.",
-      "text": "DUPLICATE",
-      "motif": "file",
-      "sfx": "static",
-      "intensity": 0.6
-     },
-     {
-      "say": "Darr ke maare maine bedroom ka darwaza andar se lock kar diya.",
-      "text": "LOCKED DOOR",
-      "motif": "stairs",
-      "sfx": "door",
-      "intensity": 0.8
-     },
-     {
-      "say": "Tabhi darwaze ke doosri taraf se ek halki aahat sunai di.",
-      "text": "OUTSIDE FOOTSTEPS",
-      "motif": "corridor",
-      "sfx": "knock",
-      "intensity": 0.9
-     }
-    ],
-    "comment_q": "Agar aapki jagah Rohan hota to aap kya karte?"
-   },
-   {
-    "scenes": [
-     {
-      "say": "Maine peephole se bahar dekha to vahan Neha khadi thi.",
-      "text": "LOOKING OUT",
-      "motif": "peephole",
-      "sfx": "whisper",
-      "intensity": 0.8
-     },
-     {
-      "say": "Lekin jab maine piche dekha, bedroom mein bhi Neha thi.",
-      "text": "TWO NEHAS",
-      "motif": "mirror",
-      "sfx": "sting",
-      "intensity": 0.9
-     },
-     {
-      "say": "Dono ka chehra aur aawaaz bilkul identical aur same the.",
-      "text": "IDENTICAL COPIES",
+      "say": "Tabhi khidki ke bahar wahi kaala saaya dobara nazar aaya.",
+      "text": "HE RETURNS",
       "motif": "window",
-      "sfx": "breath",
-      "intensity": 0.9
-     },
-     {
-      "say": "Mera dimaag neurological disconnect ki wajah se do hisson mein toot gaya.",
-      "text": "DISCONNECT",
-      "motif": "maze",
-      "sfx": "static",
+      "sfx": "whoosh",
       "intensity": 0.8
      },
      {
-      "say": "Reality yeh thi ki bahar koi nahi tha, sirf mera delusion tha.",
-      "text": "THE TRUTH",
-      "motif": "static",
-      "sfx": "whoosh",
-      "intensity": 0.7
-     },
-     {
-      "say": "Lekin tabhi andar wali Neha ne kaha, tum kisse darr rahe ho?",
-      "text": "UNMASKED",
-      "motif": "house",
-      "sfx": "creak",
+      "say": "Saaye ne usey fir se wahi purani khushi aur mahan hone ka ehsaas diya.",
+      "text": "FINAL GLORY",
+      "motif": "maze",
+      "sfx": "whisper",
       "intensity": 0.9
      },
      {
-      "say": "Kya aapko kabhi koi apna bilkul ajnabi sa laga hai?",
-      "text": "CAPGRAS DELUSION",
+      "say": "Kovrin muskura kar zameen par gira, aur uski aakhri saans nikal gayi.",
+      "text": "THE END",
+      "motif": "house",
+      "sfx": "sting",
+      "intensity": 1.0
+     },
+     {
+      "say": "Kya aap mahan paagalpan chunenge ya ek sadharan sach?",
+      "text": "YOUR CHOICE",
       "motif": "card",
       "sfx": "none",
-      "intensity": 0.5
+      "intensity": 0.3
      }
     ],
-    "comment_q": "Kya aapne kabhi Capgras syndrome ke baare mein suna tha?"
+    "comment_q": "Mahan paagalpan ya sadharan sach, aap kya chunenge?"
    }
   ],
-  "id": "20261209_capgrasdelusion",
-  "kind": "concept",
-  "credit": "Original fiction inspired by a real documented phenomenon: Capgras delusion. Characters are imaginary.",
-  "source_title": "Capgras delusion"
+  "id": "20261209_theblackmonk",
+  "kind": "classic",
+  "credit": "Retold in our own words from 'The Black Monk' by Anton Chekhov (1894, public domain).",
+  "source_title": "The Black Monk"
  },
  "slots": [
   {
    "part": 1,
-   "t": "11:56",
-   "done": true,
-   "missed": true
+   "t": "13:48",
+   "done": false,
+   "missed": false
   },
   {
    "part": 2,
-   "t": "17:15",
-   "done": true,
-   "missed": true
+   "t": "17:34",
+   "done": false,
+   "missed": false
   },
   {
    "part": 3,
-   "t": "20:41",
-   "done": true,
+   "t": "20:33",
+   "done": false,
    "missed": false
   }
  ],
- "how": "seed list: Capgras delusion",
- "count": 3
+ "how": "seed list: The Black Monk",
+ "count": 4
 }
