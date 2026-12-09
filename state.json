@@ -3,213 +3,215 @@
   "The Signal-Man",
   "signalman",
   "The Dancing Plague",
-  "dancing1518"
+  "dancing1518",
+  "Capgras delusion",
+  "20261209_capgrasdelusion"
  ],
- "day": "2026-12-08",
+ "day": "2026-12-09",
  "story": {
-  "id": "dancing1518",
-  "title": "The Dancing Plague",
-  "kind": "case",
-  "tag": "TRUE CASE · STRASBOURG · 1518",
-  "palette": "blood",
-  "credit": "Based on documented history of the 1518 dancing plague in Strasbourg (historical records, encyclopedias). Retold in our own words; some details are disputed.",
-  "hook": "1518: ek aurat naachti rahi... aur poora shehar uske peeche.",
+  "title": "The Impostor Delusion",
+  "tag": "ORIGINAL STORY · PSYCHOLOGY 1923",
+  "hook": "Kya aapka sabse pyaara insan ek nakli impostor ho sakta hai?",
+  "palette": "sick",
   "hashtags": [
-   "#truestory",
-   "#historymystery",
-   "#psychologicalthriller",
-   "#darkhistory",
-   "#mysteryfacts",
-   "#storytimehindi",
-   "#thrillerreels",
-   "#1518"
+   "#capgrasdelusion",
+   "#psychologicalmind",
+   "#darkpsychology",
+   "#thrillerstories",
+   "#hinglishstories",
+   "#horrorthriller",
+   "#mindfacts",
+   "#creepyfacts"
   ],
   "parts": [
    {
-    "comment_q": "Kya sach mein dimaag aisa kar sakta hai? Likho!",
     "scenes": [
      {
-      "say": "Julai 1518. Strasbourg. Ek aurat gali mein naachne lagi.",
-      "motif": "street",
-      "text": "1518",
-      "sfx": "none",
-      "intensity": 0.5
-     },
-     {
-      "say": "Na koi dhun, na koi sangeet. Wo bas naachti rahi... din bhar.",
-      "motif": "clock",
-      "text": "",
-      "sfx": "tick",
-      "intensity": 0.6
-     },
-     {
-      "say": "Raat aayi, wo rukti nahi. Agli subah bhi wahi.",
-      "motif": "window",
-      "text": "",
-      "sfx": "rain",
-      "intensity": 0.5
-     },
-     {
-      "say": "Ek hafte mein darjano log uske saath naachne lage.",
-      "motif": "street",
-      "text": "",
-      "sfx": "whisper",
-      "intensity": 0.8
-     },
-     {
-      "say": "Wo muskura nahi rahe the. Unki aankhon mein dar tha.",
+      "say": "Kya aapka sabse pyaara insan ek nakli impostor ho sakta hai?",
+      "text": "CAPGRAS DELUSION",
       "motif": "mirror",
-      "text": "",
-      "sfx": "sting",
-      "intensity": 0.7
-     },
-     {
-      "say": "Aur shehar ke bade afsar ek ajeeb faisla lene wale the.",
-      "motif": "door",
-      "text": "",
-      "sfx": "creak",
-      "intensity": 0.7
-     },
-     {
-      "say": "Unhone socha: inhe rokne ke bajaye... naachne diya jaaye.",
-      "motif": "card",
-      "text": "NAACHNE DO",
-      "sfx": "hit",
-      "intensity": 1.0
-     }
-    ]
-   },
-   {
-    "comment_q": "Aapke hisaab se afsaron ka faisla sahi tha ya galat?",
-    "scenes": [
-     {
-      "say": "Ek aurat ka naach poore shehar ki bimaari ban gaya tha.",
-      "motif": "street",
-      "text": "PART 2",
-      "sfx": "none",
-      "intensity": 0.6
-     },
-     {
-      "say": "Afsar maante the ki ye garam khoon ka rog hai. Ilaaj: naachte raho.",
-      "motif": "file",
-      "text": "RECORDED",
-      "sfx": "stamp",
-      "intensity": 0.6
-     },
-     {
-      "say": "Unhone manch banwaya, sangeetkaar bulaye, aur naachne ki jagah di.",
-      "motif": "street",
-      "text": "",
       "sfx": "whisper",
-      "intensity": 0.7
-     },
-     {
-      "say": "Par naach rukne ke bajaye... badhta gaya. Kuch records mein sainkadon logon ka zikr hai.",
-      "motif": "street",
-      "text": "",
-      "sfx": "none",
-      "intensity": 1.0
-     },
-     {
-      "say": "Thakaan se log gir rahe the. Kuch ki jaan jaane ki bhi khabrein hain.",
-      "motif": "stairs",
-      "text": "",
-      "sfx": "breath",
-      "intensity": 0.8
-     },
-     {
-      "say": "Phir sabko ek pahaadi mandir le jaya gaya. Kaha jaata hai, laal joote pehna kar.",
-      "motif": "house",
-      "text": "LAAL JOOTE",
-      "sfx": "sting",
-      "intensity": 0.8
-     },
-     {
-      "say": "Aur wahan... ek ajeeb sannata chha gaya.",
-      "motif": "forest",
-      "text": "",
-      "sfx": "whisper",
-      "intensity": 1.0
-     }
-    ]
-   },
-   {
-    "comment_q": "Aap kis theory ko maante ho: zeher ya dimaag? Likho!",
-    "scenes": [
-     {
-      "say": "Pahaadi mandir, laal joote, aur ek rok-tok. Dheere dheere naach thama.",
-      "motif": "house",
-      "text": "",
-      "sfx": "none",
-      "intensity": 0.7
-     },
-     {
-      "say": "September aate-aate wo mahamari khatam ho gayi.",
-      "motif": "clock",
-      "text": "SEPTEMBER 1518",
-      "sfx": "tick",
       "intensity": 0.5
      },
      {
-      "say": "Par wajah? Aaj bhi koi pakka nahi jaanta.",
-      "motif": "maze",
-      "text": "",
-      "sfx": "none",
-      "intensity": 0.6
-     },
-     {
-      "say": "Ek theory: ergot. Anaaj ki fafund, jo bhram paida kar sakti hai. Par ye vivaadit hai.",
-      "motif": "file",
-      "text": "THEORY 1: ERGOT?",
-      "sfx": "stamp",
-      "intensity": 0.6
-     },
-     {
-      "say": "Doosri: mass psychogenic illness. Jab dar aur tanaav dimaag par kabza kar lete hain.",
-      "motif": "maze",
-      "text": "THEORY 2",
-      "sfx": "none",
-      "intensity": 0.7
-     },
-     {
-      "say": "Us saal shehar mein bhookh aur beemari ka dar tha. Shayad shareer ne dimaag ki baat maan li.",
-      "motif": "window",
-      "text": "",
-      "sfx": "rain",
-      "intensity": 0.6
-     },
-     {
-      "say": "Aapko kya lagta hai: dimaag itna taaqatwar ho sakta hai?",
-      "motif": "card",
-      "text": "DIMAAG KA KHEL?",
+      "say": "Main Rohan hoon, aur meri patni Neha har roz mere saath hoti hai.",
+      "text": "THE IMPOSTOR",
+      "motif": "house",
       "sfx": "none",
       "intensity": 0.4
+     },
+     {
+      "say": "Uski aawaaz aur chehra bilkul Neha jaisa hi dikhta hai.",
+      "text": "IDENTICAL FACE",
+      "motif": "window",
+      "sfx": "tick",
+      "intensity": 0.5
+     },
+     {
+      "say": "Lekin mera dimaag kehta hai ki yeh koi behrupiya impostor hai.",
+      "text": "NO EMOTION",
+      "motif": "clock",
+      "sfx": "breath",
+      "intensity": 0.6
+     },
+     {
+      "say": "Psychology mein 1923 se ise Capgras delusion kaha jaata hai.",
+      "text": "PARIS 1923",
+      "motif": "file",
+      "sfx": "static",
+      "intensity": 0.5
+     },
+     {
+      "say": "Brain ka visual pathway aur emotional recognition disconnection ho jaata hai.",
+      "text": "BRAIN FAULT",
+      "motif": "maze",
+      "sfx": "whoosh",
+      "intensity": 0.7
+     },
+     {
+      "say": "Aaj raat woh nakli Neha mere paas aakar muskura rahi hai.",
+      "text": "TOO CLOSE",
+      "motif": "door",
+      "sfx": "sting",
+      "intensity": 0.8
      }
-    ]
+    ],
+    "comment_q": "Kya aapko lagta hai dimaag aisi chalaki kar sakta hai?"
+   },
+   {
+    "scenes": [
+     {
+      "say": "Woh aurat meri asli patni Neha nahi hai.",
+      "text": "NOT HER",
+      "motif": "door",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Maine usse hamare purane dinon ke baare mein sawaal poocha.",
+      "text": "THE TEST",
+      "motif": "house",
+      "sfx": "none",
+      "intensity": 0.5
+     },
+     {
+      "say": "Usne har ek jawab bilkul sahi aur accurate diya.",
+      "text": "PERFECT MEMORY",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.6
+     },
+     {
+      "say": "Magar uski aankhon mein woh purana emotional attachment gayab tha.",
+      "text": "COLD EYES",
+      "motif": "mirror",
+      "sfx": "breath",
+      "intensity": 0.7
+     },
+     {
+      "say": "Capgras disorder mein patient apno ko hi duplicate samajhne lagta hai.",
+      "text": "DUPLICATE",
+      "motif": "file",
+      "sfx": "static",
+      "intensity": 0.6
+     },
+     {
+      "say": "Darr ke maare maine bedroom ka darwaza andar se lock kar diya.",
+      "text": "LOCKED DOOR",
+      "motif": "stairs",
+      "sfx": "door",
+      "intensity": 0.8
+     },
+     {
+      "say": "Tabhi darwaze ke doosri taraf se ek halki aahat sunai di.",
+      "text": "OUTSIDE FOOTSTEPS",
+      "motif": "corridor",
+      "sfx": "knock",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Agar aapki jagah Rohan hota to aap kya karte?"
+   },
+   {
+    "scenes": [
+     {
+      "say": "Maine peephole se bahar dekha to vahan Neha khadi thi.",
+      "text": "LOOKING OUT",
+      "motif": "peephole",
+      "sfx": "whisper",
+      "intensity": 0.8
+     },
+     {
+      "say": "Lekin jab maine piche dekha, bedroom mein bhi Neha thi.",
+      "text": "TWO NEHAS",
+      "motif": "mirror",
+      "sfx": "sting",
+      "intensity": 0.9
+     },
+     {
+      "say": "Dono ka chehra aur aawaaz bilkul identical aur same the.",
+      "text": "IDENTICAL COPIES",
+      "motif": "window",
+      "sfx": "breath",
+      "intensity": 0.9
+     },
+     {
+      "say": "Mera dimaag neurological disconnect ki wajah se do hisson mein toot gaya.",
+      "text": "DISCONNECT",
+      "motif": "maze",
+      "sfx": "static",
+      "intensity": 0.8
+     },
+     {
+      "say": "Reality yeh thi ki bahar koi nahi tha, sirf mera delusion tha.",
+      "text": "THE TRUTH",
+      "motif": "static",
+      "sfx": "whoosh",
+      "intensity": 0.7
+     },
+     {
+      "say": "Lekin tabhi andar wali Neha ne kaha, tum kisse darr rahe ho?",
+      "text": "UNMASKED",
+      "motif": "house",
+      "sfx": "creak",
+      "intensity": 0.9
+     },
+     {
+      "say": "Kya aapko kabhi koi apna bilkul ajnabi sa laga hai?",
+      "text": "CAPGRAS DELUSION",
+      "motif": "card",
+      "sfx": "none",
+      "intensity": 0.5
+     }
+    ],
+    "comment_q": "Kya aapne kabhi Capgras syndrome ke baare mein suna tha?"
    }
   ],
-  "source_title": "The Dancing Plague"
+  "id": "20261209_capgrasdelusion",
+  "kind": "concept",
+  "credit": "Original fiction inspired by a real documented phenomenon: Capgras delusion. Characters are imaginary.",
+  "source_title": "Capgras delusion"
  },
  "slots": [
   {
    "part": 1,
-   "t": "12:58",
+   "t": "11:56",
    "done": false,
-   "missed": true
+   "missed": false
   },
   {
    "part": 2,
-   "t": "17:12",
+   "t": "17:15",
    "done": false,
-   "missed": true
+   "missed": false
   },
   {
    "part": 3,
-   "t": "20:34",
-   "done": true,
+   "t": "20:41",
+   "done": false,
    "missed": false
   }
  ],
- "how": "built-in library (script not usable: gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your p)",
- "count": 2
+ "how": "seed list: Capgras delusion",
+ "count": 3
 }
