@@ -197,18 +197,18 @@
    "part": 1,
    "t": "11:56",
    "done": false,
-   "missed": false
+   "missed": true
   },
   {
    "part": 2,
    "t": "17:15",
    "done": false,
-   "missed": false
+   "missed": true
   },
   {
    "part": 3,
    "t": "20:41",
-   "done": false,
+   "done": true,
    "missed": false
   }
  ],
