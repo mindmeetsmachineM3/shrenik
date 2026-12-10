@@ -40,20 +40,34 @@ def save(st):
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def _slots_for(parts, rng):
+    """random times for the given part numbers, one window each (windows are used in order, so Part 2 never comes before Part 1)"""
+    out = []
+    for (p, (a0, a1)) in zip(parts, WINDOWS):
+        m = int(rng.uniform(a0, a1) * 60)
+        out.append({"part": p, "t": f"{m // 60:02d}:{m % 60:02d}", "done": False, "missed": False})
+    return out
+
+
 def new_day(st, today, use_ai):
     rng = random.Random(today)
+    prev = st.get("story")
+    left = [s["part"] for s in st.get("slots", []) if not s["done"]] if prev else []
+    if prev and left and st.get("carried", 0) < 2:
+        # GitHub sometimes skips scheduled runs. The unfinished story is NOT thrown away: its missing parts go out today, in order.
+        st["carried"] = st.get("carried", 0) + 1
+        st["day"], st["slots"], st["how"] = today, _slots_for(left, rng), f"carried over from the last day (parts {left} were still to be posted)"
+        print(f"NEW DAY {today}: continuing '{prev['title']}', parts {left}")
+        print("Times:", [(x["part"], x["t"]) for x in st["slots"]])
+        return
     story, how = S.make_story(st, rng, use_ai)
     story.setdefault("id", today + "_story")
-    slots = []
-    for p, (a0, a1) in enumerate(WINDOWS, 1):
-        m = int(rng.uniform(a0, a1) * 60)
-        slots.append({"part": p, "t": f"{m // 60:02d}:{m % 60:02d}", "done": False, "missed": False})
-    st["day"], st["story"], st["slots"], st["how"] = today, story, slots, how
+    st["day"], st["story"], st["slots"], st["how"], st["carried"] = today, story, _slots_for([1, 2, 3], rng), how, 0
     st["count"] = st.get("count", 0) + 1
     st.setdefault("used", []).append(story.get("source_title") or story.get("title"))
     st["used"].append(story["id"])
     print(f"NEW DAY {today}: {story['title']} ({how})")
-    print("Times:", [(s["part"], s["t"]) for s in slots])
+    print("Times:", [(x["part"], x["t"]) for x in st["slots"]])
 
 
 def main():
