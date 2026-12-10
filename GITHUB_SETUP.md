@@ -23,3 +23,11 @@ Private repo madhye GitHub Actions che minutes limited astat (mahinyala 2000). R
 ## 5. Kahi chukle tar
 Actions madhye run ughdaa. "TOKEN PROBLEM" = IG_ACCESS_TOKEN navin kara. "Cloudinary upload failed" = preset/cloud name tapasaa.
 "voice: edge:..." disle tar Gemini aaivaj chalala nahi (Edge vaparla); GEMINI_API_KEY ani quota tapasaa.
+
+## 6. GitHub cha schedule chaalat nahi tar (khara upay: cron-job.org)
+
+GitHub che "schedule" kadhi kadhi divas bhar chaalat nahi. Tyaasaathi free sevaa cron-job.org dar 20 minitani GitHub la bolavte.
+
+GitHub > tumcha photo > Settings > Developer settings > Personal access tokens > Fine-grained tokens > Generate new token. Repository access: only select repositories > hach repo. Permissions: Repository permissions > Actions = Read and write. Token copy kara (tashich paahila milato). Konalaa dyaayachaa nahi, repo madhye taakaaychaa nahi.
+cron-job.org var free account > Create cronjob: URL: https://api.github.com/repos/<tumcha-user>/<repo-nav>/actions/workflows/post.yml/dispatches Schedule: Every 20 minutes, 10:30 te 23:50 (Timezone: Asia/Kolkata) Advanced > Request method: POST Headers: Authorization: Bearer <TOKEN> Accept: application/vnd.github+json X-GitHub-Api-Version: 2022-11-28 Content-Type: application/json Request body: {"ref":"main","inputs":{"dry_run":"false"}}
+cron-job.org madhye "Test run" daba. Response 204 = chhan. Actions madhye navin run "Manually run" disel (tya 10 sekandaat sampto jar kaahi due nasel). "dry_run":"false" dene garjeche aahe, nahi tar fakta video banto, post hot nahi.
