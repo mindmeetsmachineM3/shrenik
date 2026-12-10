@@ -7,206 +7,202 @@
   "Capgras delusion",
   "20261209_capgrasdelusion",
   "The Black Monk",
-  "20261209_theblackmonk"
+  "20261209_theblackmonk",
+  "Hypnagogic voices",
+  "20261210_hypnagogicvoices"
  ],
- "day": "2026-12-10",
+ "day": "2026-12-11",
  "story": {
-  "title": "The Black Monk's Illusion",
-  "tag": "CLASSIC · CHEKHOV · 1894",
-  "hook": "Kya aapko lagta hai ki aapka dimaag aapka sabse bada dushman hai?",
-  "palette": "sick",
+  "title": "Hypnagogic Voices",
+  "tag": "ORIGINAL STORY",
+  "hook": "Kya aapne kabhi sone se pehle kisi ke bolne ki aawaaz suni hai?",
+  "palette": "violet",
   "hashtags": [
-   "#theblackmonk",
-   "#antonchekhov",
-   "#hinglishstories",
+   "#hypnagogia",
+   "#sleephallucinations",
    "#psychologicalthriller",
-   "#darktales",
-   "#thrillerreels",
-   "#narrativescript",
-   "#suspensestory"
+   "#sleepparalysis",
+   "#scarystories",
+   "#thriller fiction",
+   "#creepypastaindia",
+   "#hinglishstories"
   ],
   "parts": [
    {
     "scenes": [
      {
-      "say": "Kya aapko lagta hai ki aapka dimaag aapka sabse bada dushman hai?",
-      "text": "THE DELUSION",
-      "motif": "forest",
-      "sfx": "whisper",
+      "say": "Kya aapne kabhi sone se pehle kisi ke bolne ki aawaaz suni hai?",
+      "text": "11:45 PM",
+      "motif": "clock",
+      "sfx": "tick",
       "intensity": 0.4
      },
      {
-      "say": "Kovrin ek thaka hua scholar tha, jo sukoon ki talash mein gaon aaya.",
-      "text": "ESTATE",
+      "say": "Aarav roz raat ko bed par sone ke liye leta tha.",
+      "text": "",
       "motif": "house",
+      "sfx": "none",
+      "intensity": 0.2
+     },
+     {
+      "say": "Lekin jaise hi uski aankhein band hoti, ek halki phusphusahat sunayi deti.",
+      "text": "VOICES",
+      "motif": "window",
+      "sfx": "whisper",
+      "intensity": 0.5
+     },
+     {
+      "say": "Koi bilkul uske kaan ke paas aakar uska naam pukaarta tha.",
+      "text": "",
+      "motif": "mirror",
+      "sfx": "breath",
+      "intensity": 0.7
+     },
+     {
+      "say": "Hypnagogic hallucinations mein dimag neend ke dauran aisi aawaazein banaata hai.",
+      "text": "HYPNAGOGIA",
+      "motif": "maze",
+      "sfx": "none",
+      "intensity": 0.4
+     },
+     {
+      "say": "Par aaj raat woh aawaaz neend aane se pehle hi shuru ho gayi.",
+      "text": "UNEXPECTED",
+      "motif": "door",
+      "sfx": "sting",
+      "intensity": 0.8
+     }
+    ],
+    "comment_q": "Part 2 ke liye comment karein!"
+   },
+   {
+    "scenes": [
+     {
+      "say": "Aarav ne neend se pehle terrifying aawaaz suni.",
+      "text": "RECAP",
+      "motif": "card",
+      "sfx": "whoosh",
+      "intensity": 0.5
+     },
+     {
+      "say": "Usne turant kamre ki lights on ki, lekin wahan bilkul koi nahi tha.",
+      "text": "",
+      "motif": "house",
+      "sfx": "none",
+      "intensity": 0.4
+     },
+     {
+      "say": "Psychology kehti hai ki hypnagogic voices sirf ek dimaagi illusion hoti hain.",
+      "text": "ILLUSION",
+      "motif": "maze",
       "sfx": "none",
       "intensity": 0.3
      },
      {
-      "say": "Wahan ke khoobsurat bageeche mein usne ek purani ajeeb kahani suni.",
-      "text": "OLD LEGEND",
-      "motif": "forest",
-      "sfx": "whoosh",
+      "say": "Lekin Aarav ne dekha ki ceiling fan ki speed apne aap dheere hone lagi.",
+      "text": "",
+      "motif": "clock",
+      "sfx": "creak",
+      "intensity": 0.7
+     },
+     {
+      "say": "Phir uske band phone par sudden ek naya voice message drop hua.",
+      "text": "NEW AUDIO",
+      "motif": "phone",
+      "sfx": "ping",
+      "intensity": 0.8
+     },
+     {
+      "say": "Message chalaaya toh wahi aawaaz boli, main ab bhi tumhare kamre mein hoon.",
+      "text": "HE IS THERE",
+      "motif": "static",
+      "sfx": "static",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Kya aawaaz sach mein fake thi?"
+   },
+   {
+    "scenes": [
+     {
+      "say": "Aarav ne dar kar darwaza khola aur bahar corridor mein dekha.",
+      "text": "DARK HALL",
+      "motif": "corridor",
+      "sfx": "door",
+      "intensity": 0.6
+     },
+     {
+      "say": "Hypnagogic hallucinations mein aawaazein itni saaf hoti hain ki log sach maan lete hain.",
+      "text": "",
+      "motif": "maze",
+      "sfx": "none",
       "intensity": 0.4
      },
      {
-      "say": "Ek kaala saaya, jo hawa mein terta hua aasman se guzarta tha.",
-      "text": "THE MONK",
-      "motif": "window",
-      "sfx": "whisper",
-      "intensity": 0.6
-     },
-     {
-      "say": "Ek raat, wahi kaala saaya sach mein Kovrin ke samne aa khada hua.",
-      "text": "REALITY OR NOT",
-      "motif": "door",
-      "sfx": "breath",
-      "intensity": 0.8
-     },
-     {
-      "say": "Us saaye ne muskura kar kaha ki Kovrin koi aam insaan nahi hai.",
-      "text": "THE CHOSEN ONE",
+      "say": "Aarav ko laga yeh bhi uske dimaag ka ek purana khel hai.",
+      "text": "",
       "motif": "mirror",
+      "sfx": "none",
+      "intensity": 0.3
+     },
+     {
+      "say": "Usne chain ki saans li aur wapas apne bed par so gaya.",
+      "text": "03:00 AM",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.3
+     },
+     {
+      "say": "Subah usne bed ke neeche kisi ke taaza pairon ke nishaan dekhe.",
+      "text": "FOOTPRINTS",
+      "motif": "tracks",
       "sfx": "sting",
       "intensity": 0.9
-     }
-    ],
-    "comment_q": "Kya aapko lagta hai saaya sach mein tha?"
-   },
-   {
-    "scenes": [
-     {
-      "say": "Kovrin ek ajeeb saaya dekhne laga tha.",
-      "text": "RECAP",
-      "motif": "static",
-      "sfx": "static",
-      "intensity": 0.5
      },
      {
-      "say": "Wo saaya usse roz kehta ki wo ek khaas genius hai.",
-      "text": "GENIUS",
-      "motif": "mirror",
-      "sfx": "whisper",
-      "intensity": 0.6
-     },
-     {
-      "say": "Saaye ki baaton se Kovrin ko ek alag hi khushi milti thi.",
-      "text": "ECSTASY",
-      "motif": "maze",
-      "sfx": "none",
-      "intensity": 0.5
-     },
-     {
-      "say": "Lekin ek din uski patni ne usey hawa se baatein karte dekh liya.",
-      "text": "EMPTY SPACE",
-      "motif": "window",
-      "sfx": "breath",
-      "intensity": 0.7
-     },
-     {
-      "say": "Uski patni ghabra gayi aur usne zabardasti uska ilaj shuru karwaya.",
-      "text": "TREATMENT",
-      "motif": "file",
-      "sfx": "stamp",
-      "intensity": 0.6
-     },
-     {
-      "say": "Dawayon ke baad saaya toh chala gaya, par Kovrin ki khushi chin gayi.",
-      "text": "CURED",
-      "motif": "clock",
-      "sfx": "tick",
-      "intensity": 0.7
-     },
-     {
-      "say": "Wo har waqt chidhne laga aur apni zindagi se nafrat karne laga.",
-      "text": "ORDINARY LIFE",
-      "motif": "corridor",
-      "sfx": "creak",
-      "intensity": 0.8
-     }
-    ],
-    "comment_q": "Kya patni ko ilaj karwana chahiye tha?"
-   },
-   {
-    "scenes": [
-     {
-      "say": "Ilaj ne uski mahan hone ki galatfehmi ko hamesha ke liye tod diya.",
-      "text": "BROKEN ILLUSION",
-      "motif": "mirror",
-      "sfx": "glass",
-      "intensity": 0.6
-     },
-     {
-      "say": "Ab wo ek aam aur dukhi insaan ban kar reh gaya tha.",
-      "text": "SOULLESS",
-      "motif": "stairs",
-      "sfx": "none",
-      "intensity": 0.5
-     },
-     {
-      "say": "Saal beete, Kovrin bimar pada aur ek din purani baatein yaad karne laga.",
-      "text": "YEARS LATER",
-      "motif": "clock",
-      "sfx": "tick",
-      "intensity": 0.6
-     },
-     {
-      "say": "Tabhi khidki ke bahar wahi kaala saaya dobara nazar aaya.",
-      "text": "HE RETURNS",
-      "motif": "window",
-      "sfx": "whoosh",
-      "intensity": 0.8
-     },
-     {
-      "say": "Saaye ne usey fir se wahi purani khushi aur mahan hone ka ehsaas diya.",
-      "text": "FINAL GLORY",
-      "motif": "maze",
-      "sfx": "whisper",
-      "intensity": 0.9
-     },
-     {
-      "say": "Kovrin muskura kar zameen par gira, aur uski aakhri saans nikal gayi.",
-      "text": "THE END",
+      "say": "Woh aawaaz hypnagogia nahi, balki uske bed ke neeche se aa rahi thi.",
+      "text": "UNDER THE BED",
       "motif": "house",
-      "sfx": "sting",
+      "sfx": "whisper",
       "intensity": 1.0
      },
      {
-      "say": "Kya aap mahan paagalpan chunenge ya ek sadharan sach?",
-      "text": "YOUR CHOICE",
+      "say": "Kya aapne kabhi neend mein aisi koi aawaaz suni hai?",
+      "text": "TELL US",
       "motif": "card",
       "sfx": "none",
-      "intensity": 0.3
+      "intensity": 0.2
      }
     ],
-    "comment_q": "Mahan paagalpan ya sadharan sach, aap kya chunenge?"
+    "comment_q": "Kya aapko raat mein aisi aawaazein aati hain?"
    }
   ],
-  "id": "20261209_theblackmonk",
-  "kind": "classic",
-  "credit": "Retold in our own words from 'The Black Monk' by Anton Chekhov (1894, public domain).",
-  "source_title": "The Black Monk"
+  "id": "20261210_hypnagogicvoices",
+  "kind": "concept",
+  "credit": "Original fiction inspired by a real documented phenomenon: Hypnagogic voices. Characters are imaginary.",
+  "source_title": "Hypnagogic voices"
  },
  "slots": [
   {
    "part": 1,
-   "t": "13:48",
-   "done": true,
+   "t": "13:58",
+   "done": false,
    "missed": false
   },
   {
    "part": 2,
-   "t": "17:34",
-   "done": true,
+   "t": "18:12",
+   "done": false,
    "missed": false
   },
   {
    "part": 3,
-   "t": "20:33",
-   "done": true,
+   "t": "22:15",
+   "done": false,
    "missed": false
   }
  ],
- "how": "seed list: The Black Monk",
- "count": 4
+ "how": "seed list: Hypnagogic voices",
+ "count": 5,
+ "carried": 0
 }
