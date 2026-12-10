@@ -141,7 +141,7 @@ def _gem(prompt, search=False, temp=.8, total=170):
     if not key:
         raise RuntimeError("no GEMINI_API_KEY")
     end, last = time.time() + total, ""
-    for m in _models() * 2:
+    for m in _models() * (1 if search else 2):                  # web-search calls have a small daily quota: one try per model is enough
         if time.time() > end:
             break
         body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": temp}}
@@ -301,8 +301,15 @@ def make_story(state, rng, use_ai=True):
             try:
                 disc = discover(kind, used)
                 how = f"web research: {disc['title']}"
-            except Exception as ex:                                   # search down: pick a seed and let Gemini write from what it knows
+            except Exception as ex:                                   # search down (often the daily web-search quota): pick a safe fallback
                 print("discovery failed, using the seed list:", str(ex)[:150], file=sys.stderr)
+                if kind == "case":                                    # a historical case needs checked facts: without search use a verified built-in case, else original fiction
+                    lib = [x for x in LIBRARY if x["kind"] == "case" and x["id"] not in used and x["title"] not in used]
+                    if lib:
+                        s = json.loads(json.dumps(lib[0]))
+                        s["source_title"] = s["title"]
+                        return s, "built-in verified case (web search unavailable)"
+                    kind = "concept"
                 seeds = [x for x in SEEDS if x[3] == kind and x[0] not in used] or [x for x in SEEDS if x[3] == kind]
                 t, c, y, _ = rng.choice(seeds)
                 disc = {"title": t, "creator": c, "year": y, "kind": kind, "twist": "the ending as in the well-known source",
