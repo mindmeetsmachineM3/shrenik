@@ -1,4 +1,4 @@
-name: Thriller MANUAL post
+name: MANUAL post
 # Press "Run workflow" to post by hand. It always does the work (no waiting for the schedule).
 # part = next  -> posts the next part of today's story that is not posted yet (Part 1, then 2, then 3)
 on:
