@@ -11,7 +11,7 @@
   "Hypnagogic voices",
   "20261210_hypnagogicvoices"
  ],
- "day": "2026-12-11",
+ "day": "2026-12-12",
  "story": {
   "title": "Hypnagogic Voices",
   "tag": "ORIGINAL STORY",
@@ -184,25 +184,13 @@
  },
  "slots": [
   {
-   "part": 1,
-   "t": "13:58",
-   "done": true,
-   "missed": false
-  },
-  {
-   "part": 2,
-   "t": "18:12",
-   "done": true,
-   "missed": false
-  },
-  {
    "part": 3,
-   "t": "22:15",
-   "done": false,
+   "t": "13:07",
+   "done": true,
    "missed": false
   }
  ],
- "how": "seed list: Hypnagogic voices",
+ "how": "carried over from the last day (parts [3] were still to be posted)",
  "count": 5,
- "carried": 0
+ "carried": 1
 }
