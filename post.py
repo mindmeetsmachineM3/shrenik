@@ -1,4 +1,4 @@
-"""Daily auto-poster: ONE story per day, posted as 3 Reels (Part 1/3, 2/3, 3/3) at random times.
+""""Daily auto-poster: ONE story per day, posted as 3 Reels (Part 1/3, 2/3, 3/3) at random times.
 Run by GitHub Actions every ~20 minutes; it posts the next part when its time has come.
   python post.py                    normal run
   python post.py --dry-run          build today's due part, do not post, do not save state
@@ -24,7 +24,11 @@ ROOT = Path(__file__).parent
 STATE = ROOT / "state.json"
 OUT = ROOT / "output"
 IST = timezone(timedelta(hours=5, minutes=30))
-WINDOWS = [(11.5, 14.0), (16.5, 19.0), (20.5, 22.5)]      # IST hours for part 1, 2, 3
+WINDOWS = {
+    1: (11.5, 14.0),
+    2: (16.5, 19.0),
+    3: (20.5, 22.5),
+}  # IST hours for part 1, 2, 3
 MAX_LATE = 5 * 3600
 
 
@@ -40,10 +44,18 @@ def save(st):
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def _hm_to_minutes(hm: str) -> int:
+    h, m = map(int, hm.split(":", 1))
+    return h * 60 + m
+
+
 def _slots_for(parts, rng):
-    """random times for the given part numbers, one window each (windows are used in order, so Part 2 never comes before Part 1)"""
+    """Random times for the given part numbers using each part's matching window."""
     out = []
-    for (p, (a0, a1)) in zip(parts, WINDOWS):
+    for p in parts:
+        if p not in WINDOWS:
+            raise ValueError(f"Unknown part number {p!r}; expected one of {sorted(WINDOWS)}")
+        a0, a1 = WINDOWS[p]
         m = int(rng.uniform(a0, a1) * 60)
         out.append({"part": p, "t": f"{m // 60:02d}:{m % 60:02d}", "done": False, "missed": False})
     return out
@@ -52,7 +64,7 @@ def _slots_for(parts, rng):
 def new_day(st, today, use_ai):
     rng = random.Random(today)
     prev = st.get("story")
-    left = [s["part"] for s in st.get("slots", []) if not s["done"]] if prev else []
+    left = [s["part"] for s in st.get("slots", []) if not s.get("done")] if prev else []
     if prev and left and st.get("carried", 0) < 2:
         # GitHub sometimes skips scheduled runs. The unfinished story is NOT thrown away: its missing parts go out today, in order.
         st["carried"] = st.get("carried", 0) + 1
@@ -85,36 +97,48 @@ def main():
         ig.diagnose()
         return
     if a.reset:
-        STATE.write_text("{}")
+        STATE.write_text("{}", encoding="utf-8")
         print("state reset")
         return
     st = load()
     now = datetime.now(IST)
     today, hm = now.strftime("%Y-%m-%d"), now.strftime("%H:%M")
+    now_mins = _hm_to_minutes(hm)
     if st.get("day") != today or not st.get("story"):
         new_day(st, today, not a.no_ai)
         if not a.dry_run:
             save(st)                                   # keep the story even if posting fails, so the 3 parts stay one story
     story = st["story"]
     if a.plan:
-        print(json.dumps({"story": story["title"], "how": st.get("how"), "slots": st["slots"]}, ensure_ascii=False, indent=1))
+        print(json.dumps({"story": story["title"], "how": st.get("how"), "slots": st.get("slots", [])}, ensure_ascii=False, indent=1))
         return
     slot = None
-    if a.force:
-        slot = next(s for s in st["slots"] if s["part"] == a.force)
+    if a.force is not None:
+        slots = st.get("slots", [])
+        slot = next((s for s in slots if s.get("part") == a.force), None)
+        if slot is None:
+            available = [s.get("part") for s in slots]
+            print(
+                f"ERROR: Part {a.force} is not in today's slots ({available}). "
+                f"Use --now to post the next unposted part.",
+                file=sys.stderr,
+            )
+            sys.exit(1)
+        slot["missed"] = False
     elif a.now:
-        slot = next((s for s in st["slots"] if not s["done"]), None)
+        slot = next((s for s in st.get("slots", []) if not s.get("done")), None)
         if not slot:
             print("All 3 parts of today's story are already posted. A new story starts tomorrow.")
             return
         slot["missed"] = False
     else:
-        for s in st["slots"]:
-            if s["done"] or s["missed"]:
+        for s in st.get("slots", []):
+            if s.get("done") or s.get("missed"):
                 continue
-            if s["t"] > hm:
+            slot_mins = _hm_to_minutes(s["t"])
+            if slot_mins > now_mins:
                 break                                    # not yet; parts go in order
-            late = (datetime.strptime(hm, "%H:%M") - datetime.strptime(s["t"], "%H:%M")).seconds
+            late = (now_mins - slot_mins) * 60
             if late > MAX_LATE:
                 s["missed"] = True
                 print("part", s["part"], "missed (too late), skipping")
@@ -122,7 +146,7 @@ def main():
             slot = s
             break
     if not slot:
-        print("Nothing due now.", hm, [(s["part"], s["t"], "done" if s["done"] else ("missed" if s["missed"] else "wait")) for s in st["slots"]])
+        print("Nothing due now.", hm, [(s["part"], s["t"], "done" if s["done"] else ("missed" if s["missed"] else "wait")) for s in st.get("slots", [])])
         if not a.dry_run:
             save(st)
         return
