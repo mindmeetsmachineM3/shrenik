@@ -77,7 +77,7 @@ def overlay(img, story, part, scene, t, dur, gt, total, acc):
     f = font("pb", 38)
     lines = _words(say, 610, f, d)
     n = sum(len(x) for x in lines)
-    start, end = .15, max(1.2, dur - .7)
+    start, end = .1, max(1.0, dur - .3)
     wts = [len(w) + 2 for ln in lines for w in ln]
     tot, acc_t, marks = sum(wts), 0.0, []
     for w in wts:
