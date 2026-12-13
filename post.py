@@ -113,6 +113,7 @@ def main():
     today = now.strftime("%Y-%m-%d")
     if st.get("day") != today:
         st["day"], st["done"] = today, []
+    st.setdefault("done", [])                                   # an older state file of today has no "done" list yet
     times = slots.times(today)
     if a.plan:
         sty = st.get("story")
