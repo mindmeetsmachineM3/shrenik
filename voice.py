@@ -144,48 +144,86 @@ def clean(s):
     return re.sub(r"\s+", " ", s.replace("**", "")).strip()
 
 
+def _end_punct(t):
+    t = clean(t)
+    return t if re.search(r"[.?!…।]$", t) else t + "."
+
+
+def cuts_flow(raw, says, lead, end):
+    """scene boundaries = the pauses between sentences that best match each scene's share of the words (longer pauses preferred); None if unsure"""
+    n = len(says)
+    sil = [x for x in silences(raw, -38, 0.12) if x[0] > lead + 0.3 and x[1] < end - 0.3]
+    words = [len(x.split()) + 2 for x in says]
+    span = max(end - lead, 1.0)
+    cum, acc = [], 0
+    for w in words[:-1]:
+        acc += w
+        cum.append(lead + acc / sum(words) * span)
+    chosen, last = [], lead
+    for c in cum:
+        cands = [(abs((a + b) / 2 - c) - 2.0 * d, (a + b) / 2) for a, b, d in sil if (a + b) / 2 > last + 1.0]
+        if not cands:
+            return None
+        pick = min(cands)[1]
+        if abs(pick - c) > 0.5 * span / n + 1.0:
+            return None
+        chosen.append(pick)
+        last = pick
+    return chosen
+
+
 def build(says, tmp, fake=False):
-    """-> (scene durations, voice wav, voice name)"""
+    """-> (scene durations, voice wav, voice name).
+    The whole narration is ONE continuous take (Gemini), filtered once, and each scene is cut at the natural pause between two sentences,
+    so the voice never stops for a caption change. The Edge fallback pads each line by only a fraction of a second."""
     tmp = Path(tmp); tmp.mkdir(parents=True, exist_ok=True)
     says = [clean(s) for s in says]
-    raws, name = [], "silent-preview"
+    shift = f"asetrate=44100*{PITCH:.3f},aresample=44100,atempo={SPEED / PITCH:.4f}" if abs(PITCH - 1) > .005 else f"atempo={SPEED:.4f}"
+    tone = "highpass=f=85,equalizer=f=240:t=q:w=1.0:g=-2.5,equalizer=f=2800:t=q:w=1.0:g=2.0,acompressor=threshold=-22dB:ratio=2.5:attack=10:release=160"
+    tail = 0.9
     if fake:
-        for i, s in enumerate(says):
-            p = tmp / f"f{i}.wav"
-            run([FFMPEG, "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", f"{max(2.4, len(s.split()) / 2.1):.2f}", str(p)])
-            raws.append(p)
-    else:
+        durs = [max(1.8, len(x.split()) / 2.3 + .25) for x in says]
+        durs[-1] += tail
+        full = tmp / "voice.wav"
+        run([FFMPEG, "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", f"{sum(durs):.2f}", str(full)])
+        return durs, full, "silent-preview"
+    if (os.getenv("THRILL_TTS") or "gemini").lower() != "edge":
         try:
-            if (os.getenv("THRILL_TTS") or "gemini").lower() == "edge":
-                raise RuntimeError("THRILL_TTS=edge")
-            full = tmp / "g.wav"
-            name = gemini(" <long pause> ".join(says), full)
-            total = dur(full)
-            e = [0.0] + cuts_for(full, says, total) + [total]
-            for i in range(len(says)):
-                p = tmp / f"g{i}.wav"
-                run([FFMPEG, "-v", "error", "-y", "-i", str(full), "-ss", f"{e[i]:.3f}", "-to", f"{e[i + 1]:.3f}", "-ar", "44100", "-ac", "1", str(p)])
-                raws.append(p)
+            sep = {"none": " ", "short": " ... ", "long": " <long pause> "}.get((os.getenv("THRILL_PAUSE") or "none").lower(), " ")
+            raw = tmp / "g.wav"
+            name = gemini(sep.join(_end_punct(x) for x in says), raw)
+            total = dur(raw)
+            sil = silences(raw, -42, 0.05)
+            lead = sil[0][1] if sil and sil[0][0] < 0.05 else 0.0
+            end = sil[-1][0] if sil and sil[-1][1] > total - 0.08 else total
+            cuts = cuts_flow(raw, says, lead, end) or cuts_for(raw, says, total)
+            filt = tmp / "g_f.wav"
+            run([FFMPEG, "-v", "error", "-y", "-i", str(raw), "-af", shift + "," + tone, "-ar", "44100", "-ac", "1", str(filt)])
+            r = dur(filt) / total
+            e0 = max(lead - 0.12, 0.0)
+            edges = [e0] + [min(max(c, 0.0), total) for c in cuts] + [total]
+            for i in range(1, len(edges)):
+                edges[i] = max(edges[i], edges[i - 1] + 0.8)
+            durs = [(edges[i + 1] - edges[i]) * r for i in range(len(says))]
+            durs[-1] += tail
+            full = tmp / "voice.wav"
+            run([FFMPEG, "-v", "error", "-y", "-i", str(filt), "-ss", f"{e0 * r:.3f}", "-af", f"loudnorm=I=-16:TP=-1.5:LRA=11,apad=pad_dur={tail}", "-ar", "44100", "-ac", "1", str(full)])
+            return durs, full, name
         except Exception as ex:
             print("gemini voice failed, edge fallback:", str(ex)[:200], file=sys.stderr)
-            raws, name = [], "edge:" + EDGE_VOICE
-            for i, s in enumerate(says):
-                p = tmp / f"e{i}.mp3"
-                edge_clip(s, p)
-                raws.append(p)
     trim = "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.04,areverse,silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.04,areverse"
-    shift = f"asetrate=44100*{PITCH:.3f},aresample=44100,atempo={SPEED / PITCH:.4f}" if abs(PITCH - 1) > .005 else f"atempo={SPEED:.4f}"
-    flt = (("anull" if fake else trim + "," + shift)
-           + ",highpass=f=85,equalizer=f=240:t=q:w=1.0:g=-2.5,equalizer=f=2800:t=q:w=1.0:g=2.0,acompressor=threshold=-22dB:ratio=2.5:attack=10:release=160")
     durs, wavs = [], []
-    for i, p in enumerate(raws):
+    for i, x in enumerate(says):
+        p = tmp / f"e{i}.mp3"
+        edge_clip(_end_punct(x), p)
         a, b = tmp / f"t{i}.wav", tmp / f"s{i}.wav"
-        run([FFMPEG, "-v", "error", "-y", "-i", str(p), "-af", flt, "-ar", "44100", "-ac", "1", str(a)])
-        d = max(2.4, dur(a) + .7)                        # a pause after each line: the suspense lives in the gaps
-        run([FFMPEG, "-v", "error", "-y", "-i", str(a), "-af", "adelay=120|120,apad", "-t", f"{d:.3f}", "-ar", "44100", "-ac", "1", str(b)])
+        run([FFMPEG, "-v", "error", "-y", "-i", str(p), "-af", trim + "," + shift + "," + tone, "-ar", "44100", "-ac", "1", str(a)])
+        d = max(1.6, dur(a) + .06 + .22)
+        run([FFMPEG, "-v", "error", "-y", "-i", str(a), "-af", "adelay=60|60,apad", "-t", f"{d:.3f}", "-ar", "44100", "-ac", "1", str(b)])
         durs.append(d); wavs.append(b)
+    durs[-1] += tail
     lst = tmp / "l.txt"
     lst.write_text("".join(f"file '{w}'\n" for w in wavs))
     full = tmp / "voice.wav"
-    run([FFMPEG, "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "44100", str(full)])
-    return durs, full, name
+    run([FFMPEG, "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-af", f"loudnorm=I=-16:TP=-1.5:LRA=11,apad=pad_dur={tail}", "-ar", "44100", str(full)])
+    return durs, full, "edge:" + EDGE_VOICE
