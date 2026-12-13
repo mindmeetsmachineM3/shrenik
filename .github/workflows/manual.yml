@@ -1,14 +1,14 @@
 name: MANUAL post
 # Press "Run workflow" to post by hand. It always does the work (no waiting for the schedule).
-# part = next  -> posts the next part of today's story that is not posted yet (Part 1, then 2, then 3)
+# count = how many Reels to post right now, in story order (Part n, Part n+1 ...; a new story starts by itself when one ends).
 on:
   workflow_dispatch:
     inputs:
-      part:
-        description: "Which part to post"
+      count:
+        description: "How many Reels to post now"
         type: choice
-        default: "next"
-        options: ["next", "1", "2", "3"]
+        default: "1"
+        options: ["1", "2", "3", "4"]
       dry_run:
         description: "Tick = only build the video, do NOT post"
         type: boolean
@@ -21,7 +21,7 @@ permissions:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -45,8 +45,7 @@ jobs:
           (sudo apt-get update -y && sudo apt-get install -y ffmpeg) || echo "apt failed, using the pip ffmpeg"
       - name: Make and post
         run: |
-          ARGS="--now"
-          if [ "${{ inputs.part }}" != "next" ]; then ARGS="--force ${{ inputs.part }}"; fi
+          ARGS="--now ${{ inputs.count }}"
           if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
           python post.py $ARGS
       - name: Save state
