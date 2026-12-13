@@ -1,4 +1,4 @@
-"""Story engine for the psychological-thriller page.
+"""Story engine for the psychological-thriller page (serials: one story = many Parts, 4 Reels a day, the story continues over days until it ends).
   1. discover()  : Gemini + Google Search finds ONE source worldwide (public-domain classic, documented historical case, or a real psychological phenomenon).
   2. write()     : Gemini writes an ORIGINAL 3-part Hinglish script from a fact sheet (never copies text).
   3. validate()  : structure, safety words, and a verbatim-overlap check against the fact sheet.
@@ -172,34 +172,53 @@ def _gem(prompt, search=False, temp=.8, total=170):
     raise RuntimeError(last or "Gemini failed")
 
 
-DISCOVER = """Find ONE gripping source for a short 3-part psychological-thriller Instagram story. Search the web worldwide (books, magazines, history/psychology articles).
+DISCOVER = """Find ONE gripping source for a psychological-thriller Instagram SERIAL (a story told over 5 to 10 short Reels, so pick something with enough twists). Search the web worldwide (books, magazines, history/psychology articles).
 Kind wanted this time: {kind}
 - classic = a short story or novella that is in the PUBLIC DOMAIN (author died before 1955; e.g. on Project Gutenberg / Wikisource). Any country: Poe, Maupassant, Chekhov, Gogol, Tagore, Dickens, Saki, Bierce, Stevenson, Stoker, James and others.
 - case = a well-documented historical case or event from reputable sources (Britannica, Smithsonian, history or psychology magazines), at least 40 years old, no private modern individuals.
 - concept = a real, documented psychological phenomenon or condition (name, who described it and when) that an original fiction can be built on.
 Do NOT pick the plot of a modern copyrighted book, film or series. Avoid anything about suicide, sexual violence, child harm, religion, caste or politics.
 Already used (pick something different): {used}
-Return ONLY JSON: {{"title":"","creator":"author or place","year":0,"country":"","kind":"{kind}","facts":["10-14 short beats or verified facts, in YOUR OWN WORDS, in order"],"twist":"the ending or revelation in one sentence","sources":["2-4 source names you really used"]}}"""
+Return ONLY JSON: {{"title":"","creator":"author or place","year":0,"country":"","kind":"{kind}","facts":["10-16 short beats or verified facts, in YOUR OWN WORDS, in order"],"twist":"the ending or revelation in one sentence","sources":["2-4 source names you really used"]}}"""
 
-WRITE = """You are the scriptwriter of an Instagram page for psychological-thriller stories told as 3 Reels (Part 1/3, 2/3, 3/3) in HINGLISH (Hindi grammar, Roman letters, a few English words), narrated by a calm low voice.
+RULES = """RIGHTS AND SAFETY (strict):
+- classic: retell in your OWN words and structure (you may expand with invented scenes that fit the story); never copy sentences; at most 4 consecutive words of the original. case: documented facts only, say "kaha jaata hai" for disputed claims, no invented quotes, no modern private persons.
+  concept: write ORIGINAL fiction (invented characters with common first names) built on the real phenomenon; state the real facts correctly.
+- Suspense by implication. No gore, no suicide or self-harm, no sexual content, no child harm, no religion, caste, politics or slurs, no real modern crime victims."""
+
+OUTLINE = """You plan a SERIAL for an Instagram page of psychological thrillers: one story told as many short Reels (Part 1, 2, 3 ...), narrated in HINGLISH (Hindi grammar, Roman letters). 4 Reels are posted a day, so the story runs for 2 to 3 days.
 SOURCE kind: {kind}   TITLE: {title}   CREATOR: {creator} ({year})
 FACT SHEET (the only story material you may use):
 {facts}
 TWIST / ENDING: {twist}
 
-RIGHTS AND SAFETY (strict):
-- classic: retell in your OWN words and structure; never copy sentences; at most 4 consecutive words of the original. case: documented facts only, say "kaha jaata hai" for disputed claims, no invented quotes, no modern private persons.
-  concept: write ORIGINAL fiction (invented characters with common first names) built on the real phenomenon; state the real facts correctly.
-- Suspense by implication. No gore, no suicide or self-harm, no sexual content, no child harm, no religion, caste, politics or slurs, no real modern crime victims.
+{rules}
+Plan between {lo} and {hi} parts (more parts = more suspense, but every part must add a NEW twist, clue or reversal; no filler). The story ENDS only in the last part.
+Return ONLY JSON:
+{{"title":"short Hinglish or English title","tag":"UPPERCASE label max 34 chars such as CLASSIC · POE · 1843 or TRUE CASE · 1518 or ORIGINAL STORY","hook":"one caption line, max 14 words","palette":"one of {palettes}",
+ "hashtags":["8 relevant low-competition tags starting with #"],"characters":"names and one line about each (concept stories) or the key people (others)",
+ "parts":[{{"beat":"what happens in this part, 15-40 words, English","cliff":"the unsettling last moment of the part (a question or a reveal that is NOT answered), 8-20 words, English"}}]}}"""
+
+PART = """You write ONE Reel (Part {n} of {total}) of an Instagram psychological-thriller serial, in HINGLISH (Hindi grammar, Roman letters, a few English words), narrated by a calm voice.
+STORY: {title}   ({kind}; source {creator})
+CHARACTERS: {characters}
+FACT SHEET (the only story material you may use):
+{facts}
+FULL OUTLINE:
+{outline}
+STORY SO FAR (what the viewers already saw):
+{so_far}
+THIS PART ({n}/{total}) MUST COVER: {beat}
+{ending}
+
+{rules}
 STRUCTURE:
-- 3 parts. Each part has 6 or 7 scenes. Each scene "say" = ONE short spoken line, 6-16 words. Each part 70-100 spoken words in total.
-- Part 1 scene 1 is a HOOK (a disturbing statement or question, within the first 8 words). Parts 1 and 2 END ON A CLIFFHANGER (last scene unsettling, unfinished feeling). Part 2 scene 1 = a recap of 8 words or fewer. Part 3 ends with the twist, then a final scene with ONE engagement question (max 14 words).
+- 6 or 7 scenes. Each scene "say" = ONE short spoken line, 6-16 words. In total 70-100 spoken words. Do NOT add a follow / subscribe line: the app adds it.
+- {first}
 - Visual per scene: "motif" one of {motifs}; "sfx" one of {sfx}; "intensity" 0.2-1.0 (fear level); "text" = optional on-screen word(s), UPPERCASE, max 4 words and 24 characters (a date, a place, a key word).
 - Think of what the viewer SEES: tracks/tunnel, window, clock, mirror, peephole, street with a figure, house, phone chat, case file, door, maze (mind), stairs, title card, static, forest.
 Return ONLY JSON:
-{{"title":"short Hinglish or English title","tag":"UPPERCASE label max 34 chars such as CLASSIC · POE · 1843 or TRUE CASE · 1518 or ORIGINAL STORY","hook":"one caption line, max 14 words","palette":"one of {palettes}",
- "hashtags":["8 relevant low-competition tags starting with #"],
- "parts":[{{"scenes":[{{"say":"","text":"","motif":"","sfx":"","intensity":0.5}}],"comment_q":"an easy question for the comments, max 12 words"}}]}}"""
+{{"scenes":[{{"say":"","text":"","motif":"","sfx":"","intensity":0.5}}],"comment_q":"an easy question for the comments, max 12 words","summary":"what happened in this part, max 30 words, English"}}"""
 
 
 def discover(kind, used):
@@ -221,37 +240,50 @@ def deva_share(s):
     return sum(1 for c in letters if "ऀ" <= c <= "ॿ") / len(letters) if letters else 0.0
 
 
+def _scenes(p, label, grams=None):
+    """validate + normalise the scenes of one part (in place)"""
+    sc_ = p.get("scenes") or []
+    if not 5 <= len(sc_) <= 8:
+        raise ValueError(f"{label}: need 6-7 scenes")
+    words = 0
+    for x in sc_:
+        x["say"] = re.sub(r"\s+", " ", str(x.get("say", ""))).strip()
+        n = len(x["say"].split())
+        if not 4 <= n <= 22:
+            raise ValueError(f"{label}: a line has {n} words (4-22)")
+        if deva_share(x["say"]) > .05:
+            raise ValueError("Hinglish must be in Roman letters")
+        words += n
+        x["motif"] = x.get("motif") if x.get("motif") in MOTIFS else "corridor"
+        x["sfx"] = x.get("sfx") if x.get("sfx") in SFX else "none"
+        try:
+            x["intensity"] = max(.1, min(1.0, float(x.get("intensity", .5))))
+        except Exception:
+            x["intensity"] = .5
+        t = re.sub(r"\s+", " ", str(x.get("text") or "")).strip().upper()
+        x["text"] = t[:24] if len(t.split()) <= 5 else ""
+        if grams and _ngrams(x["say"]) & grams:
+            raise ValueError("a line copies the fact sheet verbatim; rewrite in your own words")
+        if re.search(r"(?i)follow|subscribe|like karo|share karo", x["say"]):
+            raise ValueError("do not write a follow / subscribe line: the app adds it")
+    if not 55 <= words <= 125:
+        raise ValueError(f"{label}: {words} spoken words (need 70-100)")
+    p["comment_q"] = str(p.get("comment_q") or "Aapko kya lagta hai? Comment mein likho!")[:120]
+    return p
+
+
 def validate(s, facts_text=""):
+    """a COMPLETE story (the hand-written library): every part has its scenes"""
     parts = s.get("parts") or []
-    if len(parts) != 3:
-        raise ValueError("need exactly 3 parts")
+    if len(parts) < 3:
+        raise ValueError("need at least 3 parts")
     grams = _ngrams(facts_text) if facts_text else set()
     for pi, p in enumerate(parts):
-        sc_ = p.get("scenes") or []
-        if not 5 <= len(sc_) <= 8:
-            raise ValueError(f"part {pi + 1}: need 6-7 scenes")
-        words = 0
-        for x in sc_:
-            x["say"] = re.sub(r"\s+", " ", str(x.get("say", ""))).strip()
-            n = len(x["say"].split())
-            if not 4 <= n <= 22:
-                raise ValueError(f"part {pi + 1}: a line has {n} words (4-22)")
-            if deva_share(x["say"]) > .05:
-                raise ValueError("Hinglish must be in Roman letters")
-            words += n
-            x["motif"] = x.get("motif") if x.get("motif") in MOTIFS else "corridor"
-            x["sfx"] = x.get("sfx") if x.get("sfx") in SFX else "none"
-            try:
-                x["intensity"] = max(.1, min(1.0, float(x.get("intensity", .5))))
-            except Exception:
-                x["intensity"] = .5
-            t = re.sub(r"\s+", " ", str(x.get("text") or "")).strip().upper()
-            x["text"] = t[:24] if len(t.split()) <= 5 else ""
-            if grams and _ngrams(x["say"]) & grams:
-                raise ValueError("a line copies the fact sheet verbatim; rewrite in your own words")
-        if not 55 <= words <= 125:
-            raise ValueError(f"part {pi + 1}: {words} spoken words (need 70-100)")
-        p["comment_q"] = str(p.get("comment_q") or "Aapko kya lagta hai? Comment mein likho!")[:120]
+        _scenes(p, f"part {pi + 1}", grams)
+    return _meta(s)
+
+
+def _meta(s):
     blob = json.dumps(s, ensure_ascii=False)
     m = RISKY.search(blob)
     if m:
@@ -264,34 +296,128 @@ def validate(s, facts_text=""):
     return s
 
 
-def write(disc):
-    facts = "\n".join("- " + f for f in disc["facts"])
-    p = WRITE.format(kind=disc["kind"], title=disc["title"], creator=disc.get("creator", ""), year=disc.get("year", ""), facts=facts, twist=disc.get("twist", ""),
-                     motifs=", ".join(MOTIFS), sfx=", ".join(SFX), palettes=", ".join(PALETTES))
+def _gen_json(prompt, check, tries=3, temp=.85):
     fb, last = "", None
-    for k in range(3):
+    for k in range(tries):
         try:
-            data, _ = _gem(p + fb, search=False, temp=.85)
-            return validate(data, facts + " " + disc.get("twist", ""))
+            data, _ = _gem(prompt + fb, search=False, temp=temp)
+            return check(data)
         except Exception as ex:
             last = ex
             fb = f"\n\nYour previous reply was rejected: {ex}. Fix exactly that and return ONLY valid JSON."
-            print(f"script rejected ({ex}); retry {k + 1}/3", file=sys.stderr)
-    raise RuntimeError(f"script not usable: {last}")
+            print(f"reply rejected ({ex}); retry {k + 1}/{tries}", file=sys.stderr)
+    raise RuntimeError(f"no usable reply: {last}")
+
+
+def plan_story(disc):
+    """outline of a serial (no scripts yet; each part is written just before it is posted, with the story so far in mind)"""
+    kind = disc["kind"]
+    lo, hi = (4, 7) if kind == "case" else (6, 10)
+    facts = "\n".join("- " + f for f in disc["facts"])
+    p = OUTLINE.format(kind=kind, title=disc["title"], creator=disc.get("creator", ""), year=disc.get("year", ""), facts=facts, twist=disc.get("twist", ""),
+                       rules=RULES, lo=lo, hi=hi, palettes=", ".join(PALETTES))
+
+    def check(d):
+        parts = d.get("parts") or []
+        if not 3 <= len(parts) <= 12:
+            raise ValueError(f"plan {lo}-{hi} parts, got {len(parts)}")
+        for x in parts:
+            if len(str(x.get("beat", "")).split()) < 6:
+                raise ValueError("every part needs a beat of 15-40 words")
+        d["parts"] = [{"n": i + 1, "beat": str(x["beat"])[:400], "cliff": str(x.get("cliff", ""))[:200]} for i, x in enumerate(parts)]
+        return _meta(d)
+    s = _gen_json(p, check, 3, .85)
+    s["facts"] = facts[:3500]
+    s["twist"] = str(disc.get("twist", ""))[:300]
+    s["characters"] = str(s.get("characters", ""))[:400]
+    s["total"] = len(s["parts"])
+    s["next_part"] = 1
+    return s
+
+
+def write_part(s, n):
+    """writes the scenes of part n (needs the outline and the summaries of the parts already posted); stores them in the story"""
+    total = s["total"]
+    outline = "\n".join(f"Part {x['n']}: {x['beat']}" for x in s["parts"])
+    so_far = "\n".join(f"Part {x['n']}: {x.get('summary') or x['beat']}" for x in s["parts"][: n - 1]) or "(nothing yet: this is Part 1)"
+    last = n == total
+    ending = ("This is the LAST part: reveal the twist, resolve the story, and end with a final scene that is ONE engagement question (max 14 words)."
+              if last else f"End on a CLIFFHANGER: {s['parts'][n - 1].get('cliff') or 'an unsettling unanswered moment'}. Do not resolve it.")
+    first = ("Scene 1 is a HOOK (a disturbing statement or question, within the first 8 words)." if n == 1 else
+             "Scene 1 = a recap of 8 words or fewer (what the viewer saw last), then something new and unsettling.")
+    p = PART.format(n=n, total=total, title=s["title"], kind=s.get("kind", ""), creator=s.get("source_title", ""), characters=s.get("characters", ""),
+                    facts=s.get("facts", ""), outline=outline, so_far=so_far, beat=s["parts"][n - 1]["beat"], ending=ending, rules=RULES, first=first,
+                    motifs=", ".join(MOTIFS), sfx=", ".join(SFX))
+    grams = _ngrams(s.get("facts", "") + " " + s.get("twist", ""))
+
+    def check(d):
+        d = _scenes(d, f"part {n}", grams)
+        if RISKY.search(json.dumps(d, ensure_ascii=False)):
+            raise ValueError("forbidden word")
+        d["summary"] = str(d.get("summary") or s["parts"][n - 1]["beat"])[:300]
+        return d
+    d = _gen_json(p, check, 3, .85)
+    s["parts"][n - 1].update(scenes=d["scenes"], comment_q=d["comment_q"], summary=d["summary"])
+    return s["parts"][n - 1]
+
+
+def ensure_part(s, n):
+    if not s["parts"][n - 1].get("scenes"):
+        write_part(s, n)
+    return s["parts"][n - 1]
+
+
+# ------------------------------------------------------------------ the follow prompt that closes every Reel
+CTA_NEXT = ["Agla part aur bhi interesting hai. Abhi follow karo, taaki miss na ho.",
+            "Part {n1} mein suspense aur bada hoga. Follow karo, warna miss kar doge.",
+            "Aage kya hoga? Wo agle part mein pata chalega. Page ko abhi follow karo.",
+            "Agla part dhyaan se dekhna, sab kuch badalne wala hai. Follow karo, miss mat karna."]
+CTA_END = ["Kahani yahin khatam hoti hai. Kal ek nayi kahani aa rahi hai. Follow karo, miss mat karna.",
+           "Ye thi poori kahani. Naya thriller jald hi shuru hoga. Page ko follow karo."]
+
+
+def scenes_for(s, n):
+    """the scenes of part n plus the closing follow scene (spoken + a big FOLLOW card)"""
+    sc_ = [dict(x) for x in s["parts"][n - 1]["scenes"]]
+    last = n >= s["total"]
+    k = zlib_crc(s["id"] + str(n))
+    if last:
+        say, text = CTA_END[k % len(CTA_END)], "NEW STORY SOON"
+    else:
+        say, text = CTA_NEXT[k % len(CTA_NEXT)].format(n1=n + 1), f"NEXT · PART {n + 1}"
+    sc_.append({"say": say, "text": text, "motif": "followcard", "sfx": "ping", "intensity": .5, "cta": True})
+    return sc_
+
+
+def zlib_crc(x):
+    import zlib
+    return zlib.crc32(x.encode()) % 1000
 
 
 def credit_for(disc):
     k, t, c, y = disc["kind"], disc["title"], disc.get("creator", ""), disc.get("year", "")
     src = ", ".join(disc.get("sources", [])[:3])
     if k == "classic":
-        return f"Retold in our own words from '{t}' by {c} ({y}, public domain)."
+        return f"Retold and expanded in our own words from '{t}' by {c} ({y}, public domain)."
     if k == "case":
         return f"Based on documented history ({src or 'historical records'}). Retold in our own words; some details are disputed."
     return f"Original fiction inspired by a real documented phenomenon: {t}. Characters are imaginary."
 
 
+def _library(used):
+    pool = [x for x in LIBRARY if x["id"] not in used and x["title"] not in used] or LIBRARY
+    s = json.loads(json.dumps(pool[0]))
+    s["source_title"] = s["title"]
+    s["total"] = len(s["parts"])
+    s["next_part"] = 1
+    for i, p in enumerate(s["parts"]):
+        p["n"] = i + 1
+        p["summary"] = p["scenes"][-1]["say"]
+    return s
+
+
 def make_story(state, rng, use_ai=True):
-    """-> (story dict, how).  Rotates classic -> case -> concept; never repeats a title."""
+    """-> (story dict with an outline, how).  Rotates classic -> case -> concept; never repeats a title."""
     used = state.setdefault("used", [])
     n = state.get("count", 0)
     kind = KINDS[n % 3]
@@ -306,43 +432,38 @@ def make_story(state, rng, use_ai=True):
                 if kind == "case":                                    # a historical case needs checked facts: without search use a verified built-in case, else original fiction
                     lib = [x for x in LIBRARY if x["kind"] == "case" and x["id"] not in used and x["title"] not in used]
                     if lib:
-                        s = json.loads(json.dumps(lib[0]))
-                        s["source_title"] = s["title"]
-                        return s, "built-in verified case (web search unavailable)"
+                        return _library([x for x in used] + [y["id"] for y in LIBRARY if y is not lib[0] and y["kind"] != "case"]), "built-in verified case (web search unavailable)"
                     kind = "concept"
                 seeds = [x for x in SEEDS if x[3] == kind and x[0] not in used] or [x for x in SEEDS if x[3] == kind]
                 t, c, y, _ = rng.choice(seeds)
                 disc = {"title": t, "creator": c, "year": y, "kind": kind, "twist": "the ending as in the well-known source",
                         "facts": [f"Use only what you reliably know about '{t}' ({c}, {y}); keep every detail accurate and stay general where unsure."] * 6, "sources": []}
                 how = f"seed list: {t}"
-            s = write(disc)
+            s = plan_story(disc)
             s.update(id=f"{time.strftime('%Y%m%d')}_{re.sub(r'[^a-z0-9]+', '', disc['title'].lower())[:18]}", kind=kind, credit=credit_for(disc), source_title=disc["title"])
-            return s, how
+            return s, how + f" ({s['total']} parts)"
         except Exception as ex:
             why = str(ex)[:160]
             print("AI story failed, using the built-in library:", ex, file=sys.stderr)
-    pool = [x for x in LIBRARY if x["id"] not in used and x["title"] not in used] or LIBRARY
-    s = json.loads(json.dumps(pool[0]))
-    s["source_title"] = s["title"]
-    return s, "built-in library (" + (why or "no GEMINI_API_KEY") + ")"
+    return _library(used), "built-in library (" + (why or "no GEMINI_API_KEY") + ")"
 
 
 # ------------------------------------------------------------------ captions
-def caption(s, part, handle=""):
-    n = part
-    head = s["hook"] if n == 1 else (f"{s['title']} · Part {n}/3")
-    lines = [head, "", f"🎬 Part {n}/3 · {s['title']}"]
-    if n == 1:
-        lines += ["", "Part 2 aur Part 3 isi page par aaj hi aayenge. Follow karo taaki miss na ho 🔔"]
-    elif n == 2:
-        lines += ["", "Part 1 miss ho gaya? Page ki pehli reel dekho. Part 3 aaj hi aayega 🔔"]
+def caption(s, n):
+    total = s["total"]
+    head = s["hook"] if n == 1 else f"{s['title']} · Part {n}/{total}"
+    lines = [head, "", f"🎬 Part {n}/{total} · {s['title']}"]
+    if n < total:
+        lines += ["", f"👉 Part {n + 1} aur bhi interesting hai. Abhi follow karo, taaki miss na ho 🔔"]
     else:
-        lines += ["", "Kahani khatam. Kal ek naya psychological thriller 🔔"]
-    lines += ["", s["credit"], "(Kahani ka roop badla gaya hai; ye sirf manoranjan ke liye hai.)", "", s["parts"][n - 1]["comment_q"], "", " ".join(s["hashtags"][:8])]
+        lines += ["", "Kahani khatam. Kal ek nayi kahani aa rahi hai. Follow karo, miss mat karna 🔔"]
+    if n > 1:
+        lines += ["", "Pichhle parts miss ho gaye? Profile par pehli reel se dekho."]
+    lines += ["", s["credit"], "(Kahani ka roop badla gaya hai; ye sirf manoranjan ke liye hai.)", "", s["parts"][n - 1].get("comment_q", ""), "", " ".join(s["hashtags"][:8])]
     return "\n".join(lines)[:2150]
 
 
-def first_comment(s, part):
-    q = s["parts"][part - 1]["comment_q"]
-    tail = {1: "Part 2 aaj hi aayega, follow karo 🔔", 2: "Part 3 jald hi aa raha hai 🔔", 3: "Kal ka thriller miss mat karna, follow karo 🔔"}[part]
+def first_comment(s, n):
+    q = s["parts"][n - 1].get("comment_q", "Aapko kya lagta hai?")
+    tail = f"Part {n + 1} bahut interesting hai. Follow karo, taaki miss na ho 🔔" if n < s["total"] else "Kal ki nayi kahani miss mat karna. Follow karo 🔔"
     return f"{q} 👇\n{tail}"

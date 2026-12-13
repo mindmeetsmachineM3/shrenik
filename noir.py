@@ -778,3 +778,69 @@ class Scene:
             glow(img, vp[0], vp[1] - 40, 20 + 260 * g ** 2, (1, .95, .8), .25 + .75 * g ** 2, .8)
         fog_layer(img, t, self.seed + 14, self.pal["fog"], .2, 10, ybias=np.linspace(.3, 1.3, H, dtype=np.float32)[:, None])
         return img
+
+    # =================================================================== followcard (the closing "follow for the next part" card)
+    def build_followcard(self):
+        self.img0 = self.base
+        t = self.text or "NEXT · PART 2"
+        if "·" in t:
+            a, b = [x.strip() for x in t.split("·", 1)]
+        else:
+            a, b = "", t
+        self.small, self.big = a, b
+
+    def dyn_followcard(self, t, dur):
+        img = self.img0.copy()
+        glow(img, 360, 520, 360, self.acc, .22 + .06 * math.sin(t * 3), 1.2)
+        fog_layer(img, t, self.seed + 15, self.pal["fog"], .16, 9)
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(ov)
+        ac = tuple(int(c * 255) for c in self.acc)
+        # bell that swings
+        a0 = pr(t, .1, .6)
+        swing = math.radians(14 * math.sin(t * 5.5) * a0)
+        bx, by = 360, 235
+        # (bell drawn as a rotated polygon around its top)
+        def rot(x, y):
+            c, s_ = math.cos(swing), math.sin(swing)
+            y2 = y + 50
+            return bx + x * c - y2 * s_, by - 50 + x * s_ + y2 * c
+        shape = [(-48, 40), (-38, 22)] + [(34 * math.cos(q), -8 - 38 * math.sin(q)) for q in np.linspace(math.pi, 0, 14)] + [(38, 22), (48, 40)]
+        bell = [rot(px, py) for (px, py) in shape]
+        d.polygon(bell, fill=ac + (int(255 * a0),), outline=(255, 255, 255, int(220 * a0)))
+        cx_, cy_ = rot(0, 56)
+        d.ellipse((cx_ - 11, cy_ - 11, cx_ + 11, cy_ + 11), fill=(255, 255, 255, int(230 * a0)))
+        rx, ry = rot(0, -52)
+        d.ellipse((rx - 6, ry - 6, rx + 6, ry + 6), fill=(255, 255, 255, int(230 * a0)))
+        # small line + the big words
+        a1 = pr(t, .25, .75)
+        if self.small:
+            d.text((W / 2, 372), self.small, font=font("pb", 30), fill=(215, 220, 232, int(255 * a1)), anchor="mm")
+        size = 132 if len(self.big) <= 8 else (96 if len(self.big) <= 12 else 72)
+        lines = [self.big] if len(self.big) <= 14 else [" ".join(self.big.split()[:len(self.big.split()) // 2 + 1]), " ".join(self.big.split()[len(self.big.split()) // 2 + 1:])]
+        for i, ln in enumerate(lines):
+            f = font("anton", size * (1.2 - .2 * a1))
+            for ox, oy in ((-4, 4), (4, 4), (0, 6)):
+                d.text((W / 2 + ox, 470 + i * (size + 10) + oy), ln, font=f, fill=(0, 0, 0, int(200 * a1)), anchor="mm")
+            d.text((W / 2, 470 + i * (size + 10)), ln, font=f, fill=(250, 250, 252, int(255 * a1)), anchor="mm")
+        # the big pulsing FOLLOW button
+        a2 = pr(t, .6, 1.1)
+        by2 = 630 + (len(lines) - 1) * (size + 10) * .6
+        ph = (t * 1.2) % 1.0
+        if a2 > .9:
+            g = int(6 + 26 * ph)
+            d.rounded_rectangle((90 - g, by2 - g, 630 + g, by2 + 118 + g), 59 + g, outline=ac + (int(150 * (1 - ph)),), width=4)
+        pad = int(4 * abs(math.sin(t * 3.4))) if a2 > .9 else 0
+        d.rounded_rectangle((90 - pad, by2 - pad, 630 + pad, by2 + 118 + pad), 59 + pad, fill=ac + (int(255 * a2),))
+        fb = font("anton", 70)
+        wl = d.textlength("FOLLOW", font=fb)
+        x0 = 360 - (wl + 70) / 2
+        d.ellipse((x0, by2 + 30, x0 + 58, by2 + 88), fill=(14, 14, 20, int(255 * a2)))
+        d.line((x0 + 29, by2 + 42, x0 + 29, by2 + 76), fill=ac + (int(255 * a2),), width=7)
+        d.line((x0 + 12, by2 + 59, x0 + 46, by2 + 59), fill=ac + (int(255 * a2),), width=7)
+        d.text((x0 + 70, by2 + 59), "FOLLOW", font=fb, fill=(14, 14, 20, int(255 * a2)), anchor="lm")
+        a3 = pr(t, 1.0, 1.5)
+        d.text((W / 2, by2 + 175), "taaki miss na ho", font=font("pm", 30), fill=(220, 225, 236, int(235 * a3)), anchor="mm")
+        a = np.asarray(ov, np.float32) / 255
+        img = img * (1 - a[..., 3:4]) + a[..., :3] * a[..., 3:4]
+        return img

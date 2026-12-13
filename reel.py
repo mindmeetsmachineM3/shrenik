@@ -10,6 +10,7 @@ from PIL import Image, ImageDraw
 
 import gfx
 import noir
+import story as S
 from ff import FFMPEG
 import sound
 import voice
@@ -49,7 +50,7 @@ def overlay(img, story, part, scene, t, dur, gt, total, acc):
     ac = tuple(int(c * 255) for c in acc)
     # top bar
     d.rectangle((40, 66, 46, 100), fill=ac + (255,))
-    d.text((58, 83), f"PART {part}/3", font=font("anton", 30), fill=(245, 245, 248, 245), anchor="lm")
+    d.text((58, 83), f"PART {part}/{story.get('total', 3)}", font=font("anton", 30), fill=(245, 245, 248, 245), anchor="lm")
     d.text((W - 40, 83), story["title"][:26].upper(), font=font("pm", 17), fill=(200, 205, 215, 170), anchor="rm")
     # tag line
     ta = min(pr(t, 0, .5), 1 - pr(t, 2.4, 3.0)) if scene is not None and gt < 3.2 else 0
@@ -57,7 +58,7 @@ def overlay(img, story, part, scene, t, dur, gt, total, acc):
         d.text((W / 2, 142), story["tag"], font=font("pb", 17), fill=ac + (int(255 * ta),), anchor="mm")
         d.line((W / 2 - 150, 164, W / 2 + 150, 164), fill=ac + (int(150 * ta),), width=1)
     # kinetic text
-    if scene["text"] and scene["motif"] not in ("card", "file", "phone"):
+    if scene["text"] and scene["motif"] not in ("card", "file", "phone", "followcard"):
         a = min(pr(t, .35, .7), 1 - pr(t, dur - .35, dur - .05))
         if a > 0:
             txt = scene["text"]
@@ -101,7 +102,7 @@ def overlay(img, story, part, scene, t, dur, gt, total, acc):
     # end hint + progress
     if gt > total - 3.0:
         a = pr(gt, total - 3.0, total - 2.4)
-        hint = {1: "PART 2 AAJ HI  >", 2: "PART 3 JALD HI  >", 3: "KAL EK NAYA THRILLER  >"}[part]
+        hint = f"NEXT: PART {part + 1}  ·  FOLLOW  >" if part < story.get("total", 3) else "KAL EK NAYI KAHANI  >"
         d.text((W / 2, 1148), hint, font=font("pb", 22), fill=ac + (int(255 * a),), anchor="mm")
     d.rectangle((40, 1236, W - 40, 1239), fill=(255, 255, 255, 40))
     d.rectangle((40, 1236, 40 + (W - 80) * gt / max(total, 1), 1239), fill=ac + (255,))
@@ -113,12 +114,12 @@ def render(story, part, out, fake=False, tmp="/tmp/thr_tmp"):
     """story: story dict; part 1..3 -> mp4 path"""
     tmp = Path(tmp) / f"{story['id']}_p{part}"
     tmp.mkdir(parents=True, exist_ok=True)
-    P = story["parts"][part - 1]
-    scenes_ = P["scenes"]
+    S.ensure_part(story, part)                                  # writes the script now if only the outline exists
+    scenes_ = S.scenes_for(story, part)
     seed = zlib.crc32(story["id"].encode()) % 100000
     durs, vwav, vname = voice.build([s["say"] for s in scenes_], tmp, fake)
     total = sum(durs)
-    music, sfxw = sound.compose(durs, [s["sfx"] for s in scenes_], total, seed + part * 11, "cliff" if part < 3 else "resolve", tmp)
+    music, sfxw = sound.compose(durs, [s["sfx"] for s in scenes_], total, seed + part * 11, "cliff" if part < story.get("total", 3) else "resolve", tmp)
     mix = tmp / "mix.wav"
     sound.mix(vwav, music, sfxw, mix)
     Path(out).parent.mkdir(parents=True, exist_ok=True)
