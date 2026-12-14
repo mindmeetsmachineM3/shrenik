@@ -84,7 +84,8 @@
     ],
     "comment_q": "Kya aapko lagta hai Aarav kisi ke jaal mein hai?",
     "n": 1,
-    "summary": "Recorder play karte hi use apni hi kaanpti hui aawaz sunai deti hai."
+    "summary": "Recorder play karte hi use apni hi kaanpti hui aawaz sunai deti hai.",
+    "posted": true
    },
    {
     "scenes": [
@@ -204,9 +205,11 @@
   "credit": "Original fiction inspired by a real documented phenomenon: Anterograde amnesia. Characters are imaginary.",
   "source_title": "Anterograde amnesia",
   "total": 3,
-  "next_part": 1
+  "next_part": 2
  },
  "how": "seed list: Anterograde amnesia",
  "count": 6,
- "done": []
+ "done": [
+  0
+ ]
 }
