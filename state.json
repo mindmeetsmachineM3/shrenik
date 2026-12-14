@@ -141,7 +141,8 @@
     ],
     "comment_q": "Kya Aarav hospital se bhaag payega?",
     "n": 2,
-    "summary": "Lekin samne wale mirror mein use apna hi chehra anjaan lagta hai."
+    "summary": "Lekin samne wale mirror mein use apna hi chehra anjaan lagta hai.",
+    "posted": true
    },
    {
     "scenes": [
@@ -205,11 +206,12 @@
   "credit": "Original fiction inspired by a real documented phenomenon: Anterograde amnesia. Characters are imaginary.",
   "source_title": "Anterograde amnesia",
   "total": 3,
-  "next_part": 2
+  "next_part": 3
  },
  "how": "seed list: Anterograde amnesia",
  "count": 6,
  "done": [
-  0
+  0,
+  1
  ]
 }
