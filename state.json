@@ -13,7 +13,7 @@
   "Anterograde amnesia",
   "20261212_anterogradeamnesia"
  ],
- "day": "2026-12-13",
+ "day": "2026-12-14",
  "story": {
   "title": "The Memory Loop",
   "tag": "ORIGINAL STORY · PSYCHOLOGY",
@@ -82,7 +82,9 @@
       "intensity": 0.8
      }
     ],
-    "comment_q": "Kya aapko lagta hai Aarav kisi ke jaal mein hai?"
+    "comment_q": "Kya aapko lagta hai Aarav kisi ke jaal mein hai?",
+    "n": 1,
+    "summary": "Recorder play karte hi use apni hi kaanpti hui aawaz sunai deti hai."
    },
    {
     "scenes": [
@@ -136,7 +138,9 @@
       "intensity": 0.9
      }
     ],
-    "comment_q": "Kya Aarav hospital se bhaag payega?"
+    "comment_q": "Kya Aarav hospital se bhaag payega?",
+    "n": 2,
+    "summary": "Lekin samne wale mirror mein use apna hi chehra anjaan lagta hai."
    },
    {
     "scenes": [
@@ -190,35 +194,19 @@
       "intensity": 0.4
      }
     ],
-    "comment_q": "Apni rai comment section mein zaroor batayein."
+    "comment_q": "Apni rai comment section mein zaroor batayein.",
+    "n": 3,
+    "summary": "Kya aap aise doctor par bharosa karenge ya nahi?"
    }
   ],
   "id": "20261212_anterogradeamnesia",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Anterograde amnesia. Characters are imaginary.",
-  "source_title": "Anterograde amnesia"
+  "source_title": "Anterograde amnesia",
+  "total": 3,
+  "next_part": 1
  },
- "slots": [
-  {
-   "part": 1,
-   "t": "12:06",
-   "done": false,
-   "missed": false
-  },
-  {
-   "part": 2,
-   "t": "18:18",
-   "done": false,
-   "missed": false
-  },
-  {
-   "part": 3,
-   "t": "20:58",
-   "done": false,
-   "missed": false
-  }
- ],
  "how": "seed list: Anterograde amnesia",
  "count": 6,
- "carried": 0
+ "done": []
 }
