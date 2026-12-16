@@ -324,7 +324,61 @@
    {
     "n": 6,
     "beat": "Back at his estate, the invisible entity asserts complete dominance over his thoughts. A whisper echoes in his mind, revealing its identity: the Horla, an evolved invisible predator that has come to enslave mankind.",
-    "cliff": "Can a creature with no physical body ever be defeated by human hands?"
+    "cliff": "Can a creature with no physical body ever be defeated by human hands?",
+    "scenes": [
+     {
+      "say": "Paris se lautne ke baad, mere dimag par mera koi control nahi raha.",
+      "text": "RETURN HOME",
+      "motif": "house",
+      "sfx": "creak",
+      "intensity": 0.5
+     },
+     {
+      "say": "Ek anjaan mansha mujhe har pal apna ghulam bana rahi thi.",
+      "text": "NO CONTROL",
+      "motif": "maze",
+      "sfx": "breath",
+      "intensity": 0.6
+     },
+     {
+      "say": "Raat ke andhere mein mere kaan ke paas ek thandi aawaaz goonji.",
+      "text": "THE WHISPER",
+      "motif": "window",
+      "sfx": "whisper",
+      "intensity": 0.7
+     },
+     {
+      "say": "Usne apna naam bataya... Horla. Ek aisi shakti jo insaan par raaj karne aayi hai.",
+      "text": "THE HORLA",
+      "motif": "mirror",
+      "sfx": "sting",
+      "intensity": 0.8
+     },
+     {
+      "say": "Yeh ek evolved predator hai, jo unseen hokar hum sabko enslave karna chahta hai.",
+      "text": "EVOLVED PREDATOR",
+      "motif": "static",
+      "sfx": "static",
+      "intensity": 0.9
+     },
+     {
+      "say": "Main apne hi ghar mein ek adrishya maalik ka laachar qaidi ban chuka hoon.",
+      "text": "ENSLAVED",
+      "motif": "door",
+      "sfx": "door",
+      "intensity": 0.9
+     },
+     {
+      "say": "Kya ek aisi cheez ko inssani haath kabhi hara sakte hain, jiska koi jism hi nahi?",
+      "text": "DEFEATED?",
+      "motif": "card",
+      "sfx": "none",
+      "intensity": 1.0
+     }
+    ],
+    "comment_q": "Kya aapko lagta hai Horla ko haraya ja sakta hai?",
+    "summary": "After returning home, the narrator's mind is dominated by an invisible entity named the Horla, an evolved predator seeking to enslave humanity.",
+    "posted": true
    },
    {
     "n": 7,
@@ -340,7 +394,7 @@
   "facts": "- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 6,
+  "next_part": 7,
   "id": "20261215_thehorla",
   "kind": "classic",
   "credit": "Retold and expanded in our own words from 'The Horla' by Guy de Maupassant (1887, public domain).",
@@ -350,6 +404,7 @@
  "count": 7,
  "done": [
   0,
-  1
+  1,
+  2
  ]
 }
