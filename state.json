@@ -15,7 +15,7 @@
   "The Horla",
   "20261215_thehorla"
  ],
- "day": "2026-12-15",
+ "day": "2026-12-16",
  "story": {
   "title": "The Invisible Shadow: Horla",
   "tag": "CLASSIC · MAUPASSANT · 1887",
@@ -206,12 +206,120 @@
    {
     "n": 4,
     "beat": "Walking through his garden, he watches a rose stem bend and snap as if plucked by unseen fingers, then float mid-air. Later, looking into his bedroom mirror, he sees no reflection—only a blank space.",
-    "cliff": "Why is his own mirror refusing to reflect his face in broad daylight?"
+    "cliff": "Why is his own mirror refusing to reflect his face in broad daylight?",
+    "scenes": [
+     {
+      "say": "Sealed bottles vanished mysteriously. Aaj subah main garden mein tahaal raha tha.",
+      "text": "GARDEN WALK",
+      "motif": "forest",
+      "sfx": "none",
+      "intensity": 0.3
+     },
+     {
+      "say": "Achanak, ek gulab ka phool apne aap jhuka aur toot gaya.",
+      "text": "UNSEEN FORCE",
+      "motif": "house",
+      "sfx": "whisper",
+      "intensity": 0.5
+     },
+     {
+      "say": "Woh phool hawa mein tairne laga, jaise invisible ungliyan use pakde ho.",
+      "text": "FLOATING ROSE",
+      "motif": "window",
+      "sfx": "whoosh",
+      "intensity": 0.7
+     },
+     {
+      "say": "Darr kar main turant apne bedroom ke aaine ke saamne khada hua.",
+      "text": "INSIDE THE HOUSE",
+      "motif": "stairs",
+      "sfx": "creak",
+      "intensity": 0.6
+     },
+     {
+      "say": "Lekin glass mein mera chehra nahi tha, bas ek khaali jagah thi.",
+      "text": "NO REFLECTION",
+      "motif": "mirror",
+      "sfx": "sting",
+      "intensity": 0.8
+     },
+     {
+      "say": "Mera apna aks aaine se poori tarah gayab ho chuka tha.",
+      "text": "BLANK SPACE",
+      "motif": "mirror",
+      "sfx": "static",
+      "intensity": 0.9
+     },
+     {
+      "say": "Din ke ujale mein mera aaina mera chehra dikhane se inkar kyu kar raha hai?",
+      "text": "WHY NO REFLECTION?",
+      "motif": "mirror",
+      "sfx": "breath",
+      "intensity": 0.95
+     }
+    ],
+    "comment_q": "Kya aapne kabhi aaine mein koi anokhi cheez dekhi hai?",
+    "summary": "The protagonist witnesses a rose float in mid-air and later discovers his reflection has completely vanished from his bedroom mirror.",
+    "posted": true
    },
    {
     "n": 5,
     "beat": "Fearing madness, he travels to Paris and attends a scientific gathering. There, a doctor demonstrates mesmerism, proving that an invisible human will can completely control another person's body without their conscious consent.",
-    "cliff": "Is his sudden desire to return home truly his own choice?"
+    "cliff": "Is his sudden desire to return home truly his own choice?",
+    "scenes": [
+     {
+      "say": "Mirror me mera aks gayab tha. Paagalpan ke darr se main Paris bhaag gaya.",
+      "text": "PARIS",
+      "motif": "tracks",
+      "sfx": "whoosh",
+      "intensity": 0.4
+     },
+     {
+      "say": "Wahan ek doctor ne mesmerism ka anokha demonstration shuru kiya.",
+      "text": "SCIENTIFIC SALON",
+      "motif": "door",
+      "sfx": "door",
+      "intensity": 0.5
+     },
+     {
+      "say": "Ek anjaan aurat par bina chuye, doctor ne hypnotism ka asar dikhaya.",
+      "text": "HYPNOSIS",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.6
+     },
+     {
+      "say": "Aurat ne bina sawal kiye wahi kiya jo uske dimaag me daala gaya.",
+      "text": "NO FREE WILL",
+      "motif": "maze",
+      "sfx": "whisper",
+      "intensity": 0.7
+     },
+     {
+      "say": "Ek invisible ichha kisi aur ke pure jism ko poori tarah control kar sakti hai.",
+      "text": "UNSEEN CONTROL",
+      "motif": "static",
+      "sfx": "sting",
+      "intensity": 0.8
+     },
+     {
+      "say": "Achanak mere mann me apne purane ghar lautne ki bechain talab jaagi.",
+      "text": "COMPULSION",
+      "motif": "corridor",
+      "sfx": "breath",
+      "intensity": 0.85
+     },
+     {
+      "say": "Lekin kya ghar lautne ka ye aakhiri faisla sach me mera apna tha?",
+      "text": "WHO DECIDES?",
+      "motif": "window",
+      "sfx": "sting",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Kya protagonist ka dimaag ab kisi aur ke kabze me hai?",
+    "summary": "Fearing insanity, the narrator flees to Paris, where a mesmerism demonstration proves that an invisible will can control a human mind, sparking dread about his sudden urge to return.",
+    "posted": true
    },
    {
     "n": 6,
@@ -232,7 +340,7 @@
   "facts": "- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 4,
+  "next_part": 6,
   "id": "20261215_thehorla",
   "kind": "classic",
   "credit": "Retold and expanded in our own words from 'The Horla' by Guy de Maupassant (1887, public domain).",
@@ -242,8 +350,6 @@
  "count": 7,
  "done": [
   0,
-  1,
-  2,
-  3
+  1
  ]
 }
