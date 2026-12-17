@@ -13,12 +13,80 @@
   "Anterograde amnesia",
   "20261212_anterogradeamnesia",
   "The Horla",
-  "20261215_thehorla"
+  "20261215_thehorla",
+  "Gaslighting and the 1938 play Gas Light",
+  "20261217_gaslightingandthe1"
  ],
  "day": "2026-12-17",
- "story": null,
- "how": "seed list: The Horla (8 parts)",
- "count": 7,
+ "story": {
+  "title": "Gaslight: Dimming Truth",
+  "tag": "ORIGINAL STORY · PSYCHOLOGY",
+  "hook": "Jab lights dim hon aur pati kahe ki yeh tumhara waham hai.",
+  "palette": "sick",
+  "hashtags": [
+   "#gaslightstory",
+   "#hinglishthriller",
+   "#psychologicalserial",
+   "#gaslightingplay",
+   "#reelsmystery",
+   "#suspensereels",
+   "#mindgamesstory",
+   "#darkhinglish"
+  ],
+  "characters": "Maya: A woman who suspects her reality is being manipulated. Rohan: Her charming husband with a secret agenda.",
+  "parts": [
+   {
+    "n": 1,
+    "beat": "Maya notices the living room lights dimming every night at precisely ten PM while hearing faint thuds upstairs. Her husband Rohan warmly tells her the lights never changed, insisting her stress is making her imagine things.",
+    "cliff": "Why does Rohan smile so calmly while the lights visibly flicker right behind his head?"
+   },
+   {
+    "n": 2,
+    "beat": "Maya finds her missing gold bracelet inside her locked bedside drawer, a place she searched twice yesterday. Rohan gently tells her that her memory lapses are getting worse and suggests she stay inside for her safety.",
+    "cliff": "Who unlocked her drawer during the night if the only key was under her pillow?"
+   },
+   {
+    "n": 3,
+    "beat": "Determined to test her sanity, Maya writes down exact daily events in a hidden diary. The next morning, the notebook contains rewritten pages in her own handwriting claiming she cannot trust her own mind.",
+    "cliff": "Did she write those terrifying words in her sleep, or is someone copying her script?"
+   },
+   {
+    "n": 4,
+    "beat": "Maya's sister Priya visits and notices Maya's extreme anxiety. Rohan pulls Priya aside, showing her fabricated prescription bottles to convince her that Maya has been suffering severe paranoid delusions for months.",
+    "cliff": "Will Priya believe her terrified sister or the charming husband presenting fake medical evidence?"
+   },
+   {
+    "n": 5,
+    "beat": "Maya hides a digital recorder in the living room before bed. When she plays the audio next morning, she hears Rohan moving furniture and practicing her handwriting in total silence while she sleeps.",
+    "cliff": "What is Rohan planning to forge next with Maya's perfectly replicated signature?"
+   },
+   {
+    "n": 6,
+    "beat": "Maya secretly follows the attic wiring and discovers Rohan has been searching for hidden bearer bonds in the house ceiling space. Every time he turns on an old attic generator, the main lights dim.",
+    "cliff": "Why is there a signed psychiatric commitment paper on Rohan's attic workbench?"
+   },
+   {
+    "n": 7,
+    "beat": "Rohan catches Maya in the attic and reveals his plan: once she is declared mentally unfit, he inherits the property and bonds. He locks her inside the room as doctors arrive downstairs.",
+    "cliff": "Can Maya convince the doctors she is sane when everyone thinks she has lost her mind?"
+   },
+   {
+    "n": 8,
+    "beat": "Maya uses her knowledge of the house wiring to trigger the main circuit breaker, exposing Rohan's hidden attic workshop to the doctors and police. The psychological trap shatters as the true facts come to light.",
+    "cliff": "As Rohan is led away in handcuffs, who turns the hallway light dial one last time?"
+   }
+  ],
+  "facts": "- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.",
+  "twist": "the ending as in the well-known source",
+  "total": 8,
+  "next_part": 1,
+  "id": "20261217_gaslightingandthe1",
+  "kind": "concept",
+  "credit": "Original fiction inspired by a real documented phenomenon: Gaslighting and the 1938 play Gas Light. Characters are imaginary.",
+  "source_title": "Gaslighting and the 1938 play Gas Light"
+ },
+ "how": "seed list: Gaslighting and the 1938 play Gas Light (8 parts)",
+ "count": 8,
  "done": [
   0,
   1
