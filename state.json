@@ -15,7 +15,7 @@
   "The Horla",
   "20261215_thehorla"
  ],
- "day": "2026-12-16",
+ "day": "2026-12-17",
  "story": {
   "title": "The Invisible Shadow: Horla",
   "tag": "CLASSIC · MAUPASSANT · 1887",
@@ -402,9 +402,5 @@
  },
  "how": "seed list: The Horla (8 parts)",
  "count": 7,
- "done": [
-  0,
-  1,
-  2
- ]
+ "done": []
 }
