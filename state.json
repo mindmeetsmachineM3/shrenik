@@ -383,7 +383,61 @@
    {
     "n": 7,
     "beat": "Driven to absolute desperation, the protagonist traps the invisible force inside his study, locks every iron door, and sets the entire mansion ablaze, watching the flames consume his home from the dark courtyard.",
-    "cliff": "Did the fiery inferno destroy the invisible entity, or just his home?"
+    "cliff": "Did the fiery inferno destroy the invisible entity, or just his home?",
+    "scenes": [
+     {
+      "say": "Horla mera malik ban chuka tha. Maine use study room me chupke se gher liya.",
+      "text": "TRAPPED INSIDE",
+      "motif": "door",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Jaise hi ahsaas hua wo andar hai, maine darwaza bahar se lock kar diya.",
+      "text": "LOCKED OUT",
+      "motif": "door",
+      "sfx": "door",
+      "intensity": 0.7
+     },
+     {
+      "say": "Bhaagte hue maine mansion ke har lohe ke darwaze ko tight lock kar diya.",
+      "text": "NO ESCAPE",
+      "motif": "corridor",
+      "sfx": "creak",
+      "intensity": 0.8
+     },
+     {
+      "say": "Mashaal uthai aur poore ghar ko aag ke hawale kar diya.",
+      "text": "SET ABLAZE",
+      "motif": "house",
+      "sfx": "whoosh",
+      "intensity": 0.9
+     },
+     {
+      "say": "Andhere courtyard me khade ho kar, maine sholay ko aasmaan chhoote dekha.",
+      "text": "INFERNO",
+      "motif": "house",
+      "sfx": "none",
+      "intensity": 0.9
+     },
+     {
+      "say": "Mera aashiyana raakh me badal raha tha, us adrishya saaye ke saath.",
+      "text": "CONSUMED",
+      "motif": "window",
+      "sfx": "sting",
+      "intensity": 0.95
+     },
+     {
+      "say": "Kya is aag ne us shaitaan ko maara, ya sirf mera ghar jala?",
+      "text": "DID IT DIE?",
+      "motif": "static",
+      "sfx": "breath",
+      "intensity": 1.0
+     }
+    ],
+    "comment_q": "Kya aag ek adrishya shaitaan ko khatam kar sakti hai?",
+    "summary": "Desperate to destroy the Horla, the protagonist locks the entity inside his study, seals the iron doors, and burns his mansion to the ground.",
+    "posted": true
    },
    {
     "n": 8,
@@ -394,7 +448,7 @@
   "facts": "- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Horla' (Guy de Maupassant, 1887); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 7,
+  "next_part": 8,
   "id": "20261215_thehorla",
   "kind": "classic",
   "credit": "Retold and expanded in our own words from 'The Horla' by Guy de Maupassant (1887, public domain).",
@@ -402,5 +456,7 @@
  },
  "how": "seed list: The Horla (8 parts)",
  "count": 7,
- "done": []
+ "done": [
+  0
+ ]
 }
