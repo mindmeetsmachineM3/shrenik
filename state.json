@@ -97,7 +97,61 @@
    {
     "n": 2,
     "beat": "Maya finds her missing gold bracelet inside her locked bedside drawer, a place she searched twice yesterday. Rohan gently tells her that her memory lapses are getting worse and suggests she stay inside for her safety.",
-    "cliff": "Who unlocked her drawer during the night if the only key was under her pillow?"
+    "cliff": "Who unlocked her drawer during the night if the only key was under her pillow?",
+    "scenes": [
+     {
+      "say": "Pichli raat lights dim hui thi. Subah Maya ko missing bracelet locked drawer me mila.",
+      "text": "PARANOIA BEGINS",
+      "motif": "file",
+      "sfx": "creak",
+      "intensity": 0.4
+     },
+     {
+      "say": "Yeh wahi jagah thi jahan usne kal do baar dhyan se dhoonda tha.",
+      "text": "LOCKED DRAWER",
+      "motif": "mirror",
+      "sfx": "tick",
+      "intensity": 0.5
+     },
+     {
+      "say": "Rohan ne pyaar se kaha ki uski memory ab zyada kharab ho rahi hai.",
+      "text": "MEMORY LAPSES",
+      "motif": "house",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Usne Maya ko safe rehne ke liye ab ghar ke andar rehne ko kaha.",
+      "text": "STAY INSIDE",
+      "motif": "door",
+      "sfx": "none",
+      "intensity": 0.6
+     },
+     {
+      "say": "Maya ko darr lagne laga ki kya woh sach me pagal ho rahi hai.",
+      "text": "DOUBTING SANITY",
+      "motif": "maze",
+      "sfx": "breath",
+      "intensity": 0.7
+     },
+     {
+      "say": "Lekin drawer ki iklauti chaabi toh poori raat Maya ke pillow ke neeche thi.",
+      "text": "THE ONLY KEY",
+      "motif": "stairs",
+      "sfx": "sting",
+      "intensity": 0.8
+     },
+     {
+      "say": "Toh raat ko woh locked drawer aakhir kisne khola tha?",
+      "text": "WHO UNLOCKED IT?",
+      "motif": "peephole",
+      "sfx": "knock",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Who do you think unlocked Maya's bedside drawer at night?",
+    "summary": "Maya finds her missing gold bracelet inside her locked drawer, which she searched yesterday. Rohan claims her memory is failing, but Maya kept the key under her pillow.",
+    "posted": true
    },
    {
     "n": 3,
@@ -133,7 +187,7 @@
   "facts": "- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 2,
+  "next_part": 3,
   "id": "20261217_gaslightingandthe1",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Gaslighting and the 1938 play Gas Light. Characters are imaginary.",
@@ -142,6 +196,7 @@
  "how": "seed list: Gaslighting and the 1938 play Gas Light (8 parts)",
  "count": 8,
  "done": [
-  0
+  0,
+  1
  ]
 }
