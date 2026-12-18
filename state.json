@@ -38,7 +38,61 @@
    {
     "n": 1,
     "beat": "Maya notices the living room lights dimming every night at precisely ten PM while hearing faint thuds upstairs. Her husband Rohan warmly tells her the lights never changed, insisting her stress is making her imagine things.",
-    "cliff": "Why does Rohan smile so calmly while the lights visibly flicker right behind his head?"
+    "cliff": "Why does Rohan smile so calmly while the lights visibly flicker right behind his head?",
+    "scenes": [
+     {
+      "say": "Kya aapki aankhein aapko dhokha de sakti hain, ya koi sach chupa raha hai?",
+      "text": "10:00 PM",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.3
+     },
+     {
+      "say": "Har raat theek das baje, Maya living room ki lights ko dheema hote dekhti hai.",
+      "text": "PRECISE TIME",
+      "motif": "house",
+      "sfx": "creak",
+      "intensity": 0.4
+     },
+     {
+      "say": "Usi waqt, upar se halki thud ki aawazein bhi aane lagti hain.",
+      "text": "UNEXPLAINED NOISE",
+      "motif": "stairs",
+      "sfx": "knock",
+      "intensity": 0.6
+     },
+     {
+      "say": "Jab Maya apne pati Rohan se puchti hai, toh wo pyaar se muskurata hai.",
+      "text": "PSYCHOLOGICAL TRAP",
+      "motif": "door",
+      "sfx": "whisper",
+      "intensity": 0.5
+     },
+     {
+      "say": "Rohan kehta hai ki lights kabhi dheemi nahi hui, bas tumhara stress hai.",
+      "text": "IT IS STRESS",
+      "motif": "mirror",
+      "sfx": "breath",
+      "intensity": 0.7
+     },
+     {
+      "say": "Wo Maya ko yakeen dilaata hai ki wo ajeeb cheezein imagine kar rahi hai.",
+      "text": "DIMMING TRUTH",
+      "motif": "static",
+      "sfx": "sting",
+      "intensity": 0.8
+     },
+     {
+      "say": "Lekin jab lights piche flicker karti hain, tab bhi Rohan itna calm kyu muskurata hai?",
+      "text": "VISIBLE FLICKER",
+      "motif": "window",
+      "sfx": "static",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Kya aapko lagta hai Rohan Maya se kuch chupa raha hai?",
+    "summary": "Maya notices lights dimming and mysterious thuds upstairs every night, but Rohan insists her stress is making her imagine things.",
+    "posted": true
    },
    {
     "n": 2,
@@ -79,7 +133,7 @@
   "facts": "- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 1,
+  "next_part": 2,
   "id": "20261217_gaslightingandthe1",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Gaslighting and the 1938 play Gas Light. Characters are imaginary.",
@@ -87,5 +141,7 @@
  },
  "how": "seed list: Gaslighting and the 1938 play Gas Light (8 parts)",
  "count": 8,
- "done": []
+ "done": [
+  0
+ ]
 }
