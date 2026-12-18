@@ -215,7 +215,54 @@
    {
     "n": 4,
     "beat": "Maya's sister Priya visits and notices Maya's extreme anxiety. Rohan pulls Priya aside, showing her fabricated prescription bottles to convince her that Maya has been suffering severe paranoid delusions for months.",
-    "cliff": "Will Priya believe her terrified sister or the charming husband presenting fake medical evidence?"
+    "cliff": "Will Priya believe her terrified sister or the charming husband presenting fake medical evidence?",
+    "scenes": [
+     {
+      "say": "Diary ke panna badal chuke the. Aaj Maya ki behen Priya milne aayi.",
+      "text": "VISITOR ARRIVES",
+      "motif": "door",
+      "sfx": "knock",
+      "intensity": 0.4
+     },
+     {
+      "say": "Maya ki kapkapati aawaaz aur darr dekhkar Priya hairan ho gayi.",
+      "text": "EXTREME ANXIETY",
+      "motif": "mirror",
+      "sfx": "whisper",
+      "intensity": 0.5
+     },
+     {
+      "say": "Rohan ne muskuraate hue Priya ko chupke se doosre kamre mein bulaya.",
+      "text": "CHARMING HUSBAND",
+      "motif": "corridor",
+      "sfx": "breath",
+      "intensity": 0.6
+     },
+     {
+      "say": "Usne Priya ke samne Maya ke naam ki naakli dawaiyan rakh deen.",
+      "text": "FAKE MEDICINE",
+      "motif": "file",
+      "sfx": "hit",
+      "intensity": 0.7
+     },
+     {
+      "say": "Rohan ne kaha ki Maya mahino se severe mental illness se jhujh rahi hai.",
+      "text": "FABRICATED LIES",
+      "motif": "house",
+      "sfx": "tick",
+      "intensity": 0.8
+     },
+     {
+      "say": "Kya Priya apni bahen ka darr samjhegi ya Rohan ke jhooth par bharosa karegi?",
+      "text": "WHO TO TRUST?",
+      "motif": "maze",
+      "sfx": "sting",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Will Priya believe her sister Maya or Rohan's fake medical evidence?",
+    "summary": "Priya visits and notices Maya's anxiety. Rohan secretly shows Priya fake prescription bottles, accusing Maya of having severe paranoid delusions for months.",
+    "posted": true
    },
    {
     "n": 5,
@@ -241,7 +288,7 @@
   "facts": "- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 4,
+  "next_part": 5,
   "id": "20261217_gaslightingandthe1",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Gaslighting and the 1938 play Gas Light. Characters are imaginary.",
@@ -252,6 +299,7 @@
  "done": [
   0,
   1,
-  2
+  2,
+  3
  ]
 }
