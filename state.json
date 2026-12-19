@@ -17,7 +17,7 @@
   "Gaslighting and the 1938 play Gas Light",
   "20261217_gaslightingandthe1"
  ],
- "day": "2026-12-18",
+ "day": "2026-12-19",
  "story": {
   "title": "Gaslight: Dimming Truth",
   "tag": "ORIGINAL STORY · PSYCHOLOGY",
@@ -267,7 +267,61 @@
    {
     "n": 5,
     "beat": "Maya hides a digital recorder in the living room before bed. When she plays the audio next morning, she hears Rohan moving furniture and practicing her handwriting in total silence while she sleeps.",
-    "cliff": "What is Rohan planning to forge next with Maya's perfectly replicated signature?"
+    "cliff": "What is Rohan planning to forge next with Maya's perfectly replicated signature?",
+    "scenes": [
+     {
+      "say": "Rohan ne Priya ko jhooth bola, par Maya ne ek recorder chhipa diya.",
+      "text": "HIDDEN RECORDER",
+      "motif": "house",
+      "sfx": "whisper",
+      "intensity": 0.5
+     },
+     {
+      "say": "Raat ko jab poora ghar so gaya, recorder ne chupchap sabkuch record kiya.",
+      "text": "3:00 AM",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.6
+     },
+     {
+      "say": "Subah Maya ne audio play kiya, aur jo suna usse uski rooh kaamp gayi.",
+      "text": "AUDIO PROOF",
+      "motif": "phone",
+      "sfx": "static",
+      "intensity": 0.7
+     },
+     {
+      "say": "Audio me furniture ki aahat thi, aur Rohan ka kagaz par pen chalana.",
+      "text": "SECRET AUDIO",
+      "motif": "file",
+      "sfx": "creak",
+      "intensity": 0.8
+     },
+     {
+      "say": "Rohan ghanto tak Maya ki handwriting practice kar raha tha, bilkul chupchap.",
+      "text": "FORGED HANDWRITING",
+      "motif": "mirror",
+      "sfx": "breath",
+      "intensity": 0.9
+     },
+     {
+      "say": "Usne Maya ki diary ke pages badle the, uski exact signature copy karke.",
+      "text": "THE FORGERY",
+      "motif": "door",
+      "sfx": "sting",
+      "intensity": 0.9
+     },
+     {
+      "say": "Rohan ab Maya ki perfectly replicated signature se kya forge karne wala hai?",
+      "text": "WHAT NEXT?",
+      "motif": "card",
+      "sfx": "hit",
+      "intensity": 1.0
+     }
+    ],
+    "comment_q": "What document do you think Rohan will forge next?",
+    "summary": "Maya hides a digital recorder overnight and catches Rohan moving furniture and practicing her handwriting in total silence while she sleeps.",
+    "posted": true
    },
    {
     "n": 6,
@@ -288,7 +342,7 @@
   "facts": "- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 5,
+  "next_part": 6,
   "id": "20261217_gaslightingandthe1",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Gaslighting and the 1938 play Gas Light. Characters are imaginary.",
@@ -297,9 +351,6 @@
  "how": "seed list: Gaslighting and the 1938 play Gas Light (8 parts)",
  "count": 8,
  "done": [
-  0,
-  1,
-  2,
-  3
+  0
  ]
 }
