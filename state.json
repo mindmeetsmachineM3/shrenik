@@ -326,12 +326,113 @@
    {
     "n": 6,
     "beat": "Maya secretly follows the attic wiring and discovers Rohan has been searching for hidden bearer bonds in the house ceiling space. Every time he turns on an old attic generator, the main lights dim.",
-    "cliff": "Why is there a signed psychiatric commitment paper on Rohan's attic workbench?"
+    "cliff": "Why is there a signed psychiatric commitment paper on Rohan's attic workbench?",
+    "scenes": [
+     {
+      "say": "Audio clip ne Rohan ki chalaki pakad li, ab Maya ne hidden attic wiring trace ki.",
+      "text": "THE WIRING",
+      "motif": "stairs",
+      "sfx": "creak",
+      "intensity": 0.5
+     },
+     {
+      "say": "Subah stealthily wo chhat ke dusty generator tak pahunchne ki koshish karne lagi.",
+      "text": "THE ATTIC",
+      "motif": "house",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Pata chala ki jab bhi attic generator chalta tha, living room ki lights dim hoti thi.",
+      "text": "REAL DIMMING",
+      "motif": "static",
+      "sfx": "sting",
+      "intensity": 0.7
+     },
+     {
+      "say": "Rohan ceiling space ke andar chhupe hue bearer bonds search kar raha tha.",
+      "text": "BEARER BONDS",
+      "motif": "maze",
+      "sfx": "none",
+      "intensity": 0.7
+     },
+     {
+      "say": "Red-handed proof mil gaya ki sari dimming aur thuds bilkul real the.",
+      "text": "TRUTH EXPOSED",
+      "motif": "corridor",
+      "sfx": "breath",
+      "intensity": 0.8
+     },
+     {
+      "say": "Tabhi Maya ko workbench par ek signed psychiatric commitment paper dikha.",
+      "text": "SECRET PAPERS",
+      "motif": "file",
+      "sfx": "stamp",
+      "intensity": 0.9
+     },
+     {
+      "say": "Rohan ne Maya ko mentally unfit declare karne wale papers pehle se kyu sign karwaye?",
+      "text": "THE TRAP",
+      "motif": "door",
+      "sfx": "knock",
+      "intensity": 1.0
+     }
+    ],
+    "comment_q": "Why do you think Rohan has signed psychiatric papers ready?",
+    "summary": "Maya traces the house wiring to the attic, discovering Rohan's generator dims the lights while he searches for bearer bonds, and finds signed commitment papers.",
+    "posted": true
    },
    {
     "n": 7,
     "beat": "Rohan catches Maya in the attic and reveals his plan: once she is declared mentally unfit, he inherits the property and bonds. He locks her inside the room as doctors arrive downstairs.",
-    "cliff": "Can Maya convince the doctors she is sane when everyone thinks she has lost her mind?"
+    "cliff": "Can Maya convince the doctors she is sane when everyone thinks she has lost her mind?",
+    "scenes": [
+     {
+      "say": "Attic mein wiring trace karte hi, piche se Rohan ka saaya aakar khada ho gaya.",
+      "text": "TRAPPED IN ATTIC",
+      "motif": "stairs",
+      "sfx": "creak",
+      "intensity": 0.6
+     },
+     {
+      "say": "Rohan ne muskura kar kaha ki mentally unfit prove hote hi, sab uska hoga.",
+      "text": "THE REVELATION",
+      "motif": "mirror",
+      "sfx": "whisper",
+      "intensity": 0.7
+     },
+     {
+      "say": "Hidden bonds aur ye house, Maya ke paagalpan ke badle use milne wale the.",
+      "text": "PROPERTY AND BONDS",
+      "motif": "file",
+      "sfx": "tick",
+      "intensity": 0.8
+     },
+     {
+      "say": "Rohan ne use wahi room mein lock kiya aur doctors ko lene niche gaya.",
+      "text": "LOCKED INSIDE",
+      "motif": "door",
+      "sfx": "door",
+      "intensity": 0.9
+     },
+     {
+      "say": "Bahar gadi ki lights chamki, matlab medical team Maya ko lene aa chuki thi.",
+      "text": "DOCTORS ARRIVE",
+      "motif": "window",
+      "sfx": "breath",
+      "intensity": 0.9
+     },
+     {
+      "say": "Jab sab use mentally ill samajhte hain, kya Maya unhe sacchai bata payegi?",
+      "text": "CAN SHE PROVE IT?",
+      "motif": "maze",
+      "sfx": "sting",
+      "intensity": 1.0
+     }
+    ],
+    "comment_q": "Kya Maya doctors ko apni sanity ka proof de payegi?",
+    "summary": "Rohan traps Maya in the attic, revealing his scheme to claim her inheritance. As doctors arrive downstairs, Maya is locked away, desperate to prove her sanity.",
+    "posted": true
    },
    {
     "n": 8,
@@ -342,7 +443,7 @@
   "facts": "- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Gaslighting and the 1938 play Gas Light' (psychology, 1938); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 6,
+  "next_part": 8,
   "id": "20261217_gaslightingandthe1",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Gaslighting and the 1938 play Gas Light. Characters are imaginary.",
@@ -350,5 +451,8 @@
  },
  "how": "seed list: Gaslighting and the 1938 play Gas Light (8 parts)",
  "count": 8,
- "done": []
+ "done": [
+  0,
+  1
+ ]
 }
