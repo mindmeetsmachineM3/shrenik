@@ -15,12 +15,80 @@
   "The Horla",
   "20261215_thehorla",
   "Gaslighting and the 1938 play Gas Light",
-  "20261217_gaslightingandthe1"
+  "20261217_gaslightingandthe1",
+  "Fregoli delusion",
+  "20261220_fregolidelusion"
  ],
  "day": "2026-12-20",
- "story": null,
- "how": "seed list: Gaslighting and the 1938 play Gas Light (8 parts)",
- "count": 8,
+ "story": {
+  "title": "Ek Chehra, Hazaari Naqab",
+  "tag": "ORIGINAL STORY · PSYCHOLOGY",
+  "hook": "Kya aapke aas-paas ke sabhi log darasal ek hi insaan hain?",
+  "palette": "violet",
+  "hashtags": [
+   "#fregolidelusion",
+   "#psychologicalthriller",
+   "#hinglishstory",
+   "#creepypastahindi",
+   "#darkpsychology",
+   "#thrillerreels",
+   "#mentalhealthmystery",
+   "#mindgames"
+  ],
+  "characters": "Rohan: A young designer who suspects everyone around him is one person in disguise. Kabir: Rohan's former friend who seems to inhabit every stranger's body.",
+  "parts": [
+   {
+    "n": 1,
+    "beat": "Rohan notices a barista at his daily coffee shop tapping his fingers in an unusual rhythm, a specific habit belonging strictly to his estranged college roommate Kabir.",
+    "cliff": "Why does a completely random stranger share Kabir's most unique physical obsession?"
+   },
+   {
+    "n": 2,
+    "beat": "Later that evening, a cab driver with a vastly different face and build whispers a secret phrase that only Kabir knew from their shared past.",
+    "cliff": "Is Kabir paying strangers to mess with Rohan, or is something far stranger happening?"
+   },
+   {
+    "n": 3,
+    "beat": "Rohan confronts his elderly landlady in the hallway, but her posture, voice inflection, and sentence structure match Kabir's exact mannerisms perfectly despite her appearance.",
+    "cliff": "How can an elderly woman speak with the exact voice and cadence of a young man?"
+   },
+   {
+    "n": 4,
+    "beat": "Terrified, Rohan searches online medical archives and discovers the 1927 psychiatric case study of Fregoli delusion, where patients believe one person disguises themselves as many.",
+    "cliff": "Is Rohan suffering from a famous delusional syndrome, or is he being genuinely hunted?"
+   },
+   {
+    "n": 5,
+    "beat": "Rohan locks himself inside his apartment for safety, yet receives a live phone call from Kabir while watching his hallway security camera footage outside.",
+    "cliff": "Who is standing outside his door if Kabir is simultaneously on the phone?"
+   },
+   {
+    "n": 6,
+    "beat": "Rohan steps outside to test the hallway security guard by asking a fake memory trick that only the true Kabir would know the answer to.",
+    "cliff": "Will the guard expose himself by answering a question no stranger could possibly answer?"
+   },
+   {
+    "n": 7,
+    "beat": "The guard answers correctly instantly, prompting Rohan to flee into the street, only to find every passing commuter turning toward him with the same knowing grin.",
+    "cliff": "Can Rohan escape when every face in the crowded city belongs to the same pursuer?"
+   },
+   {
+    "n": 8,
+    "beat": "Admitted to a psychiatric clinic for Fregoli delusion, Rohan looks around the ward only to realize every doctor, nurse, and patient wears Kabir's soul behind their eyes.",
+    "cliff": "Will Rohan ever be able to trust his eyes again in a world of endless disguises?"
+   }
+  ],
+  "facts": "- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.",
+  "twist": "the ending as in the well-known source",
+  "total": 8,
+  "next_part": 1,
+  "id": "20261220_fregolidelusion",
+  "kind": "concept",
+  "credit": "Original fiction inspired by a real documented phenomenon: Fregoli delusion. Characters are imaginary.",
+  "source_title": "Fregoli delusion"
+ },
+ "how": "seed list: Fregoli delusion (8 parts)",
+ "count": 9,
  "done": [
   0,
   1,
