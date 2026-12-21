@@ -19,7 +19,7 @@
   "Fregoli delusion",
   "20261220_fregolidelusion"
  ],
- "day": "2026-12-20",
+ "day": "2026-12-21",
  "story": {
   "title": "Ek Chehra, Hazaari Naqab",
   "tag": "ORIGINAL STORY · PSYCHOLOGY",
@@ -40,7 +40,54 @@
    {
     "n": 1,
     "beat": "Rohan notices a barista at his daily coffee shop tapping his fingers in an unusual rhythm, a specific habit belonging strictly to his estranged college roommate Kabir.",
-    "cliff": "Why does a completely random stranger share Kabir's most unique physical obsession?"
+    "cliff": "Why does a completely random stranger share Kabir's most unique physical obsession?",
+    "scenes": [
+     {
+      "say": "Kya aapne kabhi kisi ajnabi mein apne purane dost ki aahat dekhi hai?",
+      "text": "EK CHEHRA",
+      "motif": "mirror",
+      "sfx": "whisper",
+      "intensity": 0.3
+     },
+     {
+      "say": "Rohan har subah ki tarah aaj bhi apne cafe mein coffee lene gaya tha.",
+      "text": "DAILY ROUTINE",
+      "motif": "street",
+      "sfx": "none",
+      "intensity": 0.2
+     },
+     {
+      "say": "Lekin counter par khade naye barista ne uska dhyan turant apni taraf kheench liya.",
+      "text": "COFFEE SHOP",
+      "motif": "window",
+      "sfx": "ping",
+      "intensity": 0.4
+     },
+     {
+      "say": "Woh barista counter par ungliyon se ek ajeeb rhythm tap kar raha tha.",
+      "text": "STRANGE RHYTHM",
+      "motif": "static",
+      "sfx": "tick",
+      "intensity": 0.6
+     },
+     {
+      "say": "Yeh wahi khas rhythm tha jo Rohan ka purana roommate Kabir humesha bajata tha.",
+      "text": "KABIR'S HABIT",
+      "motif": "clock",
+      "sfx": "sting",
+      "intensity": 0.8
+     },
+     {
+      "say": "Kabir toh saalon pehle gaayab ho chuka tha, phir yeh stranger waisa kyun kar raha hai?",
+      "text": "WHO IS HE?",
+      "motif": "door",
+      "sfx": "breath",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Kya aapne kabhi kisi stranger mein kisi dost ki jhalak dekhi hai?",
+    "summary": "Rohan notices a coffee shop barista tapping a unique rhythm that belonged exclusively to his vanished college roommate Kabir.",
+    "posted": true
    },
    {
     "n": 2,
@@ -81,7 +128,7 @@
   "facts": "- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 1,
+  "next_part": 2,
   "id": "20261220_fregolidelusion",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Fregoli delusion. Characters are imaginary.",
@@ -90,8 +137,6 @@
  "how": "seed list: Fregoli delusion (8 parts)",
  "count": 9,
  "done": [
-  0,
-  1,
-  2
+  0
  ]
 }
