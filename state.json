@@ -255,7 +255,54 @@
    {
     "n": 5,
     "beat": "Rohan locks himself inside his apartment for safety, yet receives a live phone call from Kabir while watching his hallway security camera footage outside.",
-    "cliff": "Who is standing outside his door if Kabir is simultaneously on the phone?"
+    "cliff": "Who is standing outside his door if Kabir is simultaneously on the phone?",
+    "scenes": [
+     {
+      "say": "Fregoli delusion ke baare mein padhkar, Rohan ne apna darwaza andar se lock kar liya.",
+      "text": "LOCKED INSIDE",
+      "motif": "door",
+      "sfx": "door",
+      "intensity": 0.5
+     },
+     {
+      "say": "Usne socha ki is safe ghar mein Kabir use kabhi nahi dhoond payega.",
+      "text": "SAFE SPACE?",
+      "motif": "house",
+      "sfx": "breath",
+      "intensity": 0.6
+     },
+     {
+      "say": "Lekin security camera screen par hallway mein ek stranger aakar khada ho gaya.",
+      "text": "SECURITY FEED",
+      "motif": "static",
+      "sfx": "static",
+      "intensity": 0.7
+     },
+     {
+      "say": "Tabhi Rohan ke phone par Kabir ki live call aane lagi.",
+      "text": "INCOMING CALL",
+      "motif": "phone",
+      "sfx": "ping",
+      "intensity": 0.8
+     },
+     {
+      "say": "Kabir ne phone par kaha, 'Darwaza kholo Rohan, main bahar khada hoon.'",
+      "text": "OPEN THE DOOR",
+      "motif": "peephole",
+      "sfx": "whisper",
+      "intensity": 0.9
+     },
+     {
+      "say": "Camera screen par woh stranger phone kaan se lagaye Rohan ko dekh raha tha.",
+      "text": "WHO IS OUTSIDE?",
+      "motif": "corridor",
+      "sfx": "sting",
+      "intensity": 1.0
+     }
+    ],
+    "comment_q": "What would you do if a stranger called with your friend's voice?",
+    "summary": "Rohan locks himself inside his apartment, but gets a call from Kabir while watching a stranger on his hallway security camera holding a phone to his ear.",
+    "posted": true
    },
    {
     "n": 6,
@@ -276,7 +323,7 @@
   "facts": "- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 5,
+  "next_part": 6,
   "id": "20261220_fregolidelusion",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Fregoli delusion. Characters are imaginary.",
@@ -287,6 +334,7 @@
  "done": [
   0,
   1,
-  2
+  2,
+  3
  ]
 }
