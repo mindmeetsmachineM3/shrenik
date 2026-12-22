@@ -92,12 +92,106 @@
    {
     "n": 2,
     "beat": "Later that evening, a cab driver with a vastly different face and build whispers a secret phrase that only Kabir knew from their shared past.",
-    "cliff": "Is Kabir paying strangers to mess with Rohan, or is something far stranger happening?"
+    "cliff": "Is Kabir paying strangers to mess with Rohan, or is something far stranger happening?",
+    "scenes": [
+     {
+      "say": "Barista ki rhythm Kabir jaisi thi. Shaam ko Rohan ek cab mein baitha.",
+      "text": "8:45 PM",
+      "motif": "street",
+      "sfx": "rain",
+      "intensity": 0.3
+     },
+     {
+      "say": "Driver ka chehra aur shareer Kabir se bilkul alag tha.",
+      "text": "DIFFERENT FACE",
+      "motif": "mirror",
+      "sfx": "static",
+      "intensity": 0.4
+     },
+     {
+      "say": "Rohan shaant tha, jab tak driver ne rear-view mirror mein nahi dekha.",
+      "text": "EYES ON MIRROR",
+      "motif": "window",
+      "sfx": "breath",
+      "intensity": 0.6
+     },
+     {
+      "say": "Driver ne dheere se wahi secret phrase bola jo sirf Kabir jaanta tha.",
+      "text": "SECRET PHRASE",
+      "motif": "tracks",
+      "sfx": "whisper",
+      "intensity": 0.8
+     },
+     {
+      "say": "Rohan ka dil dhadakne laga, chehra anjaan par shabd bilkul Kabir ke the.",
+      "text": "CHILLING WORD",
+      "motif": "door",
+      "sfx": "sting",
+      "intensity": 0.9
+     },
+     {
+      "say": "Kya Kabir logon ko paise de raha hai, ya kuch aur hi chal raha hai?",
+      "text": "PARANOIA SETS IN",
+      "motif": "static",
+      "sfx": "whoosh",
+      "intensity": 1.0
+     }
+    ],
+    "comment_q": "Kya aapko lagta hai Kabir yeh sab jaan-bhoojhkar kar raha hai?",
+    "summary": "Rohan takes a cab home, but the driver whispers a secret phrase only Kabir knew, deepening Rohan's terrifying confusion.",
+    "posted": true
    },
    {
     "n": 3,
     "beat": "Rohan confronts his elderly landlady in the hallway, but her posture, voice inflection, and sentence structure match Kabir's exact mannerisms perfectly despite her appearance.",
-    "cliff": "How can an elderly woman speak with the exact voice and cadence of a young man?"
+    "cliff": "How can an elderly woman speak with the exact voice and cadence of a young man?",
+    "scenes": [
+     {
+      "say": "Cab driver ki secret baat ke baad, Rohan corridor mein apni elderly landlady se takraaya.",
+      "text": "THE LANDLADY",
+      "motif": "corridor",
+      "sfx": "creak",
+      "intensity": 0.4
+     },
+     {
+      "say": "Landlady ki khade hone ki posture bilkul Kabir ki purani aadat jaisi dikhne lagi.",
+      "text": "SAME POSTURE",
+      "motif": "stairs",
+      "sfx": "whisper",
+      "intensity": 0.5
+     },
+     {
+      "say": "Uska bolne ka tariqa aur sentence structure bhi exactly Kabir jaisa hi lag raha tha.",
+      "text": "KABIR'S VOICE",
+      "motif": "door",
+      "sfx": "breath",
+      "intensity": 0.6
+     },
+     {
+      "say": "Rohan ne ghabra kar pucha, lekin us buzoorg aurat ne bas muskura kar jawab diya.",
+      "text": "STRANGE SMILE",
+      "motif": "mirror",
+      "sfx": "sting",
+      "intensity": 0.7
+     },
+     {
+      "say": "Har ek shabdh mein Kabir ki wahi tone aur rhythm saaf sunai de rahi thi.",
+      "text": "NO MISTAKE",
+      "motif": "peephole",
+      "sfx": "tick",
+      "intensity": 0.8
+     },
+     {
+      "say": "Ek elderly woman aakhir ek jawan ladke ki tone mein kaise baat kar sakti hai?",
+      "text": "IMPOSSIBLE VOICE",
+      "motif": "static",
+      "sfx": "static",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Kya aapne kabhi kisi me kisi aur ki aawaz mehsus ki hai?",
+    "summary": "Rohan confronts his elderly landlady, only to find her posture and speech cadence matching his estranged friend Kabir perfectly.",
+    "posted": true
    },
    {
     "n": 4,
@@ -128,7 +222,7 @@
   "facts": "- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 2,
+  "next_part": 4,
   "id": "20261220_fregolidelusion",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Fregoli delusion. Characters are imaginary.",
@@ -136,5 +230,8 @@
  },
  "how": "seed list: Fregoli delusion (8 parts)",
  "count": 9,
- "done": []
+ "done": [
+  0,
+  1
+ ]
 }
