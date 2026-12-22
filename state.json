@@ -196,7 +196,61 @@
    {
     "n": 4,
     "beat": "Terrified, Rohan searches online medical archives and discovers the 1927 psychiatric case study of Fregoli delusion, where patients believe one person disguises themselves as many.",
-    "cliff": "Is Rohan suffering from a famous delusional syndrome, or is he being genuinely hunted?"
+    "cliff": "Is Rohan suffering from a famous delusional syndrome, or is he being genuinely hunted?",
+    "scenes": [
+     {
+      "say": "Landlady me Kabir ko dekhkar, Rohan ne dar ke mare apna laptop khola.",
+      "text": "PARANOIA SETS IN",
+      "motif": "static",
+      "sfx": "static",
+      "intensity": 0.4
+     },
+     {
+      "say": "Vo internet par ajeeb psychological symptoms search karne laga.",
+      "text": "SEARCHING ONLINE",
+      "motif": "phone",
+      "sfx": "tick",
+      "intensity": 0.5
+     },
+     {
+      "say": "Usse 1927 ki ek mashhoor psychiatric case study mili.",
+      "text": "1927 CASE STUDY",
+      "motif": "file",
+      "sfx": "ping",
+      "intensity": 0.6
+     },
+     {
+      "say": "Iss illness ko Fregoli delusion kehte hain.",
+      "text": "FREGOLI DELUSION",
+      "motif": "file",
+      "sfx": "none",
+      "intensity": 0.7
+     },
+     {
+      "say": "Isme patient ko lagta hai ek hi insaan alag roop badal raha hai.",
+      "text": "ONE IN DISGUISE",
+      "motif": "mirror",
+      "sfx": "whisper",
+      "intensity": 0.8
+     },
+     {
+      "say": "Kya Rohan kisi severe mental illness ka shikaar ho raha hai?",
+      "text": "ILLNESS OR REALITY?",
+      "motif": "maze",
+      "sfx": "breath",
+      "intensity": 0.9
+     },
+     {
+      "say": "Ya sach me Kabir alag chehron ke peeche use hunt kar raha hai?",
+      "text": "BEING HUNTED?",
+      "motif": "door",
+      "sfx": "sting",
+      "intensity": 1.0
+     }
+    ],
+    "comment_q": "Kya Rohan ko Fregoli delusion hai ya ye sach hai?",
+    "summary": "Rohan searches medical archives online and discovers the 1927 Fregoli delusion case study, realizing his symptoms match, leaving him questioning his sanity.",
+    "posted": true
    },
    {
     "n": 5,
@@ -222,7 +276,7 @@
   "facts": "- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 4,
+  "next_part": 5,
   "id": "20261220_fregolidelusion",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Fregoli delusion. Characters are imaginary.",
@@ -232,6 +286,7 @@
  "count": 9,
  "done": [
   0,
-  1
+  1,
+  2
  ]
 }
