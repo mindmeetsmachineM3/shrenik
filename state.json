@@ -366,7 +366,61 @@
    {
     "n": 7,
     "beat": "The guard answers correctly instantly, prompting Rohan to flee into the street, only to find every passing commuter turning toward him with the same knowing grin.",
-    "cliff": "Can Rohan escape when every face in the crowded city belongs to the same pursuer?"
+    "cliff": "Can Rohan escape when every face in the crowded city belongs to the same pursuer?",
+    "scenes": [
+     {
+      "say": "Guard se secret memory puchi thi, aur usne bina jhijhak ke sahi answer diya.",
+      "text": "THE ANSWER",
+      "motif": "corridor",
+      "sfx": "sting",
+      "intensity": 0.7
+     },
+     {
+      "say": "Rohan darr ke maare building se bahar sadak ki taraf bhagaa.",
+      "text": "RUNNING AWAY",
+      "motif": "stairs",
+      "sfx": "breath",
+      "intensity": 0.8
+     },
+     {
+      "say": "Sadak par har taraf logo ki bheed aaja rahi thi.",
+      "text": "THE CROWD",
+      "motif": "street",
+      "sfx": "whoosh",
+      "intensity": 0.7
+     },
+     {
+      "say": "Lekin jaise hi Rohan chala, saare commuters uski taraf mudne lage.",
+      "text": "THEY TURN",
+      "motif": "street",
+      "sfx": "sting",
+      "intensity": 0.9
+     },
+     {
+      "say": "Har ajnabi ke chehre par wahi jaani-pehchani chalak muskaan thi.",
+      "text": "SAME SMILE",
+      "motif": "street",
+      "sfx": "whisper",
+      "intensity": 0.95
+     },
+     {
+      "say": "Fregoli delusion ab pure shehar ko ek hi insan bana chuka tha.",
+      "text": "ONE PERSON",
+      "motif": "maze",
+      "sfx": "tick",
+      "intensity": 0.95
+     },
+     {
+      "say": "Kya Rohan iss bheed se bhag payega jab har chehra Kabir ka hai?",
+      "text": "NO ESCAPE?",
+      "motif": "card",
+      "sfx": "sting",
+      "intensity": 1.0
+     }
+    ],
+    "comment_q": "Agar sadak par sab aapko dekhkar muskuraayein, toh aap kya karenge?",
+    "summary": "The guard answers Rohan's secret test correctly. Rohan panics and runs into the street, only to find every commuter staring at him with Kabir's knowing grin.",
+    "posted": true
    },
    {
     "n": 8,
@@ -377,7 +431,7 @@
   "facts": "- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 7,
+  "next_part": 8,
   "id": "20261220_fregolidelusion",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Fregoli delusion. Characters are imaginary.",
@@ -386,6 +440,7 @@
  "how": "seed list: Fregoli delusion (8 parts)",
  "count": 9,
  "done": [
-  0
+  0,
+  1
  ]
 }
