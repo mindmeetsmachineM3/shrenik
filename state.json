@@ -307,7 +307,61 @@
    {
     "n": 6,
     "beat": "Rohan steps outside to test the hallway security guard by asking a fake memory trick that only the true Kabir would know the answer to.",
-    "cliff": "Will the guard expose himself by answering a question no stranger could possibly answer?"
+    "cliff": "Will the guard expose himself by answering a question no stranger could possibly answer?",
+    "scenes": [
+     {
+      "say": "Phone par Kabir tha, camera par ajnabi. Rohan ne darwaza dheere se khola.",
+      "text": "KHEL SHURU",
+      "motif": "door",
+      "sfx": "creak",
+      "intensity": 0.5
+     },
+     {
+      "say": "Corridor me security guard khada tha, phone pocket me chupate hue.",
+      "text": "GUARD YA KABIR?",
+      "motif": "corridor",
+      "sfx": "breath",
+      "intensity": 0.6
+     },
+     {
+      "say": "Rohan ne socha shayad yeh Fregoli delusion hai, bas ek bura sapna.",
+      "text": "FREGOLI DELUSION",
+      "motif": "maze",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Sach parakhne ke liye, usne guard ke samne aakar ek sawal feka.",
+      "text": "THE TEST",
+      "motif": "stairs",
+      "sfx": "none",
+      "intensity": 0.7
+     },
+     {
+      "say": "Yeh unke room ka purana code tha, jo sirf asli Kabir janta tha.",
+      "text": "SECRET CODE",
+      "motif": "card",
+      "sfx": "static",
+      "intensity": 0.8
+     },
+     {
+      "say": "Guard dheere se ruka, aur Rohan ki aankhon me dekhkar muskura diya.",
+      "text": "STRANGE SMILE",
+      "motif": "peephole",
+      "sfx": "sting",
+      "intensity": 0.9
+     },
+     {
+      "say": "Kya wo anjaan guard wahi jawaab dekar apna sach expose kar dega?",
+      "text": "WILL HE ANSWER?",
+      "motif": "mirror",
+      "sfx": "knock",
+      "intensity": 1.0
+     }
+    ],
+    "comment_q": "Kya guard sach me Kabir hai ya Rohan ka waham?",
+    "summary": "Rohan steps into the corridor and tests the security guard with a secret memory trick, waiting to see if he reveals himself as Kabir.",
+    "posted": true
    },
    {
     "n": 7,
@@ -323,7 +377,7 @@
   "facts": "- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Fregoli delusion' (psychology, 1927); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 6,
+  "next_part": 7,
   "id": "20261220_fregolidelusion",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Fregoli delusion. Characters are imaginary.",
@@ -331,5 +385,7 @@
  },
  "how": "seed list: Fregoli delusion (8 parts)",
  "count": 9,
- "done": []
+ "done": [
+  0
+ ]
 }
