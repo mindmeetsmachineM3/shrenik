@@ -153,7 +153,61 @@
    {
     "n": 3,
     "beat": "Instead of sudden death, Peyton feels himself plunging deep into cold water. Down in the darkness, he manages to untie his wrists and push toward the surface.",
-    "cliff": "Can he break the surface for air before the armed guards notice his sudden escape?"
+    "cliff": "Can he break the surface for air before the armed guards notice his sudden escape?",
+    "scenes": [
+     {
+      "say": "Takhtha gira aur Peyton niche gaya, par maut ki jagah thanda paani mila.",
+      "text": "FALLING DOWN",
+      "motif": "tracks",
+      "sfx": "whoosh",
+      "intensity": 0.6
+     },
+     {
+      "say": "Woh gehre, kaale paani mein neeche dhaste hi chala gaya.",
+      "text": "INTO THE DARK",
+      "motif": "maze",
+      "sfx": "whisper",
+      "intensity": 0.7
+     },
+     {
+      "say": "Rassi abhi bhi uski kalaiyon ko sakti se bandhe hue thi.",
+      "text": "BOUND TIGHT",
+      "motif": "static",
+      "sfx": "hit",
+      "intensity": 0.7
+     },
+     {
+      "say": "Uss andhere mein, usne poori taakat se apne haath chhudane ki koshish ki.",
+      "text": "THE STRUGGLE",
+      "motif": "card",
+      "sfx": "breath",
+      "intensity": 0.8
+     },
+     {
+      "say": "Achanak rassi khul gayi aur uske haath aazad ho gaye.",
+      "text": "FREEDOM",
+      "motif": "door",
+      "sfx": "ping",
+      "intensity": 0.8
+     },
+     {
+      "say": "Usne aazad haathon se paani ko kaat kar upar ki taraf tairna shuru kiya.",
+      "text": "SWIMMING UP",
+      "motif": "stairs",
+      "sfx": "whoosh",
+      "intensity": 0.9
+     },
+     {
+      "say": "Kya woh guards ke dekhne se pehle paani ki satah par pahunch payega?",
+      "text": "NO AIR",
+      "motif": "clock",
+      "sfx": "sting",
+      "intensity": 1.0
+     }
+    ],
+    "comment_q": "Kya Peyton underwater guards ki najar se bach payega?",
+    "summary": "Peyton falls into cold water instead of dying instantly, manages to free his wrists in the dark depth, and frantically swims toward the surface.",
+    "posted": true
    },
    {
     "n": 4,
@@ -184,7 +238,7 @@
   "facts": "- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 3,
+  "next_part": 4,
   "id": "20261224_anoccurrenceatowlc",
   "kind": "classic",
   "credit": "Retold and expanded in our own words from 'An Occurrence at Owl Creek Bridge' by Ambrose Bierce (1890, public domain).",
@@ -195,6 +249,7 @@
  "done": [
   0,
   1,
-  2
+  2,
+  3
  ]
 }
