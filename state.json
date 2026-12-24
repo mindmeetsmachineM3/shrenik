@@ -17,13 +17,136 @@
   "Gaslighting and the 1938 play Gas Light",
   "20261217_gaslightingandthe1",
   "Fregoli delusion",
-  "20261220_fregolidelusion"
+  "20261220_fregolidelusion",
+  "An Occurrence at Owl Creek Bridge",
+  "20261224_anoccurrenceatowlc"
  ],
  "day": "2026-12-24",
- "story": null,
- "how": "seed list: Fregoli delusion (8 parts)",
- "count": 9,
+ "story": {
+  "title": "Owl Creek ka Khauf",
+  "tag": "CLASSIC · BIERCE · 1890",
+  "hook": "A condemned man plunges from the gallows, but is his escape real or impossible?",
+  "palette": "amber",
+  "hashtags": [
+   "#owlcreekbridge",
+   "#ambrosebierce",
+   "#psychologicalthriller",
+   "#hinglishstories",
+   "#reelsnarrative",
+   "#twistending",
+   "#classicretelling",
+   "#darkfiction"
+  ],
+  "characters": "Peyton Farquhar: A Southern planter standing bound on a bridge, facing immediate execution.",
+  "parts": [
+   {
+    "n": 1,
+    "beat": "Peyton Farquhar, a wealthy Southern planter, stands on a wooden bridge in Alabama with a noose around his neck, waiting silently as Union soldiers prepare his sudden execution during the war.",
+    "cliff": "What is the terrifyingly loud, slow metallic sound echoing inside his head right before the drop?",
+    "scenes": [
+     {
+      "say": "Ek insaan ke liye apni maut ka intezaar karna sabse bada khauf hota hai.",
+      "text": "ALABAMA 1860S",
+      "motif": "tracks",
+      "sfx": "sting",
+      "intensity": 0.8
+     },
+     {
+      "say": "Alabama ke ek lakdi ke bridge par Peyton Farquhar chupchaap khada tha.",
+      "text": "PEYTON FARQUHAR",
+      "motif": "tracks",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Uske haath majboot rassi se bandhe the aur gale mein fanda laga tha.",
+      "text": "BOUND AND HELPLESS",
+      "motif": "maze",
+      "sfx": "breath",
+      "intensity": 0.7
+     },
+     {
+      "say": "Dushman fauj ke sipahi use phansi dene ki taiyari shant bhaav se kar rahe the.",
+      "text": "UNION SOLDIERS",
+      "motif": "forest",
+      "sfx": "static",
+      "intensity": 0.7
+     },
+     {
+      "say": "Neeche teez behti nadi aur upar maut ka saya use gher chuka tha.",
+      "text": "NO WAY OUT",
+      "motif": "tracks",
+      "sfx": "creak",
+      "intensity": 0.8
+     },
+     {
+      "say": "Phansi ka takhta hatne se theek pehle, uske dimaag mein ek ajeeb sound gunjne laga.",
+      "text": "STRANGE SOUND",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.9
+     },
+     {
+      "say": "Yeh metallic aawaz itni teez aur dheemi kyun thi, jo uski rooh tak kaamp gayi?",
+      "text": "WHAT IS THAT SOUND?",
+      "motif": "clock",
+      "sfx": "sting",
+      "intensity": 1.0
+     }
+    ],
+    "comment_q": "Peyton ke dimaag mein yeh metallic aawaz kis cheez ki thi?",
+    "summary": "Peyton Farquhar stands bound on an Alabama bridge with a noose around his neck, awaiting execution as a horrifying metallic sound echoes in his head.",
+    "posted": true
+   },
+   {
+    "n": 2,
+    "beat": "He realizes the loud sound is just the ticking of his own pocket watch. As the plank beneath him gives way, he imagines throwing off his ropes and swimming to freedom.",
+    "cliff": "Will the heavy rope break, or is he falling straight into eternal dark silence?"
+   },
+   {
+    "n": 3,
+    "beat": "Instead of sudden death, Peyton feels himself plunging deep into cold water. Down in the darkness, he manages to untie his wrists and push toward the surface.",
+    "cliff": "Can he break the surface for air before the armed guards notice his sudden escape?"
+   },
+   {
+    "n": 4,
+    "beat": "He surfaces and breathes frantically, experiencing hyper-intense perception where he sees leaf veins and insect wings clearly while bullets splash all around him in the water.",
+    "cliff": "Why does a massive cannonball splash directly beside him without tearing him to pieces?"
+   },
+   {
+    "n": 5,
+    "beat": "The raging current carries him away from the riflemen. He is tossed onto a sandy bank, safe from the soldiers, laughing with relief at his miraculous survival.",
+    "cliff": "Why does the quiet forest surrounding the bank feel unnaturally huge, unfamiliar, and hostile?"
+   },
+   {
+    "n": 6,
+    "beat": "He travels through an endless, unbroken forest along a wide road toward his home. Oddly, he feels no hunger, fatigue, or physical pain despite walking through the entire night.",
+    "cliff": "Why do the distant stars above form weird, unrecognizable constellations in the night sky?"
+   },
+   {
+    "n": 7,
+    "beat": "At dawn, he finally reaches the gate of his beloved plantation house. His neck aches fiercely, but seeing his home fills him with intense relief and joy.",
+    "cliff": "Who is the beautiful figure standing on the porch, waiting for him with open arms?"
+   },
+   {
+    "n": 8,
+    "beat": "He rushes forward and stretches his arms out to embrace his smiling wife, but suddenly feels a blinding flash of light and a sharp shock to his neck.",
+    "cliff": "Did Peyton Farquhar really swim home, or was it all a split-second dream as his body swung dead?"
+   }
+  ],
+  "facts": "- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.",
+  "twist": "the ending as in the well-known source",
+  "total": 8,
+  "next_part": 2,
+  "id": "20261224_anoccurrenceatowlc",
+  "kind": "classic",
+  "credit": "Retold and expanded in our own words from 'An Occurrence at Owl Creek Bridge' by Ambrose Bierce (1890, public domain).",
+  "source_title": "An Occurrence at Owl Creek Bridge"
+ },
+ "how": "seed list: An Occurrence at Owl Creek Bridge (8 parts)",
+ "count": 10,
  "done": [
-  0
+  0,
+  1
  ]
 }
