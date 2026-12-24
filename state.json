@@ -101,7 +101,54 @@
    {
     "n": 2,
     "beat": "He realizes the loud sound is just the ticking of his own pocket watch. As the plank beneath him gives way, he imagines throwing off his ropes and swimming to freedom.",
-    "cliff": "Will the heavy rope break, or is he falling straight into eternal dark silence?"
+    "cliff": "Will the heavy rope break, or is he falling straight into eternal dark silence?",
+    "scenes": [
+     {
+      "say": "Peyton bridge par phansi par tha. Woh aawaz bas uski pocket watch ki ticking thi.",
+      "text": "TICKING TIME",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.5
+     },
+     {
+      "say": "Har tick ke saath, samay jaise ruk gaya tha aur uska dil tezi se dhadak raha tha.",
+      "text": "SECONDS LEFT",
+      "motif": "clock",
+      "sfx": "breath",
+      "intensity": 0.6
+     },
+     {
+      "say": "Achanak woh lakdi ka plank neeche gira, aur Peyton hawa me tezi se girne laga.",
+      "text": "THE DROP",
+      "motif": "stairs",
+      "sfx": "creak",
+      "intensity": 0.8
+     },
+     {
+      "say": "Girte hi usne socha ki agar rassi toot jaye, toh woh paani me tair sakta hai.",
+      "text": "ESCAPE PLAN",
+      "motif": "maze",
+      "sfx": "whoosh",
+      "intensity": 0.7
+     },
+     {
+      "say": "Uss ek pal me, usne apne haath kholne aur naddi me doobne ka sapna dekha.",
+      "text": "FREEDOM",
+      "motif": "maze",
+      "sfx": "whisper",
+      "intensity": 0.7
+     },
+     {
+      "say": "Kya rassi toot kar use azaad karegi, ya woh gehri khamoshi me gir raha hai?",
+      "text": "DARK SILENCE",
+      "motif": "static",
+      "sfx": "sting",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Kya Peyton rassi tod kar paani me tair payega?",
+    "summary": "Peyton realizes the sound is his watch ticking. The plank drops, and he imagines freeing himself and swimming away as he falls into darkness.",
+    "posted": true
    },
    {
     "n": 3,
@@ -137,7 +184,7 @@
   "facts": "- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 2,
+  "next_part": 3,
   "id": "20261224_anoccurrenceatowlc",
   "kind": "classic",
   "credit": "Retold and expanded in our own words from 'An Occurrence at Owl Creek Bridge' by Ambrose Bierce (1890, public domain).",
@@ -147,6 +194,7 @@
  "count": 10,
  "done": [
   0,
-  1
+  1,
+  2
  ]
 }
