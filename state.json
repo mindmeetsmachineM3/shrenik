@@ -382,7 +382,61 @@
    {
     "n": 7,
     "beat": "At dawn, he finally reaches the gate of his beloved plantation house. His neck aches fiercely, but seeing his home fills him with intense relief and joy.",
-    "cliff": "Who is the beautiful figure standing on the porch, waiting for him with open arms?"
+    "cliff": "Who is the beautiful figure standing on the porch, waiting for him with open arms?",
+    "scenes": [
+     {
+      "say": "Raat bhar chalta raha, anjaan taaron ke neeche, par subah hote hi jangal khatam hua.",
+      "text": "DAWN ARRIVES",
+      "motif": "forest",
+      "sfx": "breath",
+      "intensity": 0.5
+     },
+     {
+      "say": "Samne uski apni mashhoor haweli ki sundar gate nazar aane lagi.",
+      "text": "THE PLANTATION",
+      "motif": "house",
+      "sfx": "whoosh",
+      "intensity": 0.6
+     },
+     {
+      "say": "Uski gardan mein ek tez, asahniya dard ka jhatka mehsoos hua.",
+      "text": "FIERCE PAIN",
+      "motif": "maze",
+      "sfx": "sting",
+      "intensity": 0.7
+     },
+     {
+      "say": "Lekin apne ghar ko dekh kar saara dard ek pal mein gayab ho gaya.",
+      "text": "HOME AT LAST",
+      "motif": "door",
+      "sfx": "none",
+      "intensity": 0.5
+     },
+     {
+      "say": "Raste par aage badhte hi, subah ki pehli kiran haweli par padi.",
+      "text": "MORNING LIGHT",
+      "motif": "window",
+      "sfx": "creak",
+      "intensity": 0.4
+     },
+     {
+      "say": "Verandah par ek khoobsurat shakhsiyat khadi thi, baahein phailaaye uska intezaar karti hui.",
+      "text": "OPEN ARMS",
+      "motif": "house",
+      "sfx": "whisper",
+      "intensity": 0.8
+     },
+     {
+      "say": "Aakhir kaun hai ye jo is sunsan subah uska swagat kar raha hai?",
+      "text": "WHO IS SHE",
+      "motif": "static",
+      "sfx": "sting",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Who do you think is waiting on the porch for Peyton?",
+    "summary": "At dawn, Peyton reaches his plantation gate. Despite severe neck pain, seeing his home brings relief until he spots a mysterious figure waiting on the porch.",
+    "posted": true
    },
    {
     "n": 8,
@@ -393,7 +447,7 @@
   "facts": "- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 7,
+  "next_part": 8,
   "id": "20261224_anoccurrenceatowlc",
   "kind": "classic",
   "credit": "Retold and expanded in our own words from 'An Occurrence at Owl Creek Bridge' by Ambrose Bierce (1890, public domain).",
@@ -404,6 +458,7 @@
  "done": [
   0,
   1,
-  2
+  2,
+  3
  ]
 }
