@@ -271,7 +271,61 @@
    {
     "n": 5,
     "beat": "The raging current carries him away from the riflemen. He is tossed onto a sandy bank, safe from the soldiers, laughing with relief at his miraculous survival.",
-    "cliff": "Why does the quiet forest surrounding the bank feel unnaturally huge, unfamiliar, and hostile?"
+    "cliff": "Why does the quiet forest surrounding the bank feel unnaturally huge, unfamiliar, and hostile?",
+    "scenes": [
+     {
+      "say": "Peyton blast se bachkar nikal gaya, par nadi ka bahav use kheenchne laga.",
+      "text": "ESCAPING CURRENT",
+      "motif": "tracks",
+      "sfx": "whoosh",
+      "intensity": 0.7
+     },
+     {
+      "say": "Bandookon ki aawaz ab dheeme dheeme door hone lagi thi.",
+      "text": "DISTANT SHOTS",
+      "motif": "static",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Tez leheron ne use ek mitti waale kinaare par phenk diya.",
+      "text": "SAFE AT LAST",
+      "motif": "street",
+      "sfx": "hit",
+      "intensity": 0.5
+     },
+     {
+      "say": "Reth par girte hi Peyton raahat se paagal hokar hasne laga.",
+      "text": "MIRACLE",
+      "motif": "forest",
+      "sfx": "breath",
+      "intensity": 0.4
+     },
+     {
+      "say": "Woh ab askar aur unke phande se bilkul safe tha.",
+      "text": "FREEDOM",
+      "motif": "card",
+      "sfx": "none",
+      "intensity": 0.3
+     },
+     {
+      "say": "Lekin kinaare par khada jungle achanak ajeeb aur vishal lagne laga.",
+      "text": "STRANGE WOODS",
+      "motif": "forest",
+      "sfx": "sting",
+      "intensity": 0.7
+     },
+     {
+      "say": "Kyun yeh shant ped uski taraf dushmani se dekh rahe hain?",
+      "text": "UNKNOWN THREAT",
+      "motif": "forest",
+      "sfx": "whisper",
+      "intensity": 0.8
+     }
+    ],
+    "comment_q": "Kya Peyton sach mein safe hai ya koi naya khatra hai?",
+    "summary": "Peyton is carried away by the river's current and washed ashore on a sandy bank, safe from the soldiers, but the surrounding forest feels unnaturally hostile.",
+    "posted": true
    },
    {
     "n": 6,
@@ -292,7 +346,7 @@
   "facts": "- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 5,
+  "next_part": 6,
   "id": "20261224_anoccurrenceatowlc",
   "kind": "classic",
   "credit": "Retold and expanded in our own words from 'An Occurrence at Owl Creek Bridge' by Ambrose Bierce (1890, public domain).",
@@ -301,6 +355,7 @@
  "how": "seed list: An Occurrence at Owl Creek Bridge (8 parts)",
  "count": 10,
  "done": [
-  0
+  0,
+  1
  ]
 }
