@@ -330,7 +330,54 @@
    {
     "n": 6,
     "beat": "He travels through an endless, unbroken forest along a wide road toward his home. Oddly, he feels no hunger, fatigue, or physical pain despite walking through the entire night.",
-    "cliff": "Why do the distant stars above form weird, unrecognizable constellations in the night sky?"
+    "cliff": "Why do the distant stars above form weird, unrecognizable constellations in the night sky?",
+    "scenes": [
+     {
+      "say": "River se nikal kar Peyton shore par pahuncha, par aage ka rasta bohot ajeeb tha.",
+      "text": "DARK FOREST",
+      "motif": "forest",
+      "sfx": "whisper",
+      "intensity": 0.5
+     },
+     {
+      "say": "Ek chauda road ghane aur anjaan pedon ke beech se guzar raha tha.",
+      "text": "ENDLESS ROAD",
+      "motif": "street",
+      "sfx": "whoosh",
+      "intensity": 0.6
+     },
+     {
+      "say": "Puri raat wo chalta raha, bina ruke, apne ghar ki taraf badhta hua.",
+      "text": "ALL NIGHT",
+      "motif": "tracks",
+      "sfx": "breath",
+      "intensity": 0.6
+     },
+     {
+      "say": "Ajeeb baat yeh thi ki use bilkul bhi thakawat ya bhook mehsus nahi ho rahi thi.",
+      "text": "NO FATIGUE",
+      "motif": "maze",
+      "sfx": "none",
+      "intensity": 0.7
+     },
+     {
+      "say": "Gardan par phande ka gehra nishaan tha, par koi dard nahi tha.",
+      "text": "NO PAIN",
+      "motif": "house",
+      "sfx": "sting",
+      "intensity": 0.8
+     },
+     {
+      "say": "Aasman me dekhte hi wo thithak gaya, taare ajeeb aur anjaan shapes bana rahe the.",
+      "text": "STRANGE STARS",
+      "motif": "static",
+      "sfx": "sting",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Why do you think Peyton feels no tiredness or physical pain?",
+    "summary": "Peyton walks all night through an endless forest road toward home, feeling no hunger or pain, but notices unfamiliar constellations above.",
+    "posted": true
    },
    {
     "n": 7,
@@ -346,7 +393,7 @@
   "facts": "- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 6,
+  "next_part": 7,
   "id": "20261224_anoccurrenceatowlc",
   "kind": "classic",
   "credit": "Retold and expanded in our own words from 'An Occurrence at Owl Creek Bridge' by Ambrose Bierce (1890, public domain).",
@@ -356,6 +403,7 @@
  "count": 10,
  "done": [
   0,
-  1
+  1,
+  2
  ]
 }
