@@ -21,7 +21,7 @@
   "An Occurrence at Owl Creek Bridge",
   "20261224_anoccurrenceatowlc"
  ],
- "day": "2026-12-24",
+ "day": "2026-12-25",
  "story": {
   "title": "Owl Creek ka Khauf",
   "tag": "CLASSIC · BIERCE · 1890",
@@ -212,7 +212,61 @@
    {
     "n": 4,
     "beat": "He surfaces and breathes frantically, experiencing hyper-intense perception where he sees leaf veins and insect wings clearly while bullets splash all around him in the water.",
-    "cliff": "Why does a massive cannonball splash directly beside him without tearing him to pieces?"
+    "cliff": "Why does a massive cannonball splash directly beside him without tearing him to pieces?",
+    "scenes": [
+     {
+      "say": "Peyton paani par aaya, lekin uske saare senses achanak hairan karne wale tez ho gaye.",
+      "text": "SURFACING",
+      "motif": "forest",
+      "sfx": "breath",
+      "intensity": 0.6
+     },
+     {
+      "say": "Usne har ek patte ki nasein aur titliyon ke pankh saaf dekh liye.",
+      "text": "HYPER SENSES",
+      "motif": "forest",
+      "sfx": "whisper",
+      "intensity": 0.7
+     },
+     {
+      "say": "Achanak paani mein goliyon ki baarish hone lagi, chaaron taraf chinte udne lage.",
+      "text": "BULLETS FLYING",
+      "motif": "static",
+      "sfx": "hit",
+      "intensity": 0.8
+     },
+     {
+      "say": "Soldiers kinare se us par lagatar bandookon se nishana laga rahe the.",
+      "text": "UNDER FIRE",
+      "motif": "tracks",
+      "sfx": "sting",
+      "intensity": 0.8
+     },
+     {
+      "say": "Peyton ne gehri saans li aur paani ke andar dubki laga di.",
+      "text": "DIVE DOWN",
+      "motif": "maze",
+      "sfx": "whoosh",
+      "intensity": 0.7
+     },
+     {
+      "say": "Tabhi ek bhaari cannonball uske thik paas paani mein aakar girta hai.",
+      "text": "CANNON BLAST",
+      "motif": "static",
+      "sfx": "hit",
+      "intensity": 0.9
+     },
+     {
+      "say": "Itna bada cannonball uske itne paas gira, phir bhi wo zinda kaise bacha?",
+      "text": "UNTOUCHED?",
+      "motif": "mirror",
+      "sfx": "whisper",
+      "intensity": 1.0
+     }
+    ],
+    "comment_q": "How could a cannonball splash so close without harming Peyton?",
+    "summary": "Peyton surfaces with hyper-sharp senses, dodging bullets from soldiers until a cannonball splashes dangerously close without injuring him.",
+    "posted": true
    },
    {
     "n": 5,
@@ -238,7 +292,7 @@
   "facts": "- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'An Occurrence at Owl Creek Bridge' (Ambrose Bierce, 1890); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 4,
+  "next_part": 5,
   "id": "20261224_anoccurrenceatowlc",
   "kind": "classic",
   "credit": "Retold and expanded in our own words from 'An Occurrence at Owl Creek Bridge' by Ambrose Bierce (1890, public domain).",
@@ -247,9 +301,6 @@
  "how": "seed list: An Occurrence at Owl Creek Bridge (8 parts)",
  "count": 10,
  "done": [
-  0,
-  1,
-  2,
-  3
+  0
  ]
 }
