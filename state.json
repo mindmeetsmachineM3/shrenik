@@ -155,7 +155,54 @@
    {
     "n": 3,
     "beat": "Both brothers board up their windows and stop leaving the house, completely convinced that their neighborhood is surrounded by silent hostile observers watching their every movement.",
-    "cliff": "A concerned doctor knocks on their door, demanding to know why they are trapped inside."
+    "cliff": "A concerned doctor knocks on their door, demanding to know why they are trapped inside.",
+    "scenes": [
+     {
+      "say": "Rohan ko darr dikhne laga tha. Par ab yeh weham ghar ke bahar phail chuka tha.",
+      "text": "KHOF KA SAYA",
+      "motif": "window",
+      "sfx": "whisper",
+      "intensity": 0.5
+     },
+     {
+      "say": "Aarav ko laga padosi unki har harkat par khamoshi se nazar rakh rahe hain.",
+      "text": "KHAMOSH NAZAREIN",
+      "motif": "street",
+      "sfx": "breath",
+      "intensity": 0.6
+     },
+     {
+      "say": "Rohan ne bina sawal kiye hathoda uthaya aur saari khidkiyan lakdi se band kardi.",
+      "text": "BAND KHIDKIYAN",
+      "motif": "house",
+      "sfx": "hit",
+      "intensity": 0.7
+     },
+     {
+      "say": "Dono ne bahar nikalna band kar diya, poora ghar ek qaidkhana ban chuka tha.",
+      "text": "ANDHERA MAHOL",
+      "motif": "peephole",
+      "sfx": "creak",
+      "intensity": 0.8
+     },
+     {
+      "say": "Har chhoti aahat par dono ko lagta ki dushman unhe gher chuke hain.",
+      "text": "SAAJISH",
+      "motif": "mirror",
+      "sfx": "sting",
+      "intensity": 0.85
+     },
+     {
+      "say": "Achanak darwaaze par zor se dastak hui, aur Dr. Sharma ne unhe aawaz di.",
+      "text": "BAHAR KAUN HAI?",
+      "motif": "door",
+      "sfx": "knock",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Kya aap kisi ke kehne par itna darr sakte hain?",
+    "summary": "Convinced their neighbors are silently watching them, Aarav and Rohan board up their home until Dr. Sharma knocks on their door.",
+    "posted": true
    },
    {
     "n": 4,
@@ -186,7 +233,7 @@
   "facts": "- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 3,
+  "next_part": 4,
   "id": "20261226_folieadeuxsharedde",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Folie a deux (shared delusion). Characters are imaginary.",
@@ -197,6 +244,7 @@
  "done": [
   0,
   1,
-  2
+  2,
+  3
  ]
 }
