@@ -103,7 +103,54 @@
    {
     "n": 2,
     "beat": "Rohan initially tries to reason with Aarav, but after days of relentless persuasion, Rohan begins hearing footsteps upstairs too and adopts Aarav's obsession completely.",
-    "cliff": "Rohan points to an empty corner, genuinely seeing the dark shadowy figure Aarav described."
+    "cliff": "Rohan points to an empty corner, genuinely seeing the dark shadowy figure Aarav described.",
+    "scenes": [
+     {
+      "say": "Pillow par note milne ke baad, Aarav ki baatein aur darawni hone lagin.",
+      "text": "PART 2: THE INFECTION",
+      "motif": "house",
+      "sfx": "whisper",
+      "intensity": 0.4
+     },
+     {
+      "say": "Rohan pehle muskura kar sab reject karta raha, par Aarav lagataar bolta raha.",
+      "text": "DAYS PASS",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.5
+     },
+     {
+      "say": "Kuch dino ki continuous persuasion ke baad, Rohan ka dimag bhi badalne laga.",
+      "text": "THE SOUND",
+      "motif": "stairs",
+      "sfx": "creak",
+      "intensity": 0.6
+     },
+     {
+      "say": "Ek raat, Rohan ko bhi attic se aati footsteps saaf sunai dene lagin.",
+      "text": "FOOTSTEPS UPSTAIRS",
+      "motif": "door",
+      "sfx": "knock",
+      "intensity": 0.7
+     },
+     {
+      "say": "Ab Rohan bhi Aarav ke har waham par aankhein band karke bharosa karne laga tha.",
+      "text": "SHARED OBSESSION",
+      "motif": "mirror",
+      "sfx": "static",
+      "intensity": 0.8
+     },
+     {
+      "say": "Aur suddenly, Rohan ne kone ki taraf ishara karke kaha... wo dark figure wahan khada hai!",
+      "text": "IT IS HERE",
+      "motif": "corridor",
+      "sfx": "sting",
+      "intensity": 0.95
+     }
+    ],
+    "comment_q": "Kya aapne kabhi kisi ki baat par andha vishwas kiya hai?",
+    "summary": "Rohan initially dismisses Aarav's claims, but after days of persuasion, he hears footsteps upstairs and genuinely sees the dark figure Aarav described.",
+    "posted": true
    },
    {
     "n": 3,
@@ -139,7 +186,7 @@
   "facts": "- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 2,
+  "next_part": 3,
   "id": "20261226_folieadeuxsharedde",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Folie a deux (shared delusion). Characters are imaginary.",
@@ -149,6 +196,7 @@
  "count": 11,
  "done": [
   0,
-  1
+  1,
+  2
  ]
 }
