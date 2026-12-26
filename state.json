@@ -19,13 +19,136 @@
   "Fregoli delusion",
   "20261220_fregolidelusion",
   "An Occurrence at Owl Creek Bridge",
-  "20261224_anoccurrenceatowlc"
+  "20261224_anoccurrenceatowlc",
+  "Folie a deux (shared delusion)",
+  "20261226_folieadeuxsharedde"
  ],
  "day": "2026-12-26",
- "story": null,
- "how": "seed list: An Occurrence at Owl Creek Bridge (8 parts)",
- "count": 10,
+ "story": {
+  "title": "Ek Dimag, Do Waham",
+  "tag": "ORIGINAL STORY · PSYCHOLOGY 1877",
+  "hook": "Can one person's delusion completely overtake another mind without them even knowing it?",
+  "palette": "violet",
+  "hashtags": [
+   "#psychologicalthriller",
+   "#folieadeux",
+   "#thrillerserial",
+   "#darkmindset",
+   "#shareddelusion",
+   "#psychologyfacts",
+   "#thrillerreels",
+   "#hinglishstory"
+  ],
+  "characters": "Aarav (the primary brother who develops the delusion), Rohan (the secondary brother who adopts it), Dr. Sharma (the treating psychiatrist)",
+  "parts": [
+   {
+    "n": 1,
+    "beat": "Brothers Aarav and Rohan live together in a quiet town. Aarav suddenly becomes convinced that an invisible stranger is living in their attic and leaving cryptic notes around the house.",
+    "cliff": "Rohan finds the first strange handwritten note sitting on his own pillow that evening.",
+    "scenes": [
+     {
+      "say": "Kya ho agar aapke ghar mein koi invisible stranger reh raha ho?",
+      "text": "EK DIMAG DO WAHAM",
+      "motif": "house",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Aarav aur Rohan ek shaant sheher ke purane ghar mein saath rehte the.",
+      "text": "QUIET TOWN",
+      "motif": "window",
+      "sfx": "none",
+      "intensity": 0.3
+     },
+     {
+      "say": "Ek raat, Aarav ne achanak chhat ki taraf ishara karke sunsan baatein shuru ki.",
+      "text": "ATTIC",
+      "motif": "stairs",
+      "sfx": "creak",
+      "intensity": 0.5
+     },
+     {
+      "say": "Usne claim kiya ki unke attic mein ek anjaan shakhs bina aawaz reh raha hai.",
+      "text": "UNSEEN GUEST",
+      "motif": "peephole",
+      "sfx": "breath",
+      "intensity": 0.7
+     },
+     {
+      "say": "Aarav ka kehna tha ki wo invisible stranger roz naye cryptic notes chhodta hai.",
+      "text": "CRYPTIC NOTES",
+      "motif": "corridor",
+      "sfx": "static",
+      "intensity": 0.7
+     },
+     {
+      "say": "Rohan ne ise Aarav ka waham samjha aur uski baat ignore karne ki koshish ki.",
+      "text": "JUST A DELUSION?",
+      "motif": "door",
+      "sfx": "tick",
+      "intensity": 0.5
+     },
+     {
+      "say": "Lekin us shaam, Rohan ko apne pillow par pehla handwritten note pada hua mila.",
+      "text": "THE NOTE",
+      "motif": "card",
+      "sfx": "sting",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Kya aapko lagta hai attic mein sach mein koi tha?",
+    "summary": "Brothers Aarav and Rohan live together. Aarav claims an invisible stranger lives in their attic writing notes. Rohan dismisses it until finding a handwritten note on his pillow.",
+    "posted": true
+   },
+   {
+    "n": 2,
+    "beat": "Rohan initially tries to reason with Aarav, but after days of relentless persuasion, Rohan begins hearing footsteps upstairs too and adopts Aarav's obsession completely.",
+    "cliff": "Rohan points to an empty corner, genuinely seeing the dark shadowy figure Aarav described."
+   },
+   {
+    "n": 3,
+    "beat": "Both brothers board up their windows and stop leaving the house, completely convinced that their neighborhood is surrounded by silent hostile observers watching their every movement.",
+    "cliff": "A concerned doctor knocks on their door, demanding to know why they are trapped inside."
+   },
+   {
+    "n": 4,
+    "beat": "Dr. Sharma enters and listens as Rohan passionately defends Aarav's wild claims, using the exact same bizarre phrases and logic without any independent proof.",
+    "cliff": "Dr. Sharma notices both brothers finishing each other's paranoid sentences with chilling precision."
+   },
+   {
+    "n": 5,
+    "beat": "Dr. Sharma recognizes the phenomenon as Folie a deux, a shared psychosis documented in 1877, where a primary patient's delusion transfers to a secondary close partner.",
+    "cliff": "Dr. Sharma realizes the only way to save Rohan is to separate the brothers immediately."
+   },
+   {
+    "n": 6,
+    "beat": "Rohan is removed from the house and placed under observation in a quiet clinic, isolated completely from Aarav's intense visual descriptions and persuasive speech.",
+    "cliff": "On night three, Rohan suddenly asks why he ever believed in the attic stranger."
+   },
+   {
+    "n": 7,
+    "beat": "As expected in classic Folie a deux cases, Rohan's shared delusion vanishes once the primary influencer is absent, confirming his mind was simply reflecting Aarav's illness.",
+    "cliff": "Dr. Sharma allows a brief monitored reunion between the brothers to test Rohan's recovery."
+   },
+   {
+    "n": 8,
+    "beat": "The moment Aarav leans in and whispers a fresh delusion about the clinic walls, Rohan's face instantly pales and he nods in total agreement once again.",
+    "cliff": "Will Rohan ever break free from the dark web of his brother's shared mind?"
+   }
+  ],
+  "facts": "- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.",
+  "twist": "the ending as in the well-known source",
+  "total": 8,
+  "next_part": 2,
+  "id": "20261226_folieadeuxsharedde",
+  "kind": "concept",
+  "credit": "Original fiction inspired by a real documented phenomenon: Folie a deux (shared delusion). Characters are imaginary.",
+  "source_title": "Folie a deux (shared delusion)"
+ },
+ "how": "seed list: Folie a deux (shared delusion) (8 parts)",
+ "count": 11,
  "done": [
-  0
+  0,
+  1
  ]
 }
