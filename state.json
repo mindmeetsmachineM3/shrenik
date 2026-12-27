@@ -318,7 +318,54 @@
    {
     "n": 6,
     "beat": "Rohan is removed from the house and placed under observation in a quiet clinic, isolated completely from Aarav's intense visual descriptions and persuasive speech.",
-    "cliff": "On night three, Rohan suddenly asks why he ever believed in the attic stranger."
+    "cliff": "On night three, Rohan suddenly asks why he ever believed in the attic stranger.",
+    "scenes": [
+     {
+      "say": "Dono bhai alag hue. Rohan ko ek bilkul shant clinic me akela shift kiya gaya.",
+      "text": "DAY 1: CLINIC",
+      "motif": "corridor",
+      "sfx": "door",
+      "intensity": 0.4
+     },
+     {
+      "say": "Aarav ki tez baatein aur uske darr bhare baayan ab yahan maujood nahi the.",
+      "text": "ISOLATION",
+      "motif": "file",
+      "sfx": "whisper",
+      "intensity": 0.5
+     },
+     {
+      "say": "Dr. Sharma shanti se har ghante Rohan ke haav-bhaav aur baaton ko observe karte rahe.",
+      "text": "OBSERVATION",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.6
+     },
+     {
+      "say": "Aarav ke bina, kamre ki khamoshi ab Rohan ke dimaag ko dheere dheere badalne lagi.",
+      "text": "QUIET ROOM",
+      "motif": "window",
+      "sfx": "none",
+      "intensity": 0.5
+     },
+     {
+      "say": "Pehli baar, Rohan ke sar se attic ke us invisible stranger ka darr kam hone laga.",
+      "text": "SILENCE",
+      "motif": "mirror",
+      "sfx": "breath",
+      "intensity": 0.6
+     },
+     {
+      "say": "Teesri raat, Rohan ne achanak pucha ki woh attic wale stranger par yakeen kyun karta tha.",
+      "text": "NIGHT 3",
+      "motif": "door",
+      "sfx": "sting",
+      "intensity": 0.8
+     }
+    ],
+    "comment_q": "Kya Rohan ka waham bilkul khatam ho jayega?",
+    "summary": "Rohan is isolated in a quiet clinic under Dr. Sharma's observation. Away from Aarav, Rohan begins questioning his belief in the attic stranger.",
+    "posted": true
    },
    {
     "n": 7,
@@ -334,7 +381,7 @@
   "facts": "- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 6,
+  "next_part": 7,
   "id": "20261226_folieadeuxsharedde",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Folie a deux (shared delusion). Characters are imaginary.",
@@ -344,6 +391,7 @@
  "count": 11,
  "done": [
   0,
-  1
+  1,
+  2
  ]
 }
