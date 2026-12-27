@@ -370,7 +370,61 @@
    {
     "n": 7,
     "beat": "As expected in classic Folie a deux cases, Rohan's shared delusion vanishes once the primary influencer is absent, confirming his mind was simply reflecting Aarav's illness.",
-    "cliff": "Dr. Sharma allows a brief monitored reunion between the brothers to test Rohan's recovery."
+    "cliff": "Dr. Sharma allows a brief monitored reunion between the brothers to test Rohan's recovery.",
+    "scenes": [
+     {
+      "say": "Rohan isolated tha, aur ab uska darr poori tarah khatam ho gaya.",
+      "text": "DAY 5 IN ISOLATION",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.3
+     },
+     {
+      "say": "Aarav ke bina, Rohan ko vo invisible stranger bilkul yaad nahi aa raha tha.",
+      "text": "DELUSION VANISHES",
+      "motif": "window",
+      "sfx": "none",
+      "intensity": 0.4
+     },
+     {
+      "say": "1877 ki research ke mutabiq, secondary person ka delusion alag hote hi toot jata hai.",
+      "text": "CLASSIC FOLIE A DEUX",
+      "motif": "file",
+      "sfx": "stamp",
+      "intensity": 0.5
+     },
+     {
+      "say": "Rohan ke saare medical reports ab bilkul normal aur calm dikhai de rahe the.",
+      "text": "MIND CLEARED",
+      "motif": "mirror",
+      "sfx": "breath",
+      "intensity": 0.4
+     },
+     {
+      "say": "Dr. Sharma ne confirm kiya ki Rohan ka dimag sirf Aarav ki bimari reflect kar raha tha.",
+      "text": "SHARED PSYCHOSIS",
+      "motif": "maze",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Recovery test karne ke liye, Dr. Sharma ne dono bhaiyon ko milne ki permission di.",
+      "text": "THE REUNION",
+      "motif": "door",
+      "sfx": "door",
+      "intensity": 0.7
+     },
+     {
+      "say": "Jaise hi Aarav kamre me aaya, Rohan ki aankhein us par tik gayi.",
+      "text": "A MOMENT OF TRUTH",
+      "motif": "corridor",
+      "sfx": "sting",
+      "intensity": 0.8
+     }
+    ],
+    "comment_q": "Kya Rohan dobara Aarav ki baaton me aa jayega?",
+    "summary": "Rohan's shared delusion vanishes when isolated from Aarav, confirming Folie a deux. Dr. Sharma arranges a monitored reunion to test his recovery.",
+    "posted": true
    },
    {
     "n": 8,
@@ -381,7 +435,7 @@
   "facts": "- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 7,
+  "next_part": 8,
   "id": "20261226_folieadeuxsharedde",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Folie a deux (shared delusion). Characters are imaginary.",
@@ -392,6 +446,7 @@
  "done": [
   0,
   1,
-  2
+  2,
+  3
  ]
 }
