@@ -207,12 +207,113 @@
    {
     "n": 4,
     "beat": "Dr. Sharma enters and listens as Rohan passionately defends Aarav's wild claims, using the exact same bizarre phrases and logic without any independent proof.",
-    "cliff": "Dr. Sharma notices both brothers finishing each other's paranoid sentences with chilling precision."
+    "cliff": "Dr. Sharma notices both brothers finishing each other's paranoid sentences with chilling precision.",
+    "scenes": [
+     {
+      "say": "Dr. Sharma ne darwaza khatkhataya tha. Andar aate hi unhe ek ajeeb sannata mila.",
+      "text": "INSIDE THE HOUSE",
+      "motif": "door",
+      "sfx": "creak",
+      "intensity": 0.4
+     },
+     {
+      "say": "Dr. Sharma Aarav se sawal poochne lage, lekin Rohan beech me bol pada.",
+      "text": "THE INTERVIEW",
+      "motif": "file",
+      "sfx": "whisper",
+      "intensity": 0.5
+     },
+     {
+      "say": "Rohan ne Aarav ke har ek dahshat bhare daave ka bachaav karna shuru kiya.",
+      "text": "SHARED DEFENSE",
+      "motif": "house",
+      "sfx": "none",
+      "intensity": 0.6
+     },
+     {
+      "say": "Rohan wahi ajeeb shabd aur logic use kar raha tha jo Aarav kehta tha.",
+      "text": "SAME WORDS",
+      "motif": "maze",
+      "sfx": "tick",
+      "intensity": 0.7
+     },
+     {
+      "say": "Jab doctor ne saboot manga, Rohan ke paas koi apna proof nahi tha.",
+      "text": "NO PROOF",
+      "motif": "mirror",
+      "sfx": "static",
+      "intensity": 0.8
+     },
+     {
+      "say": "Phir Dr. Sharma ne notice kiya... dono bhai ek doosre ke paranoid sentences poore kar rahe the.",
+      "text": "CHILLING PRECISION",
+      "motif": "corridor",
+      "sfx": "sting",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Kya aapne do logo ko ek hi jhooth bolte dekha hai?",
+    "summary": "Dr. Sharma enters the boarded house and listens as Rohan passionately defends Aarav's wild claims using identical logic, finishing each other's paranoid sentences with chilling precision.",
+    "posted": true
    },
    {
     "n": 5,
     "beat": "Dr. Sharma recognizes the phenomenon as Folie a deux, a shared psychosis documented in 1877, where a primary patient's delusion transfers to a secondary close partner.",
-    "cliff": "Dr. Sharma realizes the only way to save Rohan is to separate the brothers immediately."
+    "cliff": "Dr. Sharma realizes the only way to save Rohan is to separate the brothers immediately.",
+    "scenes": [
+     {
+      "say": "Rohan ne Aarav ki baatein dohraayi. Lekin Dr. Sharma samajh gaye yeh kya tha.",
+      "text": "1877 DIAGNOSIS",
+      "motif": "file",
+      "sfx": "static",
+      "intensity": 0.5
+     },
+     {
+      "say": "Year 1877 mein pehli baar yeh shared psychosis document kiya gaya tha.",
+      "text": "FOLIE A DEUX",
+      "motif": "card",
+      "sfx": "tick",
+      "intensity": 0.6
+     },
+     {
+      "say": "Isse Folie a deux kehte hain, jahan ek patient ka delusion dusre mein failta hai.",
+      "text": "SHARED ILLUSION",
+      "motif": "mirror",
+      "sfx": "whisper",
+      "intensity": 0.7
+     },
+     {
+      "say": "Primary patient Aarav ne apna darr quietly Rohan ke dimaag mein transfer kar diya.",
+      "text": "PRIMARY PATIENT",
+      "motif": "maze",
+      "sfx": "breath",
+      "intensity": 0.8
+     },
+     {
+      "say": "Rohan behak chuka tha, Aarav ke prabhav mein aakar waham ko sach maan raha tha.",
+      "text": "SECONDARY MIND",
+      "motif": "window",
+      "sfx": "creak",
+      "intensity": 0.8
+     },
+     {
+      "say": "Dr. Sharma ko ehsaas hua ki Rohan ko bachaane ka ab sirf ek tareeka tha.",
+      "text": "TREATMENT PLAN",
+      "motif": "corridor",
+      "sfx": "sting",
+      "intensity": 0.9
+     },
+     {
+      "say": "In dono bhaiyo ko turant ek dusre se alag karna padega.",
+      "text": "IMMEDIATE SEPARATION",
+      "motif": "door",
+      "sfx": "hit",
+      "intensity": 1.0
+     }
+    ],
+    "comment_q": "Kya aapne pehle Folie a deux ke baare mein suna tha?",
+    "summary": "Dr. Sharma recognizes the brothers suffer from Folie a deux, a 1877 shared delusion phenomenon, and realizes they must be separated immediately.",
+    "posted": true
    },
    {
     "n": 6,
@@ -233,7 +334,7 @@
   "facts": "- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Folie a deux (shared delusion)' (psychology, 1877); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 4,
+  "next_part": 6,
   "id": "20261226_folieadeuxsharedde",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Folie a deux (shared delusion). Characters are imaginary.",
@@ -241,5 +342,8 @@
  },
  "how": "seed list: Folie a deux (shared delusion) (8 parts)",
  "count": 11,
- "done": []
+ "done": [
+  0,
+  1
+ ]
 }
