@@ -21,13 +21,129 @@
   "An Occurrence at Owl Creek Bridge",
   "20261224_anoccurrenceatowlc",
   "Folie a deux (shared delusion)",
-  "20261226_folieadeuxsharedde"
+  "20261226_folieadeuxsharedde",
+  "Cotard delusion",
+  "20261228_cotarddelusion"
  ],
  "day": "2026-12-28",
- "story": null,
- "how": "seed list: Folie a deux (shared delusion) (8 parts)",
- "count": 11,
+ "story": {
+  "title": "Mera Dil Nahi Dhadakta",
+  "tag": "CONCEPT · PSYCHOLOGY · 1880",
+  "hook": "What happens when your brain tricks you into believing you are already dead?",
+  "palette": "sick",
+  "hashtags": [
+   "#cotardsyndrome",
+   "#walkingcorpsesyndrome",
+   "#psychologicalthrillerhindi",
+   "#mindmystery",
+   "#hinglishstories",
+   "#psychologythriller",
+   "#cotarddelusionfact",
+   "#creepyfacts"
+  ],
+  "characters": "Rohan: A young man convinced he has died. Neha: Rohan's worried wife. Dr. Verma: A psychiatrist diagnosing the rare condition.",
+  "parts": [
+   {
+    "n": 1,
+    "beat": "Rohan wakes up after a mild fever feeling an overwhelming sense of numbness. When he presses his fingers against his wrist, he cannot feel his pulse and panics, believing his heart has completely stopped beating.",
+    "cliff": "He turns to Neha and whispers that he passed away during the night.",
+    "scenes": [
+     {
+      "say": "Kya aap kabhi aise jage hain jahan apna hi jism begana lage?",
+      "text": "NO PULSE",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.4
+     },
+     {
+      "say": "Rohan halke bukhar ke baad utha, par uska pura sharir sunn ho chuka tha.",
+      "text": "NUMBNESS",
+      "motif": "window",
+      "sfx": "breath",
+      "intensity": 0.5
+     },
+     {
+      "say": "Ghabra kar usne apni kalai par ungliyan rakhi taaki pulse mehsoos ho sake.",
+      "text": "CHECKING PULSE",
+      "motif": "mirror",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Lekin wahan koi dhadkan nahi thi, sirf ek khamosh aur thanda sannata tha.",
+      "text": "SILENCE",
+      "motif": "house",
+      "sfx": "static",
+      "intensity": 0.7
+     },
+     {
+      "say": "Rohan ke dil mein ek gehri dehshat phail gayi, jaise sab khatam ho gaya.",
+      "text": "PANIC",
+      "motif": "static",
+      "sfx": "sting",
+      "intensity": 0.8
+     },
+     {
+      "say": "Usne Neha ko dekha aur bola, main kal raat hi mar chuka hoon.",
+      "text": "PASSED AWAY",
+      "motif": "door",
+      "sfx": "creak",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Kya aapne kabhi aisi dehshat mehsoos ki hai?",
+    "summary": "Rohan wakes up feeling completely numb after a fever. Unable to feel his pulse, he panics and tells Neha he died overnight.",
+    "posted": true
+   },
+   {
+    "n": 2,
+    "beat": "Neha rushes Rohan to a local clinic, where the physician confirms his vital signs are completely normal. Rohan angrily rejects the diagnosis, convinced the stethoscope is faulty because he feels hollow inside.",
+    "cliff": "Why would a living man insist his chest is completely empty?"
+   },
+   {
+    "n": 3,
+    "beat": "Back home, Rohan refuses to swallow any food or water. He tells Neha that feeding a dead body is useless and claims he can smell his own decaying skin, despite Neha smelling nothing unusual.",
+    "cliff": "Neha watches him stare into the mirror, unable to recognize his living reflection."
+   },
+   {
+    "n": 4,
+    "beat": "Desperate for answers, Neha consults Dr. Verma, a psychiatrist. Dr. Verma suspects Cotard delusion, a rare neuropsychiatric condition first described by Jules Cotard in 1880 where patients believe they are dead or missing organs.",
+    "cliff": "Can medical science convince a man that he is actually alive?"
+   },
+   {
+    "n": 5,
+    "beat": "Rohan wanders into the courtyard at midnight, digging at the soil with his bare hands. Neha finds a notebook where Rohan has meticulously logged dates charting the supposed disappearance of his internal organs.",
+    "cliff": "She reads the final line: Tomorrow, my soul completely leaves this earthly shell."
+   },
+   {
+    "n": 6,
+    "beat": "Dr. Verma begins inpatient psychiatric intervention, addressing the severe underlying depressive episode driving the delusion. During a routine examination, Rohan insists his veins no longer hold a single drop of warm blood.",
+    "cliff": "Will the therapy work before Rohan's refusal to eat puts his life in danger?"
+   },
+   {
+    "n": 7,
+    "beat": "Rohan slips away from the hospital ward and walks into the cold night air, standing perfectly still. He tells the searching staff that the cold wind passes straight through his non-existent flesh without resistance.",
+    "cliff": "As Neha reaches out, will Rohan finally feel the warmth of her hand?"
+   },
+   {
+    "n": 8,
+    "beat": "Through medical treatment, Rohan slowly regains perception of his bodily sensations. He eats his first meal in weeks, finally accepting that his heart had been beating normally all along despite his mind's terrifying illusion.",
+    "cliff": "The delusion subsides, but the lingering shadow of walking among the dead never truly leaves."
+   }
+  ],
+  "facts": "- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.",
+  "twist": "the ending as in the well-known source",
+  "total": 8,
+  "next_part": 2,
+  "id": "20261228_cotarddelusion",
+  "kind": "concept",
+  "credit": "Original fiction inspired by a real documented phenomenon: Cotard delusion. Characters are imaginary.",
+  "source_title": "Cotard delusion"
+ },
+ "how": "seed list: Cotard delusion (8 parts)",
+ "count": 12,
  "done": [
-  0
+  0,
+  1
  ]
 }
