@@ -23,7 +23,7 @@
   "Folie a deux (shared delusion)",
   "20261226_folieadeuxsharedde"
  ],
- "day": "2026-12-27",
+ "day": "2026-12-28",
  "story": {
   "title": "Ek Dimag, Do Waham",
   "tag": "ORIGINAL STORY · PSYCHOLOGY 1877",
@@ -443,10 +443,5 @@
  },
  "how": "seed list: Folie a deux (shared delusion) (8 parts)",
  "count": 11,
- "done": [
-  0,
-  1,
-  2,
-  3
- ]
+ "done": []
 }
