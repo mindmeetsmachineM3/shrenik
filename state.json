@@ -150,7 +150,54 @@
    {
     "n": 3,
     "beat": "Back home, Rohan refuses to swallow any food or water. He tells Neha that feeding a dead body is useless and claims he can smell his own decaying skin, despite Neha smelling nothing unusual.",
-    "cliff": "Neha watches him stare into the mirror, unable to recognize his living reflection."
+    "cliff": "Neha watches him stare into the mirror, unable to recognize his living reflection.",
+    "scenes": [
+     {
+      "say": "Doctor ke report sahi aane ke baad bhi, Rohan ghar aakar ekdam chup ho gaya.",
+      "text": "GHAR WAPASI",
+      "motif": "house",
+      "sfx": "creak",
+      "intensity": 0.4
+     },
+     {
+      "say": "Neha ne jab use khana diya, toh Rohan ne thali ko door hata diya.",
+      "text": "NO FOOD",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.5
+     },
+     {
+      "say": "Usne bola ek mrit shareer ko khana khilana poori tarah se bekaar hai.",
+      "text": "DEAD BODY",
+      "motif": "door",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Rohan ne daawa kiya ki use apni sadi hui tvacha ki badboo aa rahi hai.",
+      "text": "ROTTING SKIN",
+      "motif": "window",
+      "sfx": "breath",
+      "intensity": 0.7
+     },
+     {
+      "say": "Neha ko koi badboo nahi mili, par Rohan ka darr lagatar badhta hi ja raha tha.",
+      "text": "NO SMELL",
+      "motif": "static",
+      "sfx": "static",
+      "intensity": 0.8
+     },
+     {
+      "say": "Neha ne dekha ki Rohan aine me dekhkar apni zinda shakal pehchan nahi pa raha tha.",
+      "text": "THE MIRROR",
+      "motif": "mirror",
+      "sfx": "sting",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Kya aapne kabhi aisi illusion ke baare me suna hai?",
+    "summary": "Rohan refuses food and water, believing he is dead. He claims to smell his decaying skin, leaving Neha terrified as he stares blankly into a mirror.",
+    "posted": true
    },
    {
     "n": 4,
@@ -181,7 +228,7 @@
   "facts": "- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 3,
+  "next_part": 4,
   "id": "20261228_cotarddelusion",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Cotard delusion. Characters are imaginary.",
@@ -192,6 +239,7 @@
  "done": [
   0,
   1,
-  2
+  2,
+  3
  ]
 }
