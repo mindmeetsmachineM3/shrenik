@@ -98,7 +98,54 @@
    {
     "n": 2,
     "beat": "Neha rushes Rohan to a local clinic, where the physician confirms his vital signs are completely normal. Rohan angrily rejects the diagnosis, convinced the stethoscope is faulty because he feels hollow inside.",
-    "cliff": "Why would a living man insist his chest is completely empty?"
+    "cliff": "Why would a living man insist his chest is completely empty?",
+    "scenes": [
+     {
+      "say": "Rohan ko laga uska dil ruk gaya hai. Neha ghabra kar use clinic le aayi.",
+      "text": "LOCAL CLINIC",
+      "motif": "corridor",
+      "sfx": "breath",
+      "intensity": 0.4
+     },
+     {
+      "say": "Doctor ne pulse check ki aur blood pressure bhi bilkul normal nikla.",
+      "text": "VITAL SIGNS NORMAL",
+      "motif": "file",
+      "sfx": "stamp",
+      "intensity": 0.5
+     },
+     {
+      "say": "Stethoscope ki har dhadkan saaf sunai de rahi thi, par Rohan blank tha.",
+      "text": "CLEAR HEARTBEAT",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.6
+     },
+     {
+      "say": "Rohan gusse mein bola ki doctor ki machine kharab hai aur report jhoothi hai.",
+      "text": "FAULTY EQUIPMENT?",
+      "motif": "static",
+      "sfx": "hit",
+      "intensity": 0.7
+     },
+     {
+      "say": "Usne doctor ki taraf dekh kar kaha ki mera seena andar se khali hai.",
+      "text": "FEELING HOLLOW",
+      "motif": "mirror",
+      "sfx": "whisper",
+      "intensity": 0.8
+     },
+     {
+      "say": "Aakhir ek zinda insaan kyun zidd karega ki uska seena poori tarah khali hai?",
+      "text": "EMPTY CHEST?",
+      "motif": "door",
+      "sfx": "sting",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Kya aapko kabhi doctor ki report galat lagi hai? Comment karein.",
+    "summary": "Neha rushes Rohan to a clinic where doctors find normal vitals, but Rohan angrily insists his chest is empty and the medical equipment is faulty.",
+    "posted": true
    },
    {
     "n": 3,
@@ -134,7 +181,7 @@
   "facts": "- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 2,
+  "next_part": 3,
   "id": "20261228_cotarddelusion",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Cotard delusion. Characters are imaginary.",
@@ -144,6 +191,7 @@
  "count": 12,
  "done": [
   0,
-  1
+  1,
+  2
  ]
 }
