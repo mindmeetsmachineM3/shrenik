@@ -379,7 +379,61 @@
    {
     "n": 7,
     "beat": "Rohan slips away from the hospital ward and walks into the cold night air, standing perfectly still. He tells the searching staff that the cold wind passes straight through his non-existent flesh without resistance.",
-    "cliff": "As Neha reaches out, will Rohan finally feel the warmth of her hand?"
+    "cliff": "As Neha reaches out, will Rohan finally feel the warmth of her hand?",
+    "scenes": [
+     {
+      "say": "Rohan hospital me ilaaj karwa raha tha, lekin achanak gayab ho gaya.",
+      "text": "HOSPITAL WARD",
+      "motif": "corridor",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Ward ka darwaza khula tha aur Rohan ki seat poori tarah khaali thi.",
+      "text": "EMPTY BED",
+      "motif": "door",
+      "sfx": "creak",
+      "intensity": 0.7
+     },
+     {
+      "say": "Neha aur staff ne usse hospital ke garden me chup-chap khade dekha.",
+      "text": "COLD NIGHT",
+      "motif": "street",
+      "sfx": "whoosh",
+      "intensity": 0.75
+     },
+     {
+      "say": "Thandi hawa chal rahi thi, lekin Rohan bilkul statue ki tarah immovable tha.",
+      "text": "FROZEN TIME",
+      "motif": "forest",
+      "sfx": "breath",
+      "intensity": 0.8
+     },
+     {
+      "say": "Usne bola ki ye thandi hawa uske non-existent body ke aar-paar guzar rahi hai.",
+      "text": "NO RESISTANCE",
+      "motif": "static",
+      "sfx": "sting",
+      "intensity": 0.85
+     },
+     {
+      "say": "Neha rotes hue uske paas gayi aur apna haath uski taraf badhaya.",
+      "text": "REACHING OUT",
+      "motif": "stairs",
+      "sfx": "none",
+      "intensity": 0.9
+     },
+     {
+      "say": "Kya Neha ka haath pakadte hi Rohan ko uski warmth feel hogi?",
+      "text": "WILL HE FEEL?",
+      "motif": "card",
+      "sfx": "hit",
+      "intensity": 0.95
+     }
+    ],
+    "comment_q": "Kya Neha Rohan ko iss delusion se bahar la payegi?",
+    "summary": "Rohan escapes his hospital room into the cold night, claiming the wind passes through his flesh, as Neha reaches out to touch him.",
+    "posted": true
    },
    {
     "n": 8,
@@ -390,7 +444,7 @@
   "facts": "- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 7,
+  "next_part": 8,
   "id": "20261228_cotarddelusion",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Cotard delusion. Characters are imaginary.",
@@ -401,6 +455,7 @@
  "done": [
   0,
   1,
-  2
+  2,
+  3
  ]
 }
