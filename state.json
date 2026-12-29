@@ -261,7 +261,61 @@
    {
     "n": 5,
     "beat": "Rohan wanders into the courtyard at midnight, digging at the soil with his bare hands. Neha finds a notebook where Rohan has meticulously logged dates charting the supposed disappearance of his internal organs.",
-    "cliff": "She reads the final line: Tomorrow, my soul completely leaves this earthly shell."
+    "cliff": "She reads the final line: Tomorrow, my soul completely leaves this earthly shell.",
+    "scenes": [
+     {
+      "say": "Doctor ne bimari batayi, par aadhi raat Rohan achanak gayab tha.",
+      "text": "MIDNIGHT",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.4
+     },
+     {
+      "say": "Neha ne khidki se dekha, Rohan aagan ki geeli mitti khod raha tha.",
+      "text": "MIDNIGHT DIGGING",
+      "motif": "window",
+      "sfx": "breath",
+      "intensity": 0.6
+     },
+     {
+      "say": "Bina kisi aawaz ke, wo nange haathon se zameen khured raha tha.",
+      "text": "BARE HANDS",
+      "motif": "house",
+      "sfx": "whisper",
+      "intensity": 0.7
+     },
+     {
+      "say": "Kamre mein lauti to mez par Rohan ki purani diary khuli mili.",
+      "text": "SECRET LOG",
+      "motif": "file",
+      "sfx": "creak",
+      "intensity": 0.7
+     },
+     {
+      "say": "Panno par tareekhein likhi thi, jab uske internal organs gayab huye the.",
+      "text": "LOST ORGANS",
+      "motif": "maze",
+      "sfx": "none",
+      "intensity": 0.8
+     },
+     {
+      "say": "Har din ke sath Rohan ne apne bejaan hone ka hisab rakha tha.",
+      "text": "COUNTDOWN",
+      "motif": "mirror",
+      "sfx": "sting",
+      "intensity": 0.9
+     },
+     {
+      "say": "Aakhri line padhkar Neha kaanp gayi: Kal meri aatma ye sharir chhod degi.",
+      "text": "FINAL ENTRY",
+      "motif": "door",
+      "sfx": "sting",
+      "intensity": 1.0
+     }
+    ],
+    "comment_q": "Kya Neha Rohan ko samay rehte bacha payegi?",
+    "summary": "Neha discovers Rohan digging soil at midnight and finds his diary logging his missing internal organs, ending with a chilling prediction about his soul leaving.",
+    "posted": true
    },
    {
     "n": 6,
@@ -282,7 +336,7 @@
   "facts": "- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 5,
+  "next_part": 6,
   "id": "20261228_cotarddelusion",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Cotard delusion. Characters are imaginary.",
@@ -291,6 +345,7 @@
  "how": "seed list: Cotard delusion (8 parts)",
  "count": 12,
  "done": [
-  0
+  0,
+  1
  ]
 }
