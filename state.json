@@ -25,7 +25,7 @@
   "Cotard delusion",
   "20261228_cotarddelusion"
  ],
- "day": "2026-12-28",
+ "day": "2026-12-29",
  "story": {
   "title": "Mera Dil Nahi Dhadakta",
   "tag": "CONCEPT · PSYCHOLOGY · 1880",
@@ -202,7 +202,61 @@
    {
     "n": 4,
     "beat": "Desperate for answers, Neha consults Dr. Verma, a psychiatrist. Dr. Verma suspects Cotard delusion, a rare neuropsychiatric condition first described by Jules Cotard in 1880 where patients believe they are dead or missing organs.",
-    "cliff": "Can medical science convince a man that he is actually alive?"
+    "cliff": "Can medical science convince a man that he is actually alive?",
+    "scenes": [
+     {
+      "say": "Rohan ka khana inkaar karna dekh kar, Neha ek famous psychiatrist Dr. Verma ke paas pahunchi.",
+      "text": "HELPLESS NEHA",
+      "motif": "file",
+      "sfx": "ping",
+      "intensity": 0.4
+     },
+     {
+      "say": "Dr. Verma ne Rohan ki medical reports dekhi, lekin sab kuch completely normal tha.",
+      "text": "NORMAL REPORTS",
+      "motif": "file",
+      "sfx": "static",
+      "intensity": 0.5
+     },
+     {
+      "say": "Tab doctor ne ek rare neuropsychiatric condition ke baare mein bataya... Cotard delusion.",
+      "text": "COTARD DELUSION",
+      "motif": "maze",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Is disease ko sabse pehle 1880 mein Jules Cotard ne identify kiya tha.",
+      "text": "SINCE 1880",
+      "motif": "card",
+      "sfx": "tick",
+      "intensity": 0.6
+     },
+     {
+      "say": "Isme patients ko sach mein lagta hai ki unke organs gayab ho chuke hain.",
+      "text": "MISSING ORGANS",
+      "motif": "mirror",
+      "sfx": "sting",
+      "intensity": 0.7
+     },
+     {
+      "say": "Neha yeh sunkar darr gayi ki Rohan ka dimaag ek gehri bimaari mein hai.",
+      "text": "DARK ILLUSION",
+      "motif": "corridor",
+      "sfx": "breath",
+      "intensity": 0.8
+     },
+     {
+      "say": "Kya medical science ek aise aadmi ko yakeen dila payegi ki wo zinda hai?",
+      "text": "IS HE ALIVE?",
+      "motif": "door",
+      "sfx": "whoosh",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Kya aapne pehle kabhi Cotard delusion ke baare mein suna tha?",
+    "summary": "Neha consults psychiatrist Dr. Verma, who suspects Cotard delusion—a rare 1880 condition where patients believe they are dead or missing internal organs.",
+    "posted": true
    },
    {
     "n": 5,
@@ -228,7 +282,7 @@
   "facts": "- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'Cotard delusion' (psychology, 1880); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 4,
+  "next_part": 5,
   "id": "20261228_cotarddelusion",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: Cotard delusion. Characters are imaginary.",
@@ -237,9 +291,6 @@
  "how": "seed list: Cotard delusion (8 parts)",
  "count": 12,
  "done": [
-  0,
-  1,
-  2,
-  3
+  0
  ]
 }
