@@ -23,13 +23,136 @@
   "Folie a deux (shared delusion)",
   "20261226_folieadeuxsharedde",
   "Cotard delusion",
-  "20261228_cotarddelusion"
+  "20261228_cotarddelusion",
+  "The Judge's House",
+  "20261230_thejudgeshouse"
  ],
  "day": "2026-12-30",
- "story": null,
- "how": "seed list: Cotard delusion (8 parts)",
- "count": 12,
+ "story": {
+  "title": "The Judge's House: Ek Khaufnak Raat",
+  "tag": "CLASSIC · STOKER · 1891",
+  "hook": "A math student ignores warnings and stays in a haunted executioner's mansion.",
+  "palette": "amber",
+  "hashtags": [
+   "#bramstoker",
+   "#judgeshouse",
+   "#hinglishstories",
+   "#gothicthriller",
+   "#horrorreels",
+   "#classicghoststory",
+   "#supernaturalmystery",
+   "#darktales"
+  ],
+  "characters": "Malcolm Malcolmson (ambitious student), Dr. Thornhill (concerned local doctor), Mrs. Withers (cautious landlady), The Judge (ghostly historic figure)",
+  "parts": [
+   {
+    "n": 1,
+    "beat": "Malcolm Malcolmson rents a sinister, deserted home in Benchurch to prepare for his exams, completely ignoring local warnings about the house's dark history and its former owner, a sadistic hanging judge.",
+    "cliff": "Why did every local villager back away when he mentioned the property's name?",
+    "scenes": [
+     {
+      "say": "Kuch purane ghar sirf khali nahi hote, balki kisi ka intezar kar rahe hote hain.",
+      "text": "BENCHURCH TOWN",
+      "motif": "house",
+      "sfx": "whisper",
+      "intensity": 0.4
+     },
+     {
+      "say": "Math exams ki taiyari ke liye Malcolm Malcolmson Benchurch ke ek chhote kasbe mein aaya.",
+      "text": "MALCOLM",
+      "motif": "street",
+      "sfx": "none",
+      "intensity": 0.3
+     },
+     {
+      "say": "Ek shaant aur sunsaan jagah dhoondhte hue, usne ek purani, veeran haveli rent par li.",
+      "text": "DESERTED HOUSE",
+      "motif": "door",
+      "sfx": "creak",
+      "intensity": 0.5
+     },
+     {
+      "say": "Landlady Mrs. Withers aur local logon ne use wahan rehne se saaf mana kiya tha.",
+      "text": "WARNINGS",
+      "motif": "window",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Unhone bataya ki yeh ghar ek zalim hanging judge ka tha, jo behad reham-heen tha.",
+      "text": "HANGING JUDGE",
+      "motif": "file",
+      "sfx": "stamp",
+      "intensity": 0.7
+     },
+     {
+      "say": "Lekin Malcolm ne in sabhi baaton ko andhekha karke wahin rehne ka faisla kiya.",
+      "text": "NO FEAR",
+      "motif": "stairs",
+      "sfx": "whoosh",
+      "intensity": 0.7
+     },
+     {
+      "say": "Lekin jaise hi usne property ka naam liya, gaon ke sabhi log peeche kyun hat gaye?",
+      "text": "THE SECRET",
+      "motif": "peephole",
+      "sfx": "sting",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Kya aap aise veeran ghar mein akele reh sakte hain?",
+    "summary": "Student Malcolm Malcolmson rents a creepy deserted house in Benchurch despite warnings about its dark history and former owner, a hanging judge.",
+    "posted": true
+   },
+   {
+    "n": 2,
+    "beat": "Settling into his study near the fireplace, Malcolm works late into the night. While noisy rats scurry behind the walls, one unnaturally large rat perches near the hearth, staring at him with strange malice.",
+    "cliff": "Why did the enormous rat remain completely unbothered when Malcolm threw heavy textbooks directly at it?"
+   },
+   {
+    "n": 3,
+    "beat": "Malcolm notices the creature always retreats toward a heavy cord hanging from the ceiling, which connects directly to the alarm bell mounted on the roof outside.",
+    "cliff": "Why was the rat clinging so deliberately to that specific heavy bell rope?"
+   },
+   {
+    "n": 4,
+    "beat": "Inspecting the room, Malcolm discovers a dusty portrait of the notorious judge. To his horror, the sharp eyes in the painting match the cold, hateful gaze of the gigantic rat.",
+    "cliff": "Why did the giant rat vanish into the dark shadow of the judge's painted robe?"
+   },
+   {
+    "n": 5,
+    "beat": "A local doctor meets Malcolm and warns him that the bell rope in his room is actually the judge's personal execution rope, urging him to leave before nightfall.",
+    "cliff": "What made the doctor so sure that the judge was still using that room?"
+   },
+   {
+    "n": 6,
+    "beat": "During a violent midnight storm, the swarms of normal rats suddenly stop making noise, leaving Malcolm in an unnerving, absolute silence.",
+    "cliff": "Where did the giant rat disappear to when the alarm bell cord began swinging by itself?"
+   },
+   {
+    "n": 7,
+    "beat": "Malcolm turns around to check the wall and finds the portrait completely empty, while a tall figure in historical judicial robes sits quietly in the high-backed chair beside his desk.",
+    "cliff": "Why was the silent figure slowly tying the bell rope into a perfect hangman's loop?"
+   },
+   {
+    "n": 8,
+    "beat": "The supernatural entity steps forward with the heavy rope, trapping Malcolm in place. The next morning, villagers hear the bell ring once and find Malcolm lifeless beneath the empty canvas.",
+    "cliff": "Was it a nightmare, or did the judge finally claim another victim across time?"
+   }
+  ],
+  "facts": "- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.",
+  "twist": "the ending as in the well-known source",
+  "total": 8,
+  "next_part": 2,
+  "id": "20261230_thejudgeshouse",
+  "kind": "classic",
+  "credit": "Retold and expanded in our own words from 'The Judge's House' by Bram Stoker (1891, public domain).",
+  "source_title": "The Judge's House"
+ },
+ "how": "seed list: The Judge's House (8 parts)",
+ "count": 13,
  "done": [
-  0
+  0,
+  1
  ]
 }
