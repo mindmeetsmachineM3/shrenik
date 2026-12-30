@@ -159,7 +159,61 @@
    {
     "n": 3,
     "beat": "Malcolm notices the creature always retreats toward a heavy cord hanging from the ceiling, which connects directly to the alarm bell mounted on the roof outside.",
-    "cliff": "Why was the rat clinging so deliberately to that specific heavy bell rope?"
+    "cliff": "Why was the rat clinging so deliberately to that specific heavy bell rope?",
+    "scenes": [
+     {
+      "say": "Ek bada chooha Malcolm ko ghoor raha tha. Woh har baar ek hi taraf bhaagta hai.",
+      "text": "THE HEARTH",
+      "motif": "house",
+      "sfx": "creak",
+      "intensity": 0.4
+     },
+     {
+      "say": "Malcolm ne ghaur kiya ki chooha har baar fireplace ke paas wale kone mein jaata tha.",
+      "text": "DARK CORNER",
+      "motif": "stairs",
+      "sfx": "whisper",
+      "intensity": 0.5
+     },
+     {
+      "say": "Wahan chhat se ek moti, purani rassi latak rahi thi.",
+      "text": "THE ROPE",
+      "motif": "house",
+      "sfx": "creak",
+      "intensity": 0.6
+     },
+     {
+      "say": "Chooha us rassi par tezi se chadhkar chhat ki taraf chala jaata tha.",
+      "text": "ESCAPING UPWARD",
+      "motif": "window",
+      "sfx": "whoosh",
+      "intensity": 0.7
+     },
+     {
+      "say": "Malcolm ne dekha ki yeh rassi bahar chhat par lage alarm bell se judi thi.",
+      "text": "ALARM BELL",
+      "motif": "house",
+      "sfx": "sting",
+      "intensity": 0.8
+     },
+     {
+      "say": "Aakhir chooha har baar us specific rassi ke paas hi kyun jaata tha?",
+      "text": "MYSTERIOUS CORD",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.9
+     },
+     {
+      "say": "Kya yeh sirf ek chooha tha, ya bell se juda koi gehra raaz?",
+      "text": "DARK SECRET",
+      "motif": "mirror",
+      "sfx": "breath",
+      "intensity": 1.0
+     }
+    ],
+    "comment_q": "Aapko kya lagta hai, rassi ka kya raaz hai?",
+    "summary": "Malcolm notices the huge rat always retreats up a heavy cord in his room, which connects directly to the alarm bell on the roof outside.",
+    "posted": true
    },
    {
     "n": 4,
@@ -190,7 +244,7 @@
   "facts": "- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 3,
+  "next_part": 4,
   "id": "20261230_thejudgeshouse",
   "kind": "classic",
   "credit": "Retold and expanded in our own words from 'The Judge's House' by Bram Stoker (1891, public domain).",
@@ -201,6 +255,7 @@
  "done": [
   0,
   1,
-  2
+  2,
+  3
  ]
 }
