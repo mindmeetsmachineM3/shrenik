@@ -107,7 +107,54 @@
    {
     "n": 2,
     "beat": "Settling into his study near the fireplace, Malcolm works late into the night. While noisy rats scurry behind the walls, one unnaturally large rat perches near the hearth, staring at him with strange malice.",
-    "cliff": "Why did the enormous rat remain completely unbothered when Malcolm threw heavy textbooks directly at it?"
+    "cliff": "Why did the enormous rat remain completely unbothered when Malcolm threw heavy textbooks directly at it?",
+    "scenes": [
+     {
+      "say": "Malcolm uss purane ghar mein rehne laga. Padhai ke waqt fireplace ke paas sannaata toot gaya.",
+      "text": "BENCHURCH HOUSE",
+      "motif": "house",
+      "sfx": "creak",
+      "intensity": 0.3
+     },
+     {
+      "say": "Deewaron ke peeche sekdon choohon ka shor continuously aane laga, par Malcolm padhta raha.",
+      "text": "LATE NIGHT",
+      "motif": "static",
+      "sfx": "whisper",
+      "intensity": 0.4
+     },
+     {
+      "say": "Achanak fireplace ke paas ek bahut bada, unnaturally large chooha aakar baith gaya.",
+      "text": "THE HEARTH",
+      "motif": "door",
+      "sfx": "tick",
+      "intensity": 0.5
+     },
+     {
+      "say": "Baki choohe bhaag rahe the, lekin woh vishalkay chooha Malcolm ko ajeeb nafrat se ghoor raha tha.",
+      "text": "THE RAT",
+      "motif": "window",
+      "sfx": "breath",
+      "intensity": 0.6
+     },
+     {
+      "say": "Uski aankhon mein ek khaufnak malicious look tha, jaise koi insaan usey dekh raha ho.",
+      "text": "MALICIOUS GAZE",
+      "motif": "mirror",
+      "sfx": "sting",
+      "intensity": 0.7
+     },
+     {
+      "say": "Malcolm ne bhaari textbooks uspar phenke, par woh chooha apni jagah se bilkul nahi hila... Kyun?",
+      "text": "UNBOTHERED",
+      "motif": "clock",
+      "sfx": "hit",
+      "intensity": 0.8
+     }
+    ],
+    "comment_q": "What would you do if a giant rat stared at you at midnight?",
+    "summary": "Malcolm works late in his study while rats scurry around. An unnaturally large rat perches near the hearth, staring with strange malice despite heavy books thrown at it.",
+    "posted": true
    },
    {
     "n": 3,
@@ -143,7 +190,7 @@
   "facts": "- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 2,
+  "next_part": 3,
   "id": "20261230_thejudgeshouse",
   "kind": "classic",
   "credit": "Retold and expanded in our own words from 'The Judge's House' by Bram Stoker (1891, public domain).",
@@ -153,6 +200,7 @@
  "count": 13,
  "done": [
   0,
-  1
+  1,
+  2
  ]
 }
