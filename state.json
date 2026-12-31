@@ -388,7 +388,61 @@
    {
     "n": 7,
     "beat": "Malcolm turns around to check the wall and finds the portrait completely empty, while a tall figure in historical judicial robes sits quietly in the high-backed chair beside his desk.",
-    "cliff": "Why was the silent figure slowly tying the bell rope into a perfect hangman's loop?"
+    "cliff": "Why was the silent figure slowly tying the bell rope into a perfect hangman's loop?",
+    "scenes": [
+     {
+      "say": "Storm ke beech saare rats chup hue, aur Malcolm ne devaar par dekha.",
+      "text": "EMPTY SILENCE",
+      "motif": "house",
+      "sfx": "rain",
+      "intensity": 0.5
+     },
+     {
+      "say": "Devar par tanga purana frame ab bilkul khaali aur dhundla tha.",
+      "text": "CANVAS REMOVED",
+      "motif": "card",
+      "sfx": "sting",
+      "intensity": 0.6
+     },
+     {
+      "say": "Malcolm ka dil tezz dhadka jab usne chair ki taraf nazrein ghumayin.",
+      "text": "UNWELCOME GUEST",
+      "motif": "static",
+      "sfx": "breath",
+      "intensity": 0.7
+     },
+     {
+      "say": "Chair par ab ek lamba aadmi bilkul shanti se baitha hua tha.",
+      "text": "THE JUDGE",
+      "motif": "window",
+      "sfx": "creak",
+      "intensity": 0.8
+     },
+     {
+      "say": "Us anjaan figure ne purane zamane ka kaala judicial robe pehna tha.",
+      "text": "BLACK ROBES",
+      "motif": "door",
+      "sfx": "whisper",
+      "intensity": 0.85
+     },
+     {
+      "say": "Uski beraham aankhein seedhe Malcolm par tiki hui thi, bina hile.",
+      "text": "COLD GAZE",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.9
+     },
+     {
+      "say": "Woh khamosh figure bell rope ko ek perfect hangman's loop mein kyun baandh raha tha?",
+      "text": "THE LOOP",
+      "motif": "mirror",
+      "sfx": "static",
+      "intensity": 0.95
+     }
+    ],
+    "comment_q": "Aapko kya lagta hai, Judge Malcolm ke saath kya karega?",
+    "summary": "Malcolm discovers the judge's portrait empty and sees a robed figure sitting in his room, slowly tying the execution rope into a hangman's loop.",
+    "posted": true
    },
    {
     "n": 8,
@@ -399,7 +453,7 @@
   "facts": "- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 7,
+  "next_part": 8,
   "id": "20261230_thejudgeshouse",
   "kind": "classic",
   "credit": "Retold and expanded in our own words from 'The Judge's House' by Bram Stoker (1891, public domain).",
@@ -410,6 +464,7 @@
  "done": [
   0,
   1,
-  2
+  2,
+  3
  ]
 }
