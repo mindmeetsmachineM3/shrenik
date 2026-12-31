@@ -27,7 +27,7 @@
   "The Judge's House",
   "20261230_thejudgeshouse"
  ],
- "day": "2026-12-30",
+ "day": "2026-12-31",
  "story": {
   "title": "The Judge's House: Ek Khaufnak Raat",
   "tag": "CLASSIC · STOKER · 1891",
@@ -218,7 +218,61 @@
    {
     "n": 4,
     "beat": "Inspecting the room, Malcolm discovers a dusty portrait of the notorious judge. To his horror, the sharp eyes in the painting match the cold, hateful gaze of the gigantic rat.",
-    "cliff": "Why did the giant rat vanish into the dark shadow of the judge's painted robe?"
+    "cliff": "Why did the giant rat vanish into the dark shadow of the judge's painted robe?",
+    "scenes": [
+     {
+      "say": "Chhuha rassi par upar chadh gaya tha. Malcolm ne lamp uthakar kone check kiye.",
+      "text": "DARK CORNERS",
+      "motif": "house",
+      "sfx": "creak",
+      "intensity": 0.4
+     },
+     {
+      "say": "Deewar par latki ek purani, dhundhli portrait par uski nazar padi.",
+      "text": "THE PORTRAIT",
+      "motif": "file",
+      "sfx": "whisper",
+      "intensity": 0.5
+     },
+     {
+      "say": "Mitti saf karte hi ek khaufnak judge ka chehra samne aaya.",
+      "text": "THE JUDGE",
+      "motif": "mirror",
+      "sfx": "breath",
+      "intensity": 0.6
+     },
+     {
+      "say": "Us portrait mein judge ki aankhen behad beram aur tez thin.",
+      "text": "COLD GAZE",
+      "motif": "card",
+      "sfx": "sting",
+      "intensity": 0.7
+     },
+     {
+      "say": "Malcolm ka khun thanda pada, kyunki woh aankhen bilkul chhuhe jaisi thin.",
+      "text": "SAME EYES",
+      "motif": "static",
+      "sfx": "static",
+      "intensity": 0.9
+     },
+     {
+      "say": "Tabhi woh bada chhuha seedha portrait ke shadow mein chala gaya.",
+      "text": "SHADOWS",
+      "motif": "house",
+      "sfx": "whoosh",
+      "intensity": 0.8
+     },
+     {
+      "say": "Woh chhuha judge ke black robe ke andhere mein kyun gayab hua?",
+      "text": "VANISHED",
+      "motif": "peephole",
+      "sfx": "tick",
+      "intensity": 0.85
+     }
+    ],
+    "comment_q": "Kya aapko lagta hai judge aur chhuha ek hi hain?",
+    "summary": "Malcolm discovers a dusty portrait of the notorious judge and notices its cold eyes match those of the gigantic rat.",
+    "posted": true
    },
    {
     "n": 5,
@@ -244,7 +298,7 @@
   "facts": "- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 4,
+  "next_part": 5,
   "id": "20261230_thejudgeshouse",
   "kind": "classic",
   "credit": "Retold and expanded in our own words from 'The Judge's House' by Bram Stoker (1891, public domain).",
@@ -253,9 +307,6 @@
  "how": "seed list: The Judge's House (8 parts)",
  "count": 13,
  "done": [
-  0,
-  1,
-  2,
-  3
+  0
  ]
 }
