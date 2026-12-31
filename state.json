@@ -277,7 +277,61 @@
    {
     "n": 5,
     "beat": "A local doctor meets Malcolm and warns him that the bell rope in his room is actually the judge's personal execution rope, urging him to leave before nightfall.",
-    "cliff": "What made the doctor so sure that the judge was still using that room?"
+    "cliff": "What made the doctor so sure that the judge was still using that room?",
+    "scenes": [
+     {
+      "say": "Tasveer ki aankhein choohe jaisi thi. Tabhi ek local doctor, Thornhill, Malcolm se milne aaye.",
+      "text": "THE DOCTOR ARRIVES",
+      "motif": "house",
+      "sfx": "none",
+      "intensity": 0.4
+     },
+     {
+      "say": "Doctor ne Malcolm ko bataya ki yeh purana ghar bohot zyaada dangerous hai.",
+      "text": "DARK WARNING",
+      "motif": "door",
+      "sfx": "creak",
+      "intensity": 0.5
+     },
+     {
+      "say": "Unki nazar us lambi rassi par gayi jo chhat se latak rahi thi.",
+      "text": "THE HEAVY ROPE",
+      "motif": "stairs",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Unhone kaha, yeh rassi ghanti ki nahi, balki judge ka execution rope hai.",
+      "text": "EXECUTION ROPE",
+      "motif": "file",
+      "sfx": "sting",
+      "intensity": 0.7
+     },
+     {
+      "say": "Doctor ne strict warning di ki aaj raat hone se pehle yeh ghar chhod do.",
+      "text": "LEAVE BEFORE NIGHT",
+      "motif": "window",
+      "sfx": "breath",
+      "intensity": 0.8
+     },
+     {
+      "say": "Malcolm ne poocha ki doctor itne yakeen se yeh sab kaise keh rahe hain.",
+      "text": "DOUBT",
+      "motif": "mirror",
+      "sfx": "tick",
+      "intensity": 0.7
+     },
+     {
+      "say": "Aakhir doctor ko kaise pata tha ki judge aaj bhi us kamre ko use karta hai?",
+      "text": "DARK TRUTH?",
+      "motif": "card",
+      "sfx": "sting",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Kya Malcolm ko doctor ki baat sunkar ghar chhod dena chahiye tha?",
+    "summary": "Dr. Thornhill warns Malcolm that the bell rope is actually the judge's execution rope, urging him to leave before nightfall.",
+    "posted": true
    },
    {
     "n": 6,
@@ -298,7 +352,7 @@
   "facts": "- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 5,
+  "next_part": 6,
   "id": "20261230_thejudgeshouse",
   "kind": "classic",
   "credit": "Retold and expanded in our own words from 'The Judge's House' by Bram Stoker (1891, public domain).",
@@ -307,6 +361,7 @@
  "how": "seed list: The Judge's House (8 parts)",
  "count": 13,
  "done": [
-  0
+  0,
+  1
  ]
 }
