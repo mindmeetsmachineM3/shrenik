@@ -336,7 +336,54 @@
    {
     "n": 6,
     "beat": "During a violent midnight storm, the swarms of normal rats suddenly stop making noise, leaving Malcolm in an unnerving, absolute silence.",
-    "cliff": "Where did the giant rat disappear to when the alarm bell cord began swinging by itself?"
+    "cliff": "Where did the giant rat disappear to when the alarm bell cord began swinging by itself?",
+    "scenes": [
+     {
+      "say": "Doctor ki warning ke baad, raat ko ek bhayanak storm shuru ho gaya.",
+      "text": "MIDNIGHT STORM",
+      "motif": "window",
+      "sfx": "rain",
+      "intensity": 0.4
+     },
+     {
+      "say": "Toofan ki aawaz ke beech, kamre ki saari rats achanak shant ho gayi.",
+      "text": "SILENCE",
+      "motif": "house",
+      "sfx": "tick",
+      "intensity": 0.5
+     },
+     {
+      "say": "Har kone se aane wali aawazein bilkul khatam ho chuki thi.",
+      "text": "NO SOUND",
+      "motif": "static",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Malcolm ne dekha ki shanti itni gehri thi ki uski apni dharkan sunai de rahi thi.",
+      "text": "DEEP SILENCE",
+      "motif": "clock",
+      "sfx": "breath",
+      "intensity": 0.7
+     },
+     {
+      "say": "Achanak roof se latakti hui woh heavy bell cord khud-ba-khud hilne lagi.",
+      "text": "BELL ROPE",
+      "motif": "door",
+      "sfx": "creak",
+      "intensity": 0.8
+     },
+     {
+      "say": "Woh bada chuha kahan gayab ho gaya jab rope apne aap hilne lagi?",
+      "text": "WHERE IS IT",
+      "motif": "mirror",
+      "sfx": "sting",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "What would you do in such terrifying silence?",
+    "summary": "During a midnight storm, the rats suddenly fall silent, and the heavy execution rope begins to swing on its own as the giant rat disappears.",
+    "posted": true
    },
    {
     "n": 7,
@@ -352,7 +399,7 @@
   "facts": "- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Judge's House' (Bram Stoker, 1891); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 6,
+  "next_part": 7,
   "id": "20261230_thejudgeshouse",
   "kind": "classic",
   "credit": "Retold and expanded in our own words from 'The Judge's House' by Bram Stoker (1891, public domain).",
@@ -362,6 +409,7 @@
  "count": 13,
  "done": [
   0,
-  1
+  1,
+  2
  ]
 }
