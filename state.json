@@ -168,7 +168,61 @@
    {
     "n": 3,
     "beat": "Rohan posts the class photo on a public forum, and dozens of strangers comment that they vividly remember the 2005 news broadcast about Samir's drowning, describing identical details.",
-    "cliff": "How can total strangers share a detailed memory of a boy who officially never lived?"
+    "cliff": "How can total strangers share a detailed memory of a boy who officially never lived?",
+    "scenes": [
+     {
+      "say": "Dost ne photo ko jhuthlaya. Rohan ne image ek public forum par post ki.",
+      "text": "PUBLIC FORUM",
+      "motif": "phone",
+      "sfx": "ping",
+      "intensity": 0.4
+     },
+     {
+      "say": "Kuch hi ghanton mein, us post par hazaron logon ke comments aane lage.",
+      "text": "COMMENTS",
+      "motif": "static",
+      "sfx": "static",
+      "intensity": 0.5
+     },
+     {
+      "say": "Ajnabi log likhne lage ki unhe 2005 ki news broadcast achhi tarah yaad hai.",
+      "text": "2005 NEWS",
+      "motif": "window",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Sabhi strangers ne Samir ke doobne ki bilkul same details describe ki.",
+      "text": "IDENTICAL DETAILS",
+      "motif": "file",
+      "sfx": "none",
+      "intensity": 0.6
+     },
+     {
+      "say": "Unhone us din ke mausam aur news anchor ke kapdon tak ki baat batai.",
+      "text": "SAME MEMORY",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.7
+     },
+     {
+      "say": "Rohan hairan tha, kyunki wo log alag-alag shehron mein rehte the.",
+      "text": "STRANGERS",
+      "motif": "street",
+      "sfx": "whoosh",
+      "intensity": 0.8
+     },
+     {
+      "say": "Aakhir anjaan log ek aise ladke ki identical memory kaise share kar sakte hain?",
+      "text": "IMPOSSIBLE TRUTH",
+      "motif": "card",
+      "sfx": "sting",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Have you ever remembered something that never actually happened?",
+    "summary": "Rohan posts the class photo online, and strangers comment that they vividly remember the 2005 news broadcast about Samir's drowning with identical details.",
+    "posted": true
    },
    {
     "n": 4,
@@ -199,7 +253,7 @@
   "facts": "- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 3,
+  "next_part": 4,
   "id": "20270101_themandelaeffectan",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: The Mandela effect and false memory. Characters are imaginary.",
@@ -210,6 +264,7 @@
  "done": [
   0,
   1,
-  2
+  2,
+  3
  ]
 }
