@@ -109,7 +109,61 @@
    {
     "n": 2,
     "beat": "Rohan digs up an old primary school class photograph and clearly sees Samir standing beside him, but his childhood best friend insists the space next to Rohan was always empty.",
-    "cliff": "Is Rohan losing his sanity, or is someone systematically erasing Samir from history?"
+    "cliff": "Is Rohan losing his sanity, or is someone systematically erasing Samir from history?",
+    "scenes": [
+     {
+      "say": "Maa ne kaha Samir tha hi nahi, lekin maine haar nahi maani.",
+      "text": "OFFICIAL RECORDS",
+      "motif": "file",
+      "sfx": "static",
+      "intensity": 0.4
+     },
+     {
+      "say": "Maine store room se 2005 ki primary school photo dhoond nikali.",
+      "text": "YEAR 2005",
+      "motif": "house",
+      "sfx": "creak",
+      "intensity": 0.5
+     },
+     {
+      "say": "Photo mein, mere theek bagal mein Samir saaf nazar aa raha tha.",
+      "text": "THE PHOTO",
+      "motif": "card",
+      "sfx": "ping",
+      "intensity": 0.6
+     },
+     {
+      "say": "Sach jaanne ke liye maine apne bachpan ke sabse acche dost ko bulaya.",
+      "text": "CALLING FRIEND",
+      "motif": "phone",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Ussne photo dekhi aur kaha ki mere paas ki jagah hamesha khaali thi.",
+      "text": "EMPTY SPACE",
+      "motif": "mirror",
+      "sfx": "sting",
+      "intensity": 0.8
+     },
+     {
+      "say": "Ussne daave ke saath kaha ki humari class mein Samir kabhi tha hi nahi.",
+      "text": "NO SAMIR",
+      "motif": "door",
+      "sfx": "hit",
+      "intensity": 0.9
+     },
+     {
+      "say": "Kya Rohan apna santulan kho raha hai, ya koi Samir ko mita raha hai?",
+      "text": "REALITY OR ILLUSION",
+      "motif": "maze",
+      "sfx": "breath",
+      "intensity": 1.0
+     }
+    ],
+    "comment_q": "Have you ever remembered something differently from your friends?",
+    "summary": "Rohan finds a school photo showing Samir, but his childhood best friend insists that space beside Rohan was always empty.",
+    "posted": true
    },
    {
     "n": 3,
@@ -145,7 +199,7 @@
   "facts": "- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 2,
+  "next_part": 3,
   "id": "20270101_themandelaeffectan",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: The Mandela effect and false memory. Characters are imaginary.",
@@ -155,6 +209,7 @@
  "count": 14,
  "done": [
   0,
-  1
+  1,
+  2
  ]
 }
