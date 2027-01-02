@@ -390,7 +390,54 @@
    {
     "n": 7,
     "beat": "Rohan uncovers his childhood medical file, revealing he suffered a severe head injury in 2005 while playing alone on the beach, confabulating a twin brother to cope with traumatic loneliness.",
-    "cliff": "If Samir was an imaginary coping mechanism, why was Rohan's mother hiding the old photo?"
+    "cliff": "If Samir was an imaginary coping mechanism, why was Rohan's mother hiding the old photo?",
+    "scenes": [
+     {
+      "say": "Maya ki yaad bas ek jhoothi kahani thi. Lekin Rohan ki apni yaadon ka sach kya tha?",
+      "text": "TRUTH UNCOVERED",
+      "motif": "file",
+      "sfx": "sting",
+      "intensity": 0.6
+     },
+     {
+      "say": "Rohan ko hospital ke purane records mein 2005 ki ek secret medical file milti hai.",
+      "text": "MEDICAL FILE 2005",
+      "motif": "file",
+      "sfx": "whoosh",
+      "intensity": 0.7
+     },
+     {
+      "say": "File ke mutabiq, Rohan 2005 mein beach par akele khelte waqt gir gaya tha.",
+      "text": "HEAD INJURY",
+      "motif": "corridor",
+      "sfx": "whisper",
+      "intensity": 0.75
+     },
+     {
+      "say": "Trauma aur akelepan se bachne ke liye, uske dimaag ne Samir ka jhootha wajood banaya.",
+      "text": "CONFABULATION",
+      "motif": "maze",
+      "sfx": "breath",
+      "intensity": 0.85
+     },
+     {
+      "say": "Samir koi judwa bhai nahi, balki Rohan ke dimaag ki ek confabulated memory thi.",
+      "text": "FALSE BROTHER",
+      "motif": "mirror",
+      "sfx": "static",
+      "intensity": 0.9
+     },
+     {
+      "say": "Agar Samir sirf ek akele dimaag ka illusion tha, toh maa ne wo photo kyu chhipayi?",
+      "text": "HIDDEN TRUTH",
+      "motif": "house",
+      "sfx": "sting",
+      "intensity": 0.95
+     }
+    ],
+    "comment_q": "Why do you think Rohan's mother hid the photo from him?",
+    "summary": "Rohan discovers medical files revealing he suffered a childhood head injury and imagined Samir to cope, raising new questions about his mother.",
+    "posted": true
    },
    {
     "n": 8,
@@ -401,7 +448,7 @@
   "facts": "- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 7,
+  "next_part": 8,
   "id": "20270101_themandelaeffectan",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: The Mandela effect and false memory. Characters are imaginary.",
@@ -412,6 +459,7 @@
  "done": [
   0,
   1,
-  2
+  2,
+  3
  ]
 }
