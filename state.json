@@ -338,7 +338,54 @@
    {
     "n": 6,
     "beat": "Rohan discovers Maya never lived in his hometown; she had read a fictional short story Rohan posted on a forum years ago and subconsciously converted it into her own memory.",
-    "cliff": "If Maya's memory was purely suggested, where did Rohan's own memory originate?"
+    "cliff": "If Maya's memory was purely suggested, where did Rohan's own memory originate?",
+    "scenes": [
+     {
+      "say": "Maya ne funeral yaad kiya tha, lekin uski digital footprint kuch aur bol rahi thi.",
+      "text": "DIGITAL TRACE",
+      "motif": "phone",
+      "sfx": "ping",
+      "intensity": 0.4
+     },
+     {
+      "say": "Rohan ne Maya ka IP trace kiya, wo us shehar mein kabhi rehti hi nahi thi.",
+      "text": "WRONG LOCATION",
+      "motif": "static",
+      "sfx": "static",
+      "intensity": 0.6
+     },
+     {
+      "say": "Maya ne saalo pehle ek online forum par Rohan ki likhi kahani padhi thi.",
+      "text": "FORUM POST",
+      "motif": "file",
+      "sfx": "whisper",
+      "intensity": 0.7
+     },
+     {
+      "say": "Us fictional kahani ko Maya ke dimaag ne subconscious level par apni memory bana liya.",
+      "text": "FALSE MEMORY",
+      "motif": "maze",
+      "sfx": "whoosh",
+      "intensity": 0.8
+     },
+     {
+      "say": "Suggestion ne ek jhooti kahani ko Maya ki sachhi memory mein badal diya tha.",
+      "text": "SUGGESTION",
+      "motif": "mirror",
+      "sfx": "tick",
+      "intensity": 0.85
+     },
+     {
+      "say": "Agar Maya ki memory sirf ek suggestion thi, toh Rohan ki memory kahan se aayi?",
+      "text": "THE ORIGIN",
+      "motif": "window",
+      "sfx": "sting",
+      "intensity": 0.95
+     }
+    ],
+    "comment_q": "Kya aapne kabhi kisi kahani ko apni real memory samjha hai?",
+    "summary": "Rohan discovers Maya absorbed a fictional story he posted years ago, exposing memory suggestion and leaving him wondering where his own memories originated.",
+    "posted": true
    },
    {
     "n": 7,
@@ -354,7 +401,7 @@
   "facts": "- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 6,
+  "next_part": 7,
   "id": "20270101_themandelaeffectan",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: The Mandela effect and false memory. Characters are imaginary.",
@@ -364,6 +411,7 @@
  "count": 14,
  "done": [
   0,
-  1
+  1,
+  2
  ]
 }
