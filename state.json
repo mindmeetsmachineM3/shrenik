@@ -286,7 +286,54 @@
    {
     "n": 5,
     "beat": "Rohan consults a cognitive researcher who explains the Mandela Effect—the phenomenon where large groups of people independently recall false details or events that never occurred.",
-    "cliff": "Could hundreds of people truly share an identical fake memory down to the smallest detail?"
+    "cliff": "Could hundreds of people truly share an identical fake memory down to the smallest detail?",
+    "scenes": [
+     {
+      "say": "Maya ko silver casket yaad thi, par Rohan sach dhoondhne cognitive researcher ke paas gaya.",
+      "text": "FALSE MEMORY",
+      "motif": "file",
+      "sfx": "whisper",
+      "intensity": 0.4
+     },
+     {
+      "say": "Researcher ne bataya ki dimaag video camera ki tarah sab save nahi karta.",
+      "text": "NOT A RECORDER",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.5
+     },
+     {
+      "say": "Is phenomenon ko Mandela Effect kehte hain, jahan anjaan log jhooth yaad karte hain.",
+      "text": "MANDELA EFFECT",
+      "motif": "static",
+      "sfx": "static",
+      "intensity": 0.6
+     },
+     {
+      "say": "Poore groups independent hokar aisi cheezein recall karte hain jo kabhi hui nahi.",
+      "text": "FALSE DETAILS",
+      "motif": "maze",
+      "sfx": "whoosh",
+      "intensity": 0.7
+     },
+     {
+      "say": "Rohan hairan tha, sabhi log ek hi jhoothi news detail kaise bata sakte hain?",
+      "text": "SHARED ILLUSION",
+      "motif": "mirror",
+      "sfx": "sting",
+      "intensity": 0.8
+     },
+     {
+      "say": "Kya sach mein hazaron log ek identical fake memory share kar sakte hain?",
+      "text": "REAL OR ILLUSION?",
+      "motif": "window",
+      "sfx": "breath",
+      "intensity": 0.9
+     }
+    ],
+    "comment_q": "Have you ever experienced a shared false memory with someone?",
+    "summary": "Rohan consults a cognitive researcher who introduces the Mandela Effect, explaining how groups of strangers can vividly recall identical details of events that never actually happened.",
+    "posted": true
    },
    {
     "n": 6,
@@ -307,7 +354,7 @@
   "facts": "- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 5,
+  "next_part": 6,
   "id": "20270101_themandelaeffectan",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: The Mandela effect and false memory. Characters are imaginary.",
@@ -316,6 +363,7 @@
  "how": "seed list: The Mandela effect and false memory (8 parts)",
  "count": 14,
  "done": [
-  0
+  0,
+  1
  ]
 }
