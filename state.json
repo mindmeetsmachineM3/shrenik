@@ -29,7 +29,7 @@
   "The Mandela effect and false memory",
   "20270101_themandelaeffectan"
  ],
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "story": {
   "title": "Samir Was Never There",
   "tag": "ORIGINAL STORY · MANDELA EFFECT",
@@ -227,7 +227,61 @@
    {
     "n": 4,
     "beat": "Rohan meets Maya online, a woman who claims she lived in his town in 2005 and vividly remembers attending Samir's funeral, right down to the specific silver casket Rohan recalled.",
-    "cliff": "Does Maya's confirmation prove Samir was real, or is something far stranger happening?"
+    "cliff": "Does Maya's confirmation prove Samir was real, or is something far stranger happening?",
+    "scenes": [
+     {
+      "say": "Online strangers clear details yaad kar rahe the, tabhi mujhe Maya ka message aaya.",
+      "text": "ONLINE MESSAGE",
+      "motif": "phone",
+      "sfx": "ping",
+      "intensity": 0.4
+     },
+     {
+      "say": "Maya ne kaha ki woh 2005 mein humare hi chhote se town mein rehti thi.",
+      "text": "MAYA 2005",
+      "motif": "window",
+      "sfx": "rain",
+      "intensity": 0.5
+     },
+     {
+      "say": "Usne daawa kiya ki woh 2005 mein Samir ke funeral par aayi thi.",
+      "text": "SAMIR'S FUNERAL",
+      "motif": "street",
+      "sfx": "whisper",
+      "intensity": 0.6
+     },
+     {
+      "say": "Maya ne wahi specific silver casket describe kiya jo sirf mujhe yaad tha.",
+      "text": "SILVER CASKET",
+      "motif": "house",
+      "sfx": "sting",
+      "intensity": 0.8
+     },
+     {
+      "say": "Itni exact details ek anjaan ladki ko kaise pata ho sakti hain?",
+      "text": "SAME MEMORY",
+      "motif": "clock",
+      "sfx": "tick",
+      "intensity": 0.7
+     },
+     {
+      "say": "Meri aur Maya ki yaadein bilkul ek jaisi matching puzzle pieces lag rahi thi.",
+      "text": "MATCHING PUZZLE",
+      "motif": "mirror",
+      "sfx": "static",
+      "intensity": 0.85
+     },
+     {
+      "say": "Kya Maya ki baat Samir ko sach karti hai, ya kuch ajeeb ho raha hai?",
+      "text": "STRANGE TRUTH?",
+      "motif": "door",
+      "sfx": "breath",
+      "intensity": 0.95
+     }
+    ],
+    "comment_q": "Kya aapko lagta hai Maya ki yaadein sach hain?",
+    "summary": "Rohan connects with Maya online, who vividly remembers attending Samir's funeral in 2005 and accurately describes the specific silver casket.",
+    "posted": true
    },
    {
     "n": 5,
@@ -253,7 +307,7 @@
   "facts": "- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.\n- Use only what you reliably know about 'The Mandela effect and false memory' (psychology, 0); keep every detail accurate and stay general where unsure.",
   "twist": "the ending as in the well-known source",
   "total": 8,
-  "next_part": 4,
+  "next_part": 5,
   "id": "20270101_themandelaeffectan",
   "kind": "concept",
   "credit": "Original fiction inspired by a real documented phenomenon: The Mandela effect and false memory. Characters are imaginary.",
@@ -262,9 +316,6 @@
  "how": "seed list: The Mandela effect and false memory (8 parts)",
  "count": 14,
  "done": [
-  0,
-  1,
-  2,
-  3
+  0
  ]
 }
